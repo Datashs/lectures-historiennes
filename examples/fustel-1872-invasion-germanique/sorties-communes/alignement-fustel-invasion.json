@@ -1,0 +1,586 @@
+{
+ "contrat": 1,
+ "texte": "Fustel de Coulanges, L'invasion germanique au Ve siècle (RDM, 1872)",
+ "date": "2026-12-13",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "E1"
+    ],
+    "regime-de-preuve": [
+     "F1"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La thèse adverse est posée d'emblée par les trois couches ; le régime de preuve la range en discours rapporté d'« historiens » non nommés."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§2",
+   "objets": {
+    "carte-argumentative": [
+     "E3",
+     "E4",
+     "E5",
+     "E6",
+     "E7",
+     "E8"
+    ],
+    "carte-rhetorique-perelman": [
+     "A2",
+     "E2",
+     "A3",
+     "A4"
+    ],
+    "regime-de-preuve": [
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Le silence des chroniqueurs est un « posé » pour la carte argumentative et un accord d'autorité pour Perelman ; le régime de preuve y voit un e silentio sur un corpus nommé mais non parcouru, jugé trop fort."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§3",
+   "objets": {
+    "carte-argumentative": [
+     "E9"
+    ],
+    "carte-rhetorique-perelman": [
+     "E3"
+    ],
+    "regime-de-preuve": []
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Règle de méthode (voir comme les contemporains) : hors du domaine du régime de preuve, ce qui est attendu."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§4-5",
+   "objets": {
+    "carte-argumentative": [
+     "E10",
+     "E11",
+     "E12",
+     "E13",
+     "E14"
+    ],
+    "carte-rhetorique-perelman": [
+     "A5",
+     "E4",
+     "A6",
+     "D1"
+    ],
+    "regime-de-preuve": [
+     "F6",
+     "F7",
+     "F8",
+     "F9"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "La faiblesse démographique des Germains est un cadre soutenu par Tacite (CA) et une vérité générale (« la barbarie n'est jamais féconde ») pour Perelman ; le régime de preuve note qu'un changement d'ethnonymes est lu comme une disparition de peuples."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§6-8",
+   "objets": {
+    "carte-argumentative": [
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E19"
+    ],
+    "carte-rhetorique-perelman": [
+     "D2",
+     "E5",
+     "E6",
+     "D3"
+    ],
+    "regime-de-preuve": [
+     "F10",
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Germains soldats et suppliants : exemples datés (CA, PR), attestations directes tirées de Jornandès et d'auteurs latins (RP)."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§9-11",
+   "objets": {
+    "carte-argumentative": [
+     "E20",
+     "E21",
+     "E22",
+     "E23",
+     "E24"
+    ],
+    "carte-rhetorique-perelman": [
+     "E7",
+     "E8",
+     "E9",
+     "E10"
+    ],
+    "regime-de-preuve": [
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Établissements de captifs et colonat : la seule note de sources groupées (n. 2) et les lois impériales portent les trois couches."
+  },
+  {
+   "id": "K7",
+   "ancrage": "§12-16",
+   "objets": {
+    "carte-argumentative": [
+     "E25",
+     "E26",
+     "E27",
+     "E28",
+     "E29",
+     "E30"
+    ],
+    "carte-rhetorique-perelman": [
+     "E11",
+     "E12",
+     "A7"
+    ],
+    "regime-de-preuve": [
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "L'armée héréditaire et les lètes : la Notitia dignitatum est un posé (CA), une autorité (PR), la trace la plus précise du texte (RP) ; l'analogie avec l'émigration moderne (§14) n'a pas d'équivalent en preuve."
+  },
+  {
+   "id": "K8",
+   "ancrage": "§17-19",
+   "objets": {
+    "carte-argumentative": [
+     "E31",
+     "E32",
+     "E33"
+    ],
+    "carte-rhetorique-perelman": [
+     "E13",
+     "E14"
+    ],
+    "regime-de-preuve": [
+     "F29",
+     "F30",
+     "F31"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Concession des invasions ennemies sans postérité : chronologie de notoriété, e silentio sur leurs traces."
+  },
+  {
+   "id": "K9",
+   "ancrage": "§20-22",
+   "objets": {
+    "carte-argumentative": [
+     "E34",
+     "E35",
+     "E36",
+     "E37"
+    ],
+    "carte-rhetorique-perelman": [
+     "E15"
+    ],
+    "regime-de-preuve": [
+     "F32",
+     "F33",
+     "F34",
+     "F35",
+     "F36",
+     "F37",
+     "F38"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Wisigoths, Burgondes, Francs au service de l'empire : Jornandès, lettres de Sigismond, prologue de la loi salique."
+  },
+  {
+   "id": "K10",
+   "ancrage": "§23",
+   "objets": {
+    "carte-argumentative": [
+     "E38",
+     "E39"
+    ],
+    "carte-rhetorique-perelman": [
+     "E16",
+     "D4"
+    ],
+    "regime-de-preuve": [
+     "F39",
+     "F40"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La lettre de Rémi : analyse lexicale (PR), posé (CA), critique interne de datation (RP), seul cas de critique externe explicite du texte."
+  },
+  {
+   "id": "K11",
+   "ancrage": "§24-26",
+   "objets": {
+    "carte-argumentative": [
+     "E40",
+     "E41",
+     "E42",
+     "E43"
+    ],
+    "carte-rhetorique-perelman": [
+     "A8",
+     "D5",
+     "E17",
+     "D6",
+     "E18"
+    ],
+    "regime-de-preuve": [
+     "F41",
+     "F42",
+     "F43",
+     "F44"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La survie de l'empire après 476 est portée par deux dissociations côté Perelman ; côté preuve, par des paroles de chefs non localisées et une datation consulaire renvoyée à Monod."
+  },
+  {
+   "id": "K12",
+   "ancrage": "§27-28",
+   "objets": {
+    "carte-argumentative": [
+     "E44",
+     "E45",
+     "E46",
+     "E47"
+    ],
+    "carte-rhetorique-perelman": [
+     "E19",
+     "E20",
+     "D7"
+    ],
+    "regime-de-preuve": [
+     "F45",
+     "F46",
+     "F47"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Salvien disqualifié : les trois couches convergent ; le régime de preuve note un contre-indice signalé et discuté (T20)."
+  },
+  {
+   "id": "K13",
+   "ancrage": "§29-31, n. 6",
+   "objets": {
+    "carte-argumentative": [
+     "E48",
+     "E49",
+     "E50",
+     "E51"
+    ],
+    "carte-rhetorique-perelman": [],
+    "regime-de-preuve": [
+     "F48",
+     "F49"
+    ]
+   },
+   "classement": "absence",
+   "verdict": null,
+   "note": "Clovis contre les trois autres armées : argumentation sans procédé rhétorique relevé ; preuve en note (Rodez) seulement pour la réserve sur le clergé."
+  },
+  {
+   "id": "K14",
+   "ancrage": "§32-34",
+   "objets": {
+    "carte-argumentative": [
+     "E52",
+     "E53",
+     "E54",
+     "E55",
+     "E56",
+     "E57"
+    ],
+    "carte-rhetorique-perelman": [
+     "E21",
+     "E22",
+     "E23",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F50",
+     "F51",
+     "F52",
+     "F53",
+     "F54",
+     "F55"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "La thèse intermédiaire (générations sujettes de l'empire) : critique explicite de Grégoire pour en garder le noyau (CA, PR) ; le régime de preuve juge la généralisation à « quatre ou cinq générations » plus forte que deux chroniqueurs et des titres."
+  },
+  {
+   "id": "K15",
+   "ancrage": "§35-37",
+   "objets": {
+    "carte-argumentative": [
+     "E58",
+     "E59",
+     "E60",
+     "E61",
+     "E62",
+     "E63"
+    ],
+    "carte-rhetorique-perelman": [
+     "E24",
+     "A9",
+     "E25",
+     "E26",
+     "E27",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F56",
+     "F57",
+     "F58",
+     "F59",
+     "F60"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La thèse « ni invasion ni conquête » s'appuie, côté preuve, sur « d'innombrables documens » non identifiés (T26), que Perelman lit comme lieu de quantité ; le massacre d'Auvergne est un contre-indice retourné."
+  },
+  {
+   "id": "K16",
+   "ancrage": "§38",
+   "objets": {
+    "carte-argumentative": [
+     "E64"
+    ],
+    "carte-rhetorique-perelman": [],
+    "regime-de-preuve": [
+     "F61",
+     "F62"
+    ]
+   },
+   "classement": "absence",
+   "verdict": null,
+   "note": "L'antériorité du servage : posé (CA), codes germaniques (RP), pas de procédé rhétorique relevé."
+  },
+  {
+   "id": "K17",
+   "ancrage": "§39-45, n. 7",
+   "objets": {
+    "carte-argumentative": [
+     "E65",
+     "E66",
+     "E67",
+     "E68",
+     "E69",
+     "E70",
+     "E93",
+     "E71",
+     "E72"
+    ],
+    "carte-rhetorique-perelman": [
+     "E28",
+     "E29",
+     "E30",
+     "E31",
+     "E32",
+     "T3"
+    ],
+    "regime-de-preuve": [
+     "F63",
+     "F64",
+     "F65",
+     "F66",
+     "F67",
+     "F68",
+     "F69",
+     "F70",
+     "F71",
+     "F72",
+     "F73",
+     "F74"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Pas de spoliation : la loi des Burgondes et sa note (titres 51 et 55) sont le cœur de la preuve dans les trois couches ; e silentio sur la spoliation (« ne pouvait passer inaperçu »)."
+  },
+  {
+   "id": "K18",
+   "ancrage": "§46-51, n. 8",
+   "objets": {
+    "carte-argumentative": [
+     "E73",
+     "E74",
+     "E75",
+     "E76",
+     "E77",
+     "E78",
+     "E79"
+    ],
+    "carte-rhetorique-perelman": [
+     "E33",
+     "E34",
+     "O1",
+     "E35",
+     "D8"
+    ],
+    "regime-de-preuve": [
+     "F75",
+     "F76",
+     "F77",
+     "F78",
+     "F79",
+     "F80",
+     "F81",
+     "F82",
+     "F83"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Égalité des Gaulois : l'objection du wehrgeld est prévue (CA, PR) ; le régime de preuve y voit un contre-indice des codes (T27→F79) écarté par une présomption, et un seul acte chiffré transmis par Dom Vaissette."
+  },
+  {
+   "id": "K19",
+   "ancrage": "§52-55",
+   "objets": {
+    "carte-argumentative": [
+     "E80",
+     "E81",
+     "E82",
+     "E83"
+    ],
+    "carte-rhetorique-perelman": [
+     "A10",
+     "E36",
+     "D9",
+     "E37",
+     "A11"
+    ],
+    "regime-de-preuve": [
+     "F84",
+     "F85",
+     "F86",
+     "F87"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "« Des armées, non des peuples » : une dissociation (PR) et un cadre (CA) ; côté preuve, une seule trace (Jornandès appelle les Wisigoths une armée) et une note."
+  },
+  {
+   "id": "K20",
+   "ancrage": "§56-59",
+   "objets": {
+    "carte-argumentative": [
+     "E84",
+     "E85",
+     "E86",
+     "E87"
+    ],
+    "carte-rhetorique-perelman": [
+     "E38",
+     "E39",
+     "D10",
+     "E40",
+     "E41",
+     "D11",
+     "T4"
+    ],
+    "regime-de-preuve": [
+     "F88",
+     "F89",
+     "F90",
+     "F91",
+     "F92",
+     "F93"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Ni liberté germanique : Tacite, le vase de Soissons, le code ripuaire, les monnaies ; les trois couches convergent sur ces exemples."
+  },
+  {
+   "id": "K21",
+   "ancrage": "§60-61",
+   "objets": {
+    "carte-argumentative": [
+     "E89",
+     "E88",
+     "E91",
+     "E90"
+    ],
+    "carte-rhetorique-perelman": [
+     "E42",
+     "E43",
+     "T5",
+     "E44",
+     "T6",
+     "E45"
+    ],
+    "regime-de-preuve": [
+     "F94",
+     "F95"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Conclusion : les thèses finales sont hors du domaine du régime de preuve, qui n'en retient que deux affirmations sans trace (continuité des mœurs, germe féodal dans l'empire)."
+  }
+ ]
+}

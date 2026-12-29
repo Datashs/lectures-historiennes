@@ -1,0 +1,32 @@
+contrat: 1
+grille: regime-de-preuve
+collection: preuve-historienne
+version: 1.1.0
+question: "Sur quelles traces repose ce que le texte tient pour établi, et par quelle chaîne de transmission ?"
+domaine:
+  valide_pour:
+    - "articles et chapitres d'histoire fondés sur des sources (archives, sources éditées, séries)"
+    - "rapports d'expertise historique"
+  pauvre_pour:
+    - "entretiens, essais, synthèses sans appareil de notes (relevé presque vide : c'est un résultat)"
+  non_valide_pour:
+    - "textes de fiction"
+    - "textes théoriques sans affirmation factuelle"
+portee: texte_entier
+objets:
+  affirmation_factuelle: enonce/fait
+  discours_rapporte: enonce/fait
+  trace: trace
+  mediation: trace/secondaire
+relations:
+  atteste: appuie          # de la trace (de) vers l'affirmation qu'elle soutient (vers)
+  recoupe: appuie
+  contre_indice: conteste
+  derive_de: derive_de
+  transmise_par: derive_de
+non_projetable:
+  - "chaîne de transmission maillon par maillon (production, survie, documentation, mobilisation), gardée en attributs"
+  - "mode d'inférence (attestation directe, indice, e silentio, fait réputé acquis…), gardé comme scheme"
+  - "critique pratiquée et son caractère explicite ou implicite"
+  - "modalisation et son adéquation aux traces"
+visualisation: "export/Regime-de-preuve-<texte>.html (graphe de la preuve et tableau)"

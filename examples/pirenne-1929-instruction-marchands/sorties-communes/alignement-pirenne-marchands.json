@@ -1,0 +1,348 @@
+{
+ "contrat": 1,
+ "texte": "Pirenne, L'Instruction des marchands (AHES, 1929)",
+ "date": "2026-12-13",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1-3, n. 1-2",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "E5",
+     "E6",
+     "E7"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "A2",
+     "D1",
+     "E1",
+     "E2",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La règle générale (§2) est une thèse pour la carte argumentative, une vérité et une présomption d'uniformité pour Perelman, une affirmation sans trace et trop forte pour le régime de preuve. Le tableau des mercatores des IXe-Xe siècles repose sur un renvoi de l'auteur à lui-même, dont la note avoue que l'étude reste à faire."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§4-6, n. 3-4",
+   "objets": {
+    "carte-argumentative": [
+     "E8",
+     "E9",
+     "E10"
+    ],
+    "carte-rhetorique-perelman": [
+     "E3",
+     "E4"
+    ],
+    "regime-de-preuve": [
+     "F7",
+     "F8"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Thèse adverse (Sombart, nommé en note), modestie (« coup de sonde ») et bornage aux origines : les trois grilles concordent."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§7-10, n. 5-9",
+   "objets": {
+    "carte-argumentative": [
+     "E11",
+     "E12",
+     "E13",
+     "E14",
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E19"
+    ],
+    "carte-rhetorique-perelman": [
+     "A3",
+     "D2",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F9",
+     "F10",
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15",
+     "F16",
+     "F17"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Les marchands mérovingiens instruits : une règle de justice (CA, PR) et un argument par l'absurde ; le régime de preuve note l'aveu (« la vraisemblance doit suffire ») et des traces qui passent par les travaux de l'auteur."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§11-13, n. 10",
+   "objets": {
+    "carte-argumentative": [
+     "E20",
+     "E21",
+     "E22",
+     "E23",
+     "E24",
+     "E25",
+     "E26"
+    ],
+    "carte-rhetorique-perelman": [
+     "E10",
+     "D3",
+     "E11",
+     "D4",
+     "E12",
+     "T3"
+    ],
+    "regime-de-preuve": [
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La thèse de 1922 reprise : « On peut prouver jusqu'à l'évidence » (autorité de l'auteur pour Perelman), mais la preuve n'est pas dans le texte ; la paléographie est invoquée en bloc."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§14-16 et note non numérotée",
+   "objets": {
+    "carte-argumentative": [
+     "E27",
+     "E28",
+     "E29",
+     "E30",
+     "E31",
+     "E32"
+    ],
+    "carte-rhetorique-perelman": [
+     "E13",
+     "E14"
+    ],
+    "regime-de-preuve": [
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F31"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Les clercs commis : questions rhétoriques et argument par le mot (PR) ; le seul document (coutumes de Saint-Omer) dit moins que le corps du texte (date, fonction de comptable)."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§17-19, n. 11-15",
+   "objets": {
+    "carte-argumentative": [
+     "E33",
+     "E34",
+     "E35",
+     "E36",
+     "E37",
+     "E38"
+    ],
+    "carte-rhetorique-perelman": [
+     "E15",
+     "E16",
+     "E17",
+     "A4",
+     "T4"
+    ],
+    "regime-de-preuve": [
+     "F32",
+     "F33",
+     "F34",
+     "F35",
+     "F36",
+     "F37"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "« Ici, il n'est plus besoin d'hypothèse » : l'anecdote d'Abundus est le seul texte formel, aussitôt généralisé ; le texte d'Ypres de 1253 est projeté un siècle en arrière."
+  },
+  {
+   "id": "K7",
+   "ancrage": "§20-26, n. 16-18",
+   "objets": {
+    "carte-argumentative": [
+     "E39",
+     "E40",
+     "E41"
+    ],
+    "carte-rhetorique-perelman": [
+     "E18",
+     "E19",
+     "D5"
+    ],
+    "regime-de-preuve": [
+     "F38",
+     "F39",
+     "F40",
+     "F41"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La Flandre première : affirmation modalisée et corrigée en note (« Peut-être cette affirmation est-elle trop catégorique ») ; Perelman ajoute la requalification du conflit en question « moderne et professionnelle »."
+  },
+  {
+   "id": "K8",
+   "ancrage": "§27-29, n. 19-28",
+   "objets": {
+    "carte-argumentative": [
+     "E42",
+     "E43",
+     "E44",
+     "E45",
+     "E46",
+     "E47",
+     "E48",
+     "E49"
+    ],
+    "carte-rhetorique-perelman": [
+     "E20",
+     "E21",
+     "E22",
+     "E23"
+    ],
+    "regime-de-preuve": [
+     "F42",
+     "F43",
+     "F44",
+     "F45",
+     "F46",
+     "F47",
+     "F48",
+     "F49",
+     "F50",
+     "F51",
+     "F52",
+     "F53"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Le cœur documentaire : chartes de Gand et d'Ypres citées en latin, authenticité défendue, date corrigée. Mais l'e silentio de la n. 21 devient un fait dans le corps, et la lecture « bourgeoise » de la charte de 1179 n'est pas ce que dit le latin cité."
+  },
+  {
+   "id": "K9",
+   "ancrage": "§30-32, n. 29-33",
+   "objets": {
+    "carte-argumentative": [
+     "E50",
+     "E51",
+     "E52",
+     "E53",
+     "E54"
+    ],
+    "carte-rhetorique-perelman": [
+     "T5",
+     "E24"
+    ],
+    "regime-de-preuve": [
+     "F54",
+     "F55",
+     "F56",
+     "F57",
+     "F58",
+     "F59"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Deux villes valent pour « toutes, grandes et petites » (CA : induction ; PR : modèle) ; le régime de preuve marque la généralisation et les traces hors bornage (1301)."
+  },
+  {
+   "id": "K10",
+   "ancrage": "§33-35, n. 34-37",
+   "objets": {
+    "carte-argumentative": [
+     "E55",
+     "E56",
+     "E57"
+    ],
+    "carte-rhetorique-perelman": [
+     "E25",
+     "E26"
+    ],
+    "regime-de-preuve": [
+     "F23",
+     "F60",
+     "F61",
+     "F62",
+     "F63",
+     "F64"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Les méthodes : un manuscrit de modèles de lettres, sa cursive (bouclage du §13), la langue vulgaire ; preuves modalisées, un seul manuscrit."
+  },
+  {
+   "id": "K11",
+   "ancrage": "§36",
+   "objets": {
+    "carte-argumentative": [
+     "E58",
+     "E59",
+     "E60"
+    ],
+    "carte-rhetorique-perelman": [
+     "E27",
+     "A5",
+     "T6"
+    ],
+    "regime-de-preuve": [
+     "F65",
+     "F66",
+     "F67"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Conclusion : « ces quelques notes suffisent », puis « prouve jusqu'à l'évidence ». Le régime de preuve suit la seconde affirmation jusqu'à la règle du §2 et à la note 2 ; la date « vers le viie siècle » contredit le §13."
+  }
+ ]
+}

@@ -1,0 +1,1674 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "Lavisse, La Bataille de Bouvines (Journal des débats, 1888)",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-13",
+ "portee": "texte entier (§1-89 et notes 1-4)",
+ "sections": {
+  "I": "Ouverture : la commande et les lectures (§1-3)",
+  "F": "I. La France naissante et ce qui était en jeu (§4-21)",
+  "N": "II. Les ennemis de la France (§22-31)",
+  "P": "III. Avant la bataille (§32-42)",
+  "B": "IV-VI. La bataille (§43-74)",
+  "S": "VII. Le retour et le sens de la victoire (§75-89)",
+  "T": "Thèses (§21, §52, §84, §86, §88-89)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Commande : le général de Galliffet, président d'un comité de commémoration, demande à l'auteur de « faire quelque chose sur la bataille ».",
+   "ancrage": "§2",
+   "citation": "il me demanda de « faire quelque chose sur la bataille »",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "I",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Posture : l'auteur accepte en soldat (« trop heureux de servir un moment sous ses ordres »).",
+   "ancrage": "§2",
+   "citation": "que j’étais trop heureux de servir un moment sous ses ordres",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "I",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Lectures : les « vieux auteurs contemporains et témoins » et la restitution de Delpech (1886).",
+   "ancrage": "§3",
+   "citation": "J’ai donc relu les vieux auteurs contemporains et témoins de l’action de Bouvines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La France naissait à peine : elle n'est pas si vieille que nous le croyons.",
+   "ancrage": "§5",
+   "citation": "La France naissait à peine ; car elle n’est pas si vieille que nous le croyons",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Capétiens, première race royale française, étaient de « tout petits rois » sans argent ni force, entourés de vassaux.",
+   "ancrage": "§6",
+   "citation": "Ils nous avaient donné, avant le vainqueur de Bouvines, six rois, de tout petits rois",
+   "statut": "explicite"
+  },
+  {
+   "id": "E6",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Philippe a pris à Jean d'Angleterre Normandie, Poitou, Maine, Touraine et Anjou, triplant son domaine.",
+   "ancrage": "§7",
+   "citation": "Philippe avait pris à ce vassal roi, Jean d’Angleterre, la Normandie, le Poitou, le Maine, la Touraine et l’Anjou",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Richesse des provinces conquises (Rouen, Caen, Tours, Angers), décrite par des citations de témoins.",
+   "ancrage": "§8",
+   "citation": "La Normandie était la plus belle province de la chrétienté",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "F",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Règle : la France naissante n'avait pas conscience d'elle-même ; « prendre garde ici d'usurper sur l'avenir ».",
+   "ancrage": "§10",
+   "citation": "il faut prendre garde ici d’usurper sur l’avenir",
+   "statut": "explicite"
+  },
+  {
+   "id": "E9",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La féodalité complique les sentiments : droits et devoirs immédiats sur un fond d'idées très générales.",
+   "ancrage": "§10",
+   "citation": "C’était le propre de la féodalité de compliquer les sentimens comme les conditions des hommes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Normands se savaient du royaume de France mais acceptaient que leur duc fût roi d'Angleterre ; ils ne haïssaient pas l'Anglais.",
+   "ancrage": "§11",
+   "citation": "Ils ne haïssaient pas l’Anglais, n’ayant aucune raison de le haïr",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le roi d'Angleterre ne se sentait pas anglais : Angevin, de langue française, enterré à Fontevrault.",
+   "ancrage": "§12",
+   "citation": "Le roi d’Angleterre lui-même ne se sentait pas anglais",
+   "statut": "explicite"
+  },
+  {
+   "id": "E12",
+   "section": "F",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Règle : ne pas introduire trop tôt les haines entre peuples ; dépouiller nos sentiments d'aujourd'hui.",
+   "ancrage": "§13",
+   "citation": "Ne les introduisons pas trop tôt dans l’histoire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le royaume est incomplet (Lorraine en terre d'empire) et les hauts barons connaissent à peine le roi.",
+   "ancrage": "§13",
+   "citation": "combien de seigneurs français connaissaient à peine leur suzerain le roi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Suger se vante que le pouvoir de Louis VI s'étende « jusqu'au fond du Berri » ; Louis VII s'étonne de l'hommage de l'évêque de Mende.",
+   "ancrage": "§15",
+   "citation": "la puissance du roi s’étend « jusqu’au fond du Berri ! »",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Des parties du royaume étaient plus loin de Paris que l'Amérique ou l'Inde aujourd'hui.",
+   "ancrage": "§16",
+   "citation": "Des parties du royaume de France étaient plus loin de Paris que ne se trouve aujourd’hui l’Amérique ou l’Inde",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Aussi les conquêtes de Philippe étaient-elles décisives : elles armaient d'une force réelle la puissance idéale du roi.",
+   "ancrage": "§17",
+   "citation": "Elles armaient d’une force réelle la puissance idéale du roi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "F",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Philippe gagne partout : hommages en Périgord, profits de la croisade albigeoise, Amiénois et Vermandois pris au comte de Flandre.",
+   "ancrage": "§19",
+   "citation": "Philippe gagne, gagne toujours",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Un « grand rêve vague » : peut-être la frontière de la Gaule, peut-être la restauration de l'empire de Charlemagne.",
+   "ancrage": "§19",
+   "citation": "Un grand rêve vague hante son esprit",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "F",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les Français du XIIIe siècle « veulent déjà » une France glorieuse et refusent que l'empereur traite leur roi de regulus.",
+   "ancrage": "§20",
+   "citation": "Ces Français du treizième siècle veulent déjà que leur France soit glorieuse",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les ennemis : l'Anglais, le Flamand, l'empereur d'Allemagne ; Jean, battu dans l'Ouest, est représenté par Salisbury.",
+   "ancrage": "§23",
+   "citation": "L’Anglais, d’abord ; puis le Flamand ; puis l’empereur d’Allemagne",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Otton, excommunié, délaissé, ne règne plus guère que sur Brunswick ; il combat pour sa couronne.",
+   "ancrage": "§26",
+   "citation": "Otton ne régnait plus guère que sur son patrimoine de Brunswick",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "N",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La guerre est un épisode de la lutte des deux pouvoirs : César et saint Pierre à Bouvines.",
+   "ancrage": "§27",
+   "citation": "César et saint Pierre allaient se rencontrer à Bouvines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "N",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "« Mais, à Bouvines, il y a aussi du moderne » : coalition payée par l'Angleterre, Pays-Bas contre nous, zone indécise, projet de partage.",
+   "ancrage": "§28",
+   "citation": "déjà l’or de la perfide Albion !",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "N",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "« Il n'y a rien de nouveau sous le soleil » : on voulait annexer la France à la Belgique.",
+   "ancrage": "§29",
+   "citation": "La pauvre France paraissait à peine qu’on la voulait annexer à la Belgique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E25",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Effectifs : Salisbury une trentaine de mille hommes, la Flandre 40 000 fantassins ; Philippe environ 25 000 ; un contre trois.",
+   "ancrage": "§31",
+   "citation": "Il allait combattre un contre trois",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Philippe, inférieur en infanterie, met son espoir dans la chevalerie et cherche la plaine ; un poète : « Tu, Gallice, pugna, semper eques ».",
+   "ancrage": "§32",
+   "citation": "Il avait mis tout son espoir en sa chevalerie et en sa cavalerie",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Manœuvre : pointe vers Tournai, puis retraite vers Péronne pour attirer l'ennemi sur un champ favorable.",
+   "ancrage": "§35",
+   "citation": "voulant attirer l’ennemi sur un champ favorable",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le 27 juillet, à midi, l'arrière-garde est attaquée près du pont de Bouvines pendant que le roi se repose.",
+   "ancrage": "§36",
+   "citation": "Le 27 juillet, l’avant-garde française, composée surtout de milices que précédait l’oriflamme, avait franchi le pont de Bouvines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Critique : il n'est pas vrai que le roi déposa sa couronne sur l'autel pour l'offrir au plus vaillant.",
+   "ancrage": "§37",
+   "citation": "Il n’est pas vrai qu’il déposa sa couronne sur l’autel pour l’offrir au plus vaillant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "P",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "La prière que prête au roi « un chantre français » est rapportée sans être garantie (« Je voudrais bien qu'il eût dit »).",
+   "ancrage": "§38",
+   "citation": "Je voudrais bien qu’il eût dit la prière que lui prête un chantre français de la bataille",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Sermon du roi (Otton excommunié sera vaincu), bénédiction des chevaliers, psaumes du chapelain en larmes.",
+   "ancrage": "§41",
+   "citation": "Le roi, élevant la main, les bénit",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Source : le chapelain Guillaume le Breton, qui a conté la bataille en prose et en vers.",
+   "ancrage": "§42",
+   "citation": "Ainsi parle le propre chapelain de Philippe, Guillaume le Breton, qui nous a conté la bataille en prose et en vers",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Scènes à proposer aux artistes : le roi « à la fois prêtre et chevalier, Moïse et Aaron ».",
+   "ancrage": "§42",
+   "citation": "Mais quelles scènes à tenter les artistes de la commémoration de Bouvines !",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Ordre de bataille des deux ailes et des centres ; infanterie impériale trois fois plus profonde.",
+   "ancrage": "§46",
+   "citation": "en masse trois fois plus profonde chez les Impériaux que chez les Français",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Guérin, évêque de Senlis, « chef d'état-major général », commanda la journée et trouva le plan sur le terrain.",
+   "ancrage": "§49",
+   "citation": "Ce ne fut pas le roi qui commanda la journée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Otton, cédant à la colère, voulait jeter ses forces sur le centre pour saisir le roi.",
+   "ancrage": "§51",
+   "citation": "voulait jeter sur le centre français les plus grandes forces possibles",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Raisons de la victoire : sections mobiles, cavalerie échelonnée, troupes de soutien, escrime plus adroite ; bravoure égale.",
+   "ancrage": "§52",
+   "citation": "Elle était formée par sections qui se déplaçaient aisément et combinaient rapidement les troupes à pied et les troupes à cheval",
+   "statut": "explicite"
+  },
+  {
+   "id": "E38",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "À droite, Champagne arrête Ferrand ; Saint-Pol charge à revers et dégage un chevalier.",
+   "ancrage": "§54",
+   "citation": "Ici, Saint-Pol est le héros de la journée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E39",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Au centre, le roi est jeté à bas par un crochet de pique et sauvé par ses chevaliers et Guillaume des Barres.",
+   "ancrage": "§57",
+   "citation": "une poussée le fait tomber sous son cheval",
+   "statut": "explicite"
+  },
+  {
+   "id": "E40",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Guillaume des Barres poursuit Otton, qui s'enfuit jusqu'à Valenciennes.",
+   "ancrage": "§60",
+   "citation": "Otton continua de courir en effet, et ne s’arrêta qu’à Valenciennes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E41",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "À gauche, Salisbury met Ponthieu en désordre ; l'évêque de Beauvais l'abat d'un coup de masse.",
+   "ancrage": "§66",
+   "citation": "entre autres celle de Salisbury",
+   "statut": "explicite"
+  },
+  {
+   "id": "E42",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La victoire se décide à l'aile droite : Ferrand se rend ; débandade générale ; les 700 Brabançons sont tués.",
+   "ancrage": "§68",
+   "citation": "La victoire enfin se décida, là où les Français avaient pris l’offensive, à l’aile droite",
+   "statut": "explicite"
+  },
+  {
+   "id": "E43",
+   "section": "B",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Boulogne, dernier combattant, est pris après une ruse.",
+   "ancrage": "§73",
+   "citation": "Boulogne, qui le reconnaît, se rend à lui",
+   "statut": "explicite"
+  },
+  {
+   "id": "E44",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Retour triomphal : villes tendues de soie, moissonneurs, « Ferrand, te voilà ferré ! » ; sept jours de fête à Paris.",
+   "ancrage": "§75",
+   "citation": "Ferrand, te voilà ferré !",
+   "statut": "explicite"
+  },
+  {
+   "id": "E45",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Lettre du roi à l'Université : « nous venons d'échapper au plus grave danger ».",
+   "ancrage": "§76",
+   "citation": "car nous venons d’échapper au plus grave danger qui nous puisse menacer !",
+   "statut": "explicite"
+  },
+  {
+   "id": "E46",
+   "section": "S",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "L'auteur avoue sa difficulté à se représenter l'état d'esprit des festoyeurs.",
+   "ancrage": "§77",
+   "citation": "Comme je voudrais pouvoir bien me représenter l’état d’esprit de ceux qui festoyaient ainsi !",
+   "statut": "explicite"
+  },
+  {
+   "id": "E47",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Souvenir personnel : la joie nationale de 1859, la douleur de 1871.",
+   "ancrage": "§78",
+   "citation": "En 1859, la joie éclairait tous les visages",
+   "statut": "explicite"
+  },
+  {
+   "id": "E48",
+   "section": "S",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Une émotion nationale simultanée suppose la nature, les siècles, la politique des rois et la Révolution.",
+   "ancrage": "§79",
+   "citation": "il a fallu la collaboration de la nature, du temps et de l’action des hommes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E49",
+   "section": "S",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les Français du XIIIe siècle ne voyaient pas l'unité du sol ; leur regard s'arrêtait aux frontières de fiefs.",
+   "ancrage": "§80",
+   "citation": "ils n’avaient ni devant les yeux ni dans l’esprit la carte de notre France",
+   "statut": "explicite"
+  },
+  {
+   "id": "E50",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La bataille a réjoui grands et petits : honneur du chef de guerre, maître victorieux, féodaux châtiés.",
+   "ancrage": "§82",
+   "citation": "Elle a réjoui les grands et les petits, les nobles et les vilains",
+   "statut": "explicite"
+  },
+  {
+   "id": "E51",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Opinion examinée : la collaboration des trois ordres à Bouvines aurait donné l'idée d'une nation.",
+   "ancrage": "§83",
+   "citation": "ait rapproché les trois ordres et leur ait donné l’idée d’une nation",
+   "statut": "attribue"
+  },
+  {
+   "id": "E52",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Il n'y avait pas d'ordres constitués ; la théorie des trois ordres n'était pas faite ; chaque commune venait comme vassal.",
+   "ancrage": "§83",
+   "citation": "Il n’y avait pas, au début du treizième siècle, d’ordres nettement constitués",
+   "statut": "explicite"
+  },
+  {
+   "id": "E53",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les miliciens se sont « sans doute » complu au récit de leurs exploits, mais la notion d'ordre était obscure pour les communes.",
+   "ancrage": "§84",
+   "citation": "se sont complus sans doute au récit des exploits des gens de commune",
+   "statut": "explicite"
+  },
+  {
+   "id": "E54",
+   "section": "S",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Tous ont goûté « cette fleur d'orgueil » et se sont sentis grandis en la personne du roi.",
+   "ancrage": "§85",
+   "citation": "Ils se sont sentis grands et glorifiés en la personne du roi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E55",
+   "section": "S",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Contrefactuel : vaincu, de combien d'années la France eût-elle été retardée ?",
+   "ancrage": "§86",
+   "citation": "qui sait de combien d’années la France eût été retardée ?",
+   "statut": "explicite"
+  },
+  {
+   "id": "E56",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La journée fut célébrée dans le domaine, à Rome, en Terre sainte, partout où il y avait des chevaliers.",
+   "ancrage": "§88",
+   "citation": "à Rome où la défaite de l’empereur excommunié compta comme une victoire de l’apôtre Pierre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E57",
+   "section": "S",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Engagement : l'auteur se fait gloire de quêter pour la commémoration (n. 4 : adresse des souscriptions).",
+   "ancrage": "§89",
+   "citation": "Je me fais gloire de quêter pour l’Œuvre de la commémoration de cette journée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E58",
+   "section": "S",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Posture finale : laisser la bataille « dans son jour indécis », loin de la netteté crue des faits modernes.",
+   "ancrage": "§89",
+   "citation": "mettre cette grande action dans son jour indécis, loin de la netteté crue des faits modernes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E59",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 3 : Gérard la Truie était un baron de Lorraine, d'après des documents communiqués par le comte de Pange, qui prépare un travail sur le patriotisme français en Lorraine.",
+   "ancrage": "§37, n. 3",
+   "citation": "était un baron de Lorraine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E60",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : à Bouvines étaient en jeu la haute idée de la France et les résultats de la politique de Philippe-Auguste.",
+   "ancrage": "§21",
+   "citation": "c’est tout cela qui était en question, le jour de la bataille de Bouvines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E61",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : Philippe vainquit un contre trois parce que son armée était mieux commandée et plus mobile.",
+   "ancrage": "§52",
+   "citation": "Il allait être vaincu, parce que notre armée était mieux commandée que la sienne et plus mobile",
+   "statut": "explicite"
+  },
+  {
+   "id": "E62",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse négative : Bouvines n'a pas fondé la nation des trois ordres ; « La fusion des trois ordres, consommée en juin 1789, n'a pas commencé en juillet 1214 ».",
+   "ancrage": "§84",
+   "citation": "La fusion des trois ordres, consommée en juin 1789, n’a pas commencé en juillet 1214",
+   "statut": "explicite"
+  },
+  {
+   "id": "E63",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : l'unité de la nation naissante est dans le roi seul, qui représentait la France à Bouvines.",
+   "ancrage": "§86",
+   "citation": "C’est en lui, le roi, en lui seul, qu’est l’unité de la nation naissante",
+   "statut": "explicite"
+  },
+  {
+   "id": "E64",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale : Bouvines a donné au pays la sécurité de son berceau et une belle figure ; cette gloire « sacra la vraie France », d'où le devoir de mémoire nationale.",
+   "ancrage": "§88",
+   "citation": "cette gloire sacra la vraie France, celle dont l’histoire, sans interruption, continuera jusqu’à nous",
+   "statut": "explicite"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E1",
+   "vers": "E3",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La commande déclenche les lectures (« Et, pour obéir au général »).",
+   "incertaine": false
+  },
+  {
+   "de": "E2",
+   "vers": "E1",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Réponse à la commande.",
+   "incertaine": false
+  },
+  {
+   "de": "E5",
+   "vers": "E4",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les Capétiens, première race royale, étaient faibles.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Six petits rois sans argent ni force montrent une France à peine née.",
+    "fondement": "Absent (aucune source sur les Capétiens).",
+    "modalisation": "« de tout petits rois »."
+   }
+  },
+  {
+   "de": "E13",
+   "vers": "E4",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Royaume incomplet, barons indépendants.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Un royaume sans la Lorraine et des barons qui ignorent le roi ne forment pas encore la France.",
+    "fondement": "Absent.",
+    "modalisation": "« combien de seigneurs »."
+   }
+  },
+  {
+   "de": "E14",
+   "vers": "E15",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "autorité",
+   "justification": "Suger et Louis VII mesurent l'éloignement.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Si le ministre et le roi s'étonnent du Berri et du Gévaudan, ces pays étaient au bout du monde.",
+    "fondement": "Suger et un acte de Louis VII, cités sans référence.",
+    "modalisation": "« sur un ton d'emphase »."
+   }
+  },
+  {
+   "de": "E15",
+   "vers": "E4",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "analogie / règle de justice",
+   "justification": "La distance mesure la faiblesse du lien.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "La distance vécue d'alors équivaut à celle de l'Amérique ou de l'Inde aujourd'hui.",
+    "fondement": "Absent (comparaison de l'auteur).",
+    "modalisation": "Indicatif sans réserve."
+   }
+  },
+  {
+   "de": "E8",
+   "vers": "E10",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle d'anti-anachronisme commande la lecture des Normands.",
+   "incertaine": false
+  },
+  {
+   "de": "E9",
+   "vers": "E10",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "La féodalité rend compatibles fidélité au royaume et au duc-roi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Des liens féodaux immédiats laissent coexister l'idée générale du royaume et l'obéissance au duc.",
+    "fondement": "Absent.",
+    "modalisation": "« ceci est l'idée générale »."
+   }
+  },
+  {
+   "de": "E11",
+   "vers": "E10",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "a fortiori",
+   "justification": "Le roi d'Angleterre lui-même est français.",
+   "incertaine": false,
+   "garantie": {
+    "type": "a fortiori",
+    "statut": "explicite",
+    "regle": "Si le roi d'Angleterre ne se sent pas anglais, ses sujets normands n'ont pas à haïr l'Anglais.",
+    "fondement": "Lieu de sépulture, langue, résidence (notoriété).",
+    "modalisation": "« si l'on peut dire »."
+   }
+  },
+  {
+   "de": "E10",
+   "vers": "E12",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Les Normands sans haine illustrent la règle.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "Du cas normand à la règle : pas de haines entre peuples avant les nations.",
+    "fondement": "Le cas normand seul.",
+    "modalisation": "« Ne les introduisons pas trop tôt »."
+   }
+  },
+  {
+   "de": "E12",
+   "vers": "E4",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "définition / qualification",
+   "justification": "La règle situe la France au « point du perpétuel devenir ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Une France sans haines nationales est une France encore indécise.",
+    "fondement": "Absent.",
+    "modalisation": "« ce je ne sais quoi d'indécis »."
+   }
+  },
+  {
+   "de": "E6",
+   "vers": "E16",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "causalité",
+   "justification": "Les conquêtes sur Jean.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Des terres, des contribuables et des vassaux nouveaux donnent au roi une force réelle.",
+    "fondement": "Absent.",
+    "modalisation": "« si importantes »."
+   }
+  },
+  {
+   "de": "E7",
+   "vers": "E6",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Richesse des provinces prises.",
+   "incertaine": false
+  },
+  {
+   "de": "E4",
+   "vers": "E16",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« C'est pourquoi » : l'importance des conquêtes suppose la faiblesse initiale.",
+   "incertaine": false
+  },
+  {
+   "de": "E17",
+   "vers": "E60",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les gains de Philippe.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Des gains sur tous les points cardinaux font un résultat acquis à défendre.",
+    "fondement": "Absent.",
+    "modalisation": "« gagne toujours »."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E60",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "La puissance réelle du roi est en jeu.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "« ces ambitions en même temps que les résultats acquis ».",
+    "fondement": "§ 17.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E18",
+   "vers": "E60",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "Les ambitions du roi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Reprise des ambitions du § 19.",
+    "fondement": "Poètes et savants de la cour, non nommés.",
+    "modalisation": "« Peut-être », « peut-être »."
+   }
+  },
+  {
+   "de": "E19",
+   "vers": "E60",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "La haute idée de la France.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Reprise de « cette haute idée de la France ».",
+    "fondement": "Absent (le regulus impérial n'est pas sourcé).",
+    "modalisation": "« déjà »."
+   }
+  },
+  {
+   "de": "E12",
+   "vers": "E19",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La règle du § 13 devrait borner le « déjà » du § 20 ; le texte ne fait pas le lien.",
+   "incertaine": true
+  },
+  {
+   "de": "E21",
+   "vers": "E22",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "définition / qualification",
+   "justification": "Otton excommunié, combattant pour sa couronne.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "« donc » : un empereur excommunié contre l'allié du pape fait de la guerre un épisode de la lutte des deux pouvoirs.",
+    "fondement": "Absent.",
+    "modalisation": "« donc »."
+   }
+  },
+  {
+   "de": "E20",
+   "vers": "E23",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La composition de la coalition.",
+   "incertaine": false
+  },
+  {
+   "de": "E23",
+   "vers": "E24",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "analogie / règle de justice",
+   "justification": "Les traits « modernes ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Les mêmes alliances contre la France en 1214 et au XIXe siècle montrent qu'il n'y a « rien de nouveau ».",
+    "fondement": "Absent (aucune source sur le projet de partage ni sur le rôle de l'or anglais).",
+    "modalisation": "« déjà », « Il n'y a rien de nouveau sous le soleil »."
+   }
+  },
+  {
+   "de": "E12",
+   "vers": "E23",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Tension : la règle de ne pas introduire trop tôt les haines entre peuples, puis « déjà l'or de la perfide Albion ».",
+   "incertaine": true
+  },
+  {
+   "de": "E21",
+   "vers": "E25",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Otton n'a que peu de chevaliers allemands, mais l'ennemi est nombreux.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E61",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le rapport un contre trois donne son sens à l'explication.",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E27",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Le choix de la plaine.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Pour faire valoir sa cavalerie, il faut attirer l'ennemi en plaine.",
+    "fondement": "Un poète (Guillaume le Breton, non nommé ici).",
+    "modalisation": "« sachant bien ce qu'il faisait »."
+   }
+  },
+  {
+   "de": "E27",
+   "vers": "E61",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "causalité",
+   "justification": "Le champ de bataille choisi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le terrain choisi favorise la cavalerie française.",
+    "fondement": "Le chapelain (« dignus cæde locus »).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E61",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Infanterie ennemie plus profonde.",
+   "incertaine": false
+  },
+  {
+   "de": "E35",
+   "vers": "E61",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "causalité",
+   "justification": "Guérin, vrai général.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Un « vrai général » donne un meilleur commandement.",
+    "fondement": "Absent (aucune source nommée sur Guérin).",
+    "modalisation": "« une des meilleures têtes de France »."
+   }
+  },
+  {
+   "de": "E36",
+   "vers": "E61",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "causalité",
+   "justification": "La colère d'Otton.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Un chef qui cède à la colère commande mal.",
+    "fondement": "Une maxime citée (« qui conseille mal ») et un mot d'Otton, sans source.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E37",
+   "vers": "E61",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "meilleure explication",
+   "justification": "Mobilité et organisation.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "La victoire d'une armée inférieure en nombre s'explique par sa mobilité et son commandement.",
+    "fondement": "Delpech (n. 2), implicite.",
+    "modalisation": "« Pour la bravoure, les adversaires se valaient »."
+   }
+  },
+  {
+   "de": "E38",
+   "vers": "E61",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Saint-Pol.",
+   "incertaine": false
+  },
+  {
+   "de": "E39",
+   "vers": "E61",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Le roi à terre, sauvé.",
+   "incertaine": false
+  },
+  {
+   "de": "E42",
+   "vers": "E61",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "La décision à l'aile droite, là où l'on attaquait.",
+   "incertaine": false
+  },
+  {
+   "de": "E40",
+   "vers": "E42",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "La fuite d'Otton n'arrête pas la lutte.",
+   "incertaine": false
+  },
+  {
+   "de": "E41",
+   "vers": "E42",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "L'aile gauche rétablie.",
+   "incertaine": false
+  },
+  {
+   "de": "E43",
+   "vers": "E42",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Fin du dernier combattant.",
+   "incertaine": false
+  },
+  {
+   "de": "E28",
+   "vers": "E61",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Surprise de l'arrière-garde.",
+   "incertaine": false
+  },
+  {
+   "de": "E29",
+   "vers": "E63",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "critique du témoignage",
+   "justification": "La couronne appartient à Dieu et à la race capétienne.",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Une légende est fausse si elle contredit ce que le roi pouvait faire de sa couronne.",
+    "fondement": "Absent (la légende n'est pas attribuée).",
+    "modalisation": "« Il n'est pas vrai »."
+   }
+  },
+  {
+   "de": "E30",
+   "vers": "E31",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La prière du chantre n'est pas garantie.",
+   "incertaine": false
+  },
+  {
+   "de": "E32",
+   "vers": "E31",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "autorité",
+   "justification": "Le chapelain témoin.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Le propre chapelain du roi, présent, rapporte la scène.",
+    "fondement": "Guillaume le Breton, sans œuvre ni passage.",
+    "modalisation": "« Ainsi parle »."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E33",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "définition / qualification",
+   "justification": "La scène de bénédiction.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Le roi qui bénit et combat est « Moïse et Aaron ».",
+    "fondement": "Absent.",
+    "modalisation": "Exclamation."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E63",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Le roi prêtre et chevalier.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Le § 86 reprend « le prêtre qui bénit et le soldat qui tue ».",
+    "fondement": "§ 41-42.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E1",
+   "vers": "E33",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La commande commémorative oriente vers les scènes à peindre.",
+   "incertaine": false
+  },
+  {
+   "de": "E44",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les fêtes du retour.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les fêtes des villes, des champs et de Paris montrent la joie de tous.",
+    "fondement": "Guillaume le Breton, implicite.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E45",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "autorité",
+   "justification": "La lettre du roi à l'Université.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Le roi lui-même dit le danger évité.",
+    "fondement": "Lettre citée sans référence.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E46",
+   "vers": "E49",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "L'aveu de difficulté ouvre la comparaison avec 1859 et 1871.",
+   "incertaine": false
+  },
+  {
+   "de": "E47",
+   "vers": "E48",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "1859 et 1871 comme exemples d'émotion nationale.",
+   "incertaine": false
+  },
+  {
+   "de": "E48",
+   "vers": "E49",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "argument par les conséquences",
+   "justification": "Les conditions d'une émotion nationale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Si l'émotion nationale suppose des siècles d'unification, elle ne pouvait exister en 1214.",
+    "fondement": "Absent (thèse générale de l'auteur).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E49",
+   "vers": "E62",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "reprise / conjonction",
+   "justification": "Pas de carte de la France dans les esprits.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "« Encore une fois, n'allons pas si vite. »",
+    "fondement": "§ 80.",
+    "modalisation": "« Je ne le crois pas »."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E62",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "définition / qualification",
+   "justification": "Pas d'ordres constitués.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Sans ordres constitués, pas de fusion des ordres.",
+    "fondement": "Absent (aucune source sur la théorie des trois ordres).",
+    "modalisation": "« Je ne le crois pas »."
+   }
+  },
+  {
+   "de": "E53",
+   "vers": "E62",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "meilleure explication",
+   "justification": "La notion d'ordre obscure pour les communes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Le récit des exploits ne fait pas une conscience d'ordre.",
+    "fondement": "Absent.",
+    "modalisation": "« sans doute »."
+   }
+  },
+  {
+   "de": "E62",
+   "vers": "E51",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "Réfutation de l'opinion du § 83.",
+   "incertaine": false
+  },
+  {
+   "de": "E50",
+   "vers": "E54",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "reprise / conjonction",
+   "justification": "La joie de tous.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "« Ce qui est vrai » reprend la joie générale.",
+    "fondement": "§ 82.",
+    "modalisation": "« Ce qui est vrai »."
+   }
+  },
+  {
+   "de": "E54",
+   "vers": "E63",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "définition / qualification",
+   "justification": "La gloire vécue en la personne du roi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Si tous se sentent grandis en lui, l'unité est dans le roi.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E62",
+   "vers": "E63",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "argument e silentio",
+   "justification": "Puisque la nation n'est pas dans les ordres, elle est dans le roi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument e silentio",
+    "statut": "reconstruite",
+    "regle": "Élimination : ni les ordres ni le peuple, donc le roi.",
+    "fondement": "§ 83-85.",
+    "modalisation": "« en lui seul »."
+   }
+  },
+  {
+   "de": "E9",
+   "vers": "E63",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le fond d'idées générales (le roi, le royaume) sous les liens féodaux.",
+   "incertaine": true
+  },
+  {
+   "de": "E55",
+   "vers": "E64",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "argument par les conséquences",
+   "justification": "Contrefactuel de la défaite.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Une défaite aurait retardé la France : la victoire l'a donc assurée.",
+    "fondement": "Absent.",
+    "modalisation": "« qui sait »."
+   }
+  },
+  {
+   "de": "E63",
+   "vers": "E64",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "reprise / conjonction",
+   "justification": "Le roi représentait la France.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Le roi vainqueur porte la France entière.",
+    "fondement": "§ 86.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E56",
+   "vers": "E64",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "La gloire répandue hors du royaume.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une gloire célébrée à Rome et en Terre sainte « sacre » la France.",
+    "fondement": "Absent (aucune source sur Rome ni la Terre sainte).",
+    "modalisation": "« partout »."
+   }
+  },
+  {
+   "de": "E60",
+   "vers": "E64",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "reprise / conjonction",
+   "justification": "Ce qui était en jeu a été gagné.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "reconstruite",
+    "regle": "Les enjeux du § 21 sont acquis par la victoire.",
+    "fondement": "§ 21.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E61",
+   "vers": "E64",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La victoire elle-même.",
+   "incertaine": false
+  },
+  {
+   "de": "E64",
+   "vers": "E57",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "argument par les conséquences",
+   "justification": "« C'est pourquoi le souvenir de Bouvines doit demeurer national. »",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Ce qui a sacré la France mérite un culte national.",
+    "fondement": "Absent.",
+    "modalisation": "« doit »."
+   }
+  },
+  {
+   "de": "E58",
+   "vers": "E64",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Le « jour indécis » borne la netteté de la thèse.",
+   "incertaine": false
+  },
+  {
+   "de": "E59",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "autorité",
+   "justification": "Un baron lorrain venu « tout exprès pour combattre les Allemands ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Des documents communiqués attestent la nationalité de Gérard et des sentiments français en Lorraine.",
+    "fondement": "Documents du comte de Pange, non décrits.",
+    "modalisation": "« Il résulte de documens »."
+   }
+  },
+  {
+   "de": "E12",
+   "vers": "E59",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La note sur le patriotisme lorrain est en tension avec la règle du § 13.",
+   "incertaine": true
+  },
+  {
+   "de": "E3",
+   "vers": "E32",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les « vieux auteurs » lus sont ceux qu'on cite ensuite.",
+   "incertaine": false
+  }
+ ]
+}

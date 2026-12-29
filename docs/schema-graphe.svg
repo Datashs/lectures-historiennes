@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="950" height="750" viewBox="0 0 950 750" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker>
+<marker id="arb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fd0"/></marker>
+</defs>
+<rect width="950" height="750" fill="#ffffff"/>
+<text x="30" y="44" font-size="22" font-weight="bold" fill="#222">Le graphe : des lectures typées, ancrées dans les mêmes paragraphes</text>
+<text x="30" y="70" font-size="14" fill="#555">Chaque grille produit sa couche ; les couches ne partagent que leurs ancrages (§n) et un vocabulaire pivot.</text>
+<rect x="518" y="100" width="60" height="470" rx="10" fill="#eef3fb"/>
+<rect x="710" y="100" width="60" height="470" rx="10" fill="#eef3fb"/>
+<line x1="30" y1="232" x2="925" y2="232" stroke="#e3e3e3"/>
+<text x="30" y="160" font-size="15" font-weight="bold" fill="#222">Carte argumentative</text>
+<text x="30" y="180" font-size="12" fill="#777">noyau : tout texte argumentatif</text>
+<line x1="30" y1="367" x2="925" y2="367" stroke="#e3e3e3"/>
+<text x="30" y="295" font-size="15" font-weight="bold" fill="#222">Carte rhétorique Perelman</text>
+<text x="30" y="315" font-size="12" fill="#777">noyau : tout texte argumentatif</text>
+<line x1="30" y1="502" x2="925" y2="502" stroke="#e3e3e3"/>
+<text x="30" y="430" font-size="15" font-weight="bold" fill="#222">Régime de preuve</text>
+<text x="30" y="450" font-size="12" fill="#777">ontologie locale : histoire</text>
+<text x="30" y="548" font-size="15" font-weight="bold" fill="#222">Paragraphes du texte</text>
+<text x="30" y="568" font-size="12" fill="#777">substrat commun, découpage déterministe</text>
+<rect x="335" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="356" y="552" font-size="12" text-anchor="middle" fill="#333">§1</text>
+<rect x="383" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="404" y="552" font-size="12" text-anchor="middle" fill="#333">§2</text>
+<rect x="431" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="452" y="552" font-size="12" text-anchor="middle" fill="#333">§3</text>
+<rect x="479" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="500" y="552" font-size="12" text-anchor="middle" fill="#333">§4</text>
+<rect x="527" y="530" width="42" height="34" rx="6" fill="#d6e4f7" stroke="#2f6fd0" stroke-width="2"/>
+<text x="548" y="552" font-size="12" text-anchor="middle" fill="#333">§5</text>
+<rect x="575" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="596" y="552" font-size="12" text-anchor="middle" fill="#333">§6</text>
+<rect x="623" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="644" y="552" font-size="12" text-anchor="middle" fill="#333">§7</text>
+<rect x="671" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="692" y="552" font-size="12" text-anchor="middle" fill="#333">§8</text>
+<rect x="719" y="530" width="42" height="34" rx="6" fill="#d6e4f7" stroke="#2f6fd0" stroke-width="2"/>
+<text x="740" y="552" font-size="12" text-anchor="middle" fill="#333">§9</text>
+<rect x="767" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="788" y="552" font-size="12" text-anchor="middle" fill="#333">§10</text>
+<rect x="815" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="836" y="552" font-size="12" text-anchor="middle" fill="#333">§11</text>
+<rect x="863" y="530" width="42" height="34" rx="6" fill="#fafafa" stroke="#c8c8c8" stroke-width="1"/>
+<text x="884" y="552" font-size="12" text-anchor="middle" fill="#333">§12</text>
+<line x1="404" y1="154" x2="404" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="548" y1="194" x2="548" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="740" y1="154" x2="740" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="884" y1="194" x2="884" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="356" y1="289" x2="356" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="548" y1="329" x2="548" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="692" y1="329" x2="692" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="740" y1="289" x2="740" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="548" y1="424" x2="548" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="500" y1="469" x2="500" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="596" y1="469" x2="596" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<line x1="692" y1="424" x2="692" y2="530" stroke="#2f6fd0" stroke-opacity="0.35" stroke-dasharray="2 4"/>
+<rect x="365.2" y="126" width="77.6" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="404" y="145" font-size="12" text-anchor="middle" fill="#222">prémisse</text>
+<rect x="516.0" y="166" width="64" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="548" y="185" font-size="12" text-anchor="middle" fill="#222">appui</text>
+<rect x="708.0" y="126" width="64" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="740" y="145" font-size="12" text-anchor="middle" fill="#222">thèse</text>
+<rect x="841.6" y="166" width="84.8" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="884" y="185" font-size="12" text-anchor="middle" fill="#222">objection</text>
+<rect x="288.4" y="261" width="135.2" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="356" y="280" font-size="12" text-anchor="middle" fill="#222">accord préalable</text>
+<rect x="512.8" y="301" width="70.4" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="548" y="320" font-size="12" text-anchor="middle" fill="#222">liaison</text>
+<rect x="638.8" y="301" width="106.4" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="692" y="320" font-size="12" text-anchor="middle" fill="#222">dissociation</text>
+<rect x="708.0" y="261" width="64" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="740" y="280" font-size="12" text-anchor="middle" fill="#222">thèse</text>
+<rect x="498.4" y="396" width="99.2" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="548" y="415" font-size="12" text-anchor="middle" fill="#222">affirmation</text>
+<rect x="464.8" y="441" width="70.4" height="28" rx="4" fill="#fff8ec" stroke="#b07a1e" stroke-width="1.4"/>
+<text x="500" y="460" font-size="12" text-anchor="middle" fill="#222">archive</text>
+<rect x="542.8" y="441" width="106.4" height="28" rx="4" fill="#fff8ec" stroke="#b07a1e" stroke-width="1.4"/>
+<text x="596" y="460" font-size="12" text-anchor="middle" fill="#222">ouvrage cité</text>
+<rect x="642.4" y="396" width="99.2" height="28" rx="14" fill="#ffffff" stroke="#444" stroke-width="1.4"/>
+<text x="692" y="415" font-size="12" text-anchor="middle" fill="#222">affirmation</text>
+<path d="M444.8,140.0 Q573.4,122.0 702.0,140.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="573.4" y="118.0" font-size="11" fill="#666" text-anchor="middle">appuie</text>
+<path d="M582.0,172.9 Q642.0,160.4 702.0,147.9" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="642.0" y="174.4" font-size="11" fill="#666" text-anchor="middle">appuie</text>
+<path d="M839.6,167.7 Q808.8,159.1 778.0,150.6" fill="none" stroke="#555" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ar)"/>
+<text x="808.8" y="175.1" font-size="11" fill="#666" text-anchor="middle">conteste</text>
+<path d="M425.6,275.0 Q563.8,275.0 702.0,275.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="503.8" y="269.0" font-size="11" fill="#666" text-anchor="middle">fonde</text>
+<path d="M585.2,307.2 Q643.6,295.1 702.0,282.9" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M710.0,300.0 Q714.2,296.5 718.4,293.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<path d="M516.0,440.0 Q522.4,434.0 528.8,428.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="496.4" y="440.0" font-size="11" fill="#666" text-anchor="middle">atteste</text>
+<path d="M580.0,440.0 Q573.6,434.0 567.2,428.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="599.6" y="440.0" font-size="11" fill="#666" text-anchor="middle">atteste</text>
+<path d="M640.4,410.0 Q622.0,410.0 603.6,410.0" fill="none" stroke="#555" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="622.0" y="402.0" font-size="11" fill="#666" text-anchor="middle">dépend de</text>
+<path d="M514,180 C478,180 478,315 514,315" fill="none" stroke="#2f6fd0" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/>
+<path d="M514,315 C478,315 478,410 514,410" fill="none" stroke="#2f6fd0" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/>
+<path d="M774,140 C810,140 810,275 774,275" fill="none" stroke="#2f6fd0" stroke-width="1.6" stroke-dasharray="1 4" stroke-linecap="round"/>
+<text x="790" y="262" font-size="11" fill="#2f6fd0">alignement</text>
+<text x="790" y="276" font-size="11" fill="#2f6fd0">(même §, type pivot)</text>
+<text x="30" y="610" font-size="13" font-weight="bold" fill="#222">Légende</text>
+<rect x="30" y="624" width="40" height="22" rx="4" fill="#fff8ec" stroke="#b07a1e" stroke-width="1.3"/>
+<text x="78" y="640" font-size="12" fill="#333">trace citée (source)</text>
+<line x1="30" y1="670" x2="70" y2="670" stroke="#2f6fd0" stroke-opacity="0.6" stroke-dasharray="2 4"/><text x="78" y="674" font-size="12" fill="#333">ancrage d’un objet dans un paragraphe (citation littérale vérifiable)</text>
+<text x="30" y="728" font-size="12" fill="#555">pour l’histoire) s’ajoutent au noyau sans le modifier.</text>
+<text x="30" y="710" font-size="12" fill="#555">Arêtes orientées de ce qui appuie (ou atteste) vers ce qui est visé. Les grilles d’un domaine (régime de preuve</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2YTlkOTk5OS0xMDQ5LTRlYTAtOWVlMS04N2E3ZmEwMzE2ZjQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaHxqpGbZtjY6UJzsy26pLrsAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpmZjY3ZGQ0Ny01ODg0LTRkM2ItYmM2OC0yMzllOTMwNTFkYjdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoDBJnkwpGSRijg8W1anX2LgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggz/gIjTY1JR9g0/UN6IBmqOUEDe1qVuQIeJARaqvcPzGkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaJSkp5o5D6HsR6nYQGpAZJEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYINldduW5oKDkyxdyQscQed2y9lxAvU8niBtJNFuBGGcIZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSpbZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjZhOWQ5OTk5LTEwNDktNGVhMC05ZWUxLTg3YTdmYTAzMTZmNC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmUyZmEyZDhhLWNhZDktNGZiYi04ZDgwLWY3MmE2YWFhNjkyMnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDP+AiNNjUlH2DT9Q3ogGao5QQN7WpW5Ah4kBFqq9w/MaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggsVB1Q8yk2NNa9YHv03lpj9smiqdAtwYaHVYNeZKWtBiiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg+olxtUEQ67H78TNHINekcskLuTQziXAX5PYHf/sGz390Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQK2GvA6LgqDTrNs0LgRSO0L0jRGx6BNHeF3fJ0fjtDttgNAsd/A2yKRj/5qGKmnljR+ereMqzH5qlMDgsEAigtU=</c2pa:manifest></metadata></svg>

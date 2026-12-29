@@ -1,0 +1,226 @@
+{
+ "contrat": 1,
+ "texte": "Viard, L'Ostrevant (BEC, 1921)",
+ "date": "2026-12-13",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1-2, n. 1-6",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "E5",
+     "E6",
+     "E7"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "A2",
+     "E1",
+     "A3",
+     "E2",
+     "E3"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Le rattachement de 870 est un posé appuyé sur Longnon (CA), un accord de fait (PR) ; le régime de preuve le juge trop fort, parce que le mémoire royal invoqué à l'appui est lui-même critiqué en note 36 et contredit par le contre-mémoire du comte."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§3-5, n. 7-9",
+   "objets": {
+    "carte-argumentative": [
+     "E8",
+     "E9",
+     "E10",
+     "E11"
+    ],
+    "carte-rhetorique-perelman": [
+     "D1",
+     "E4",
+     "E5"
+    ],
+    "regime-de-preuve": [
+     "F6",
+     "F7",
+     "F8"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "L'enchevêtrement (Mortagne, Valenciennes) : dissociation apparence / réalité (PR), exemples (CA), recoupement d'Outreman et du mémoire (RP)."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§6, n. 10",
+   "objets": {
+    "carte-argumentative": [
+     "E12",
+     "E13"
+    ],
+    "carte-rhetorique-perelman": [
+     "E6",
+     "E7"
+    ],
+    "regime-de-preuve": [
+     "F9",
+     "F10"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Les ambitions rhénanes de Philippe le Bel : simple cadre comparatif pour la carte argumentative, comparaison pour Perelman, mais la seule affirmation de grande portée du texte, de seconde main (Wauters) et trop forte, pour le régime de preuve."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§7-10, n. 11-20",
+   "objets": {
+    "carte-argumentative": [
+     "E14",
+     "E15",
+     "E16",
+     "E17",
+     "E18",
+     "E19",
+     "E20",
+     "E36"
+    ],
+    "carte-rhetorique-perelman": [
+     "E8",
+     "E9",
+     "E10",
+     "E11",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21",
+     "F22"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Les contestations sous Philippe le Bel : chaque acte est référencé ; la série des commissions (n. 20) porte la thèse d'étape dans les trois couches. Exception : la scène de Saint-Quentin est reprise des mots du mémoire royal (F15)."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§11-12, n. 21-24, 78",
+   "objets": {
+    "carte-argumentative": [
+     "E21",
+     "E22",
+     "E23",
+     "E24",
+     "E25",
+     "E30",
+     "E37"
+    ],
+    "carte-rhetorique-perelman": [
+     "E12",
+     "E13",
+     "E14",
+     "T2",
+     "E15"
+    ],
+    "regime-de-preuve": [
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F32",
+     "F39"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La datation du mémoire : critique interne explicite (CA : critique du témoignage ; PR : gradation des modalités ; RP : critique interne). Le contre-mémoire est signalé dans les trois couches, discuté dans aucune."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§13-14, n. 25-27",
+   "objets": {
+    "carte-argumentative": [
+     "E26",
+     "E27",
+     "E28",
+     "E29"
+    ],
+    "carte-rhetorique-perelman": [
+     "A4",
+     "E16",
+     "D2"
+    ],
+    "regime-de-preuve": [
+     "F28",
+     "F29",
+     "F30",
+     "F31"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Les suites : prouvées par actes et modalisées (« dut sans doute ») ; Perelman relève le « notre pays » de 1921, que ni la carte argumentative ni le régime de preuve ne retiennent."
+  },
+  {
+   "id": "K7",
+   "ancrage": "Apparat, n. 28-79",
+   "objets": {
+    "carte-argumentative": [
+     "E31",
+     "E32",
+     "E33",
+     "E34",
+     "E35",
+     "E38"
+    ],
+    "carte-rhetorique-perelman": [
+     "E17",
+     "D3",
+     "E18",
+     "E19",
+     "E20",
+     "T3"
+    ],
+    "regime-de-preuve": [
+     "F33",
+     "F34",
+     "F35",
+     "F36",
+     "F37",
+     "F38",
+     "F40"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "L'apparat critique est l'endroit où le texte pratique le plus la critique (tradition, émendations, diplomatique, répertoires) ; la carte argumentative doit reconstruire la thèse qu'il porte (le mémoire est une pièce de partie), qui n'est jamais énoncée dans l'introduction."
+  }
+ ]
+}

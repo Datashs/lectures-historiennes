@@ -1,0 +1,1676 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "Pirenne, L'Instruction des marchands au moyen âge (Annales d'histoire économique et sociale, 1929)",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-13",
+ "portee": "texte entier (§1-36 et notes 1-37, dont une note non numérotée au §16)",
+ "sections": {
+  "I": "Problème, règle générale et bornage (§1-6)",
+  "A": "Antiquité et Mérovingiens : des marchands instruits (§7-10)",
+  "C": "Islam et Carolingiens : le marchand illettré (§11-13)",
+  "R": "Renaissance du trafic : clercs et notaires (§14-16)",
+  "M": "L'école monastique et le précepteur (§17-19)",
+  "E": "Les écoles urbaines de Flandre (§20-30)",
+  "P": "Commis, foires et méthodes (§31-35)",
+  "T": "Thèses (§2, §10, §12-13, §18, §30, §36)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "I",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Tout commerce quelque peu développé suppose un certain degré d'instruction (correspondance, calcul).",
+   "ancrage": "§1",
+   "citation": "Tout commerce quelque peu développé suppose nécessairement, chez ceux qui s’y adonnent, un certain degré d’instruction",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "I",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Les illettrés enrichis (Balzac, n. 1 ; enrichis de la guerre) sont écartés : « ces exemples ne prouveraient rien ».",
+   "ancrage": "§1",
+   "citation": "Mais ces exemples ne prouveraient rien",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Règle générale : l'instruction des marchands est déterminée par l'activité économique de l'époque et en est « un indice certain ».",
+   "ancrage": "§2",
+   "citation": "On peut affirmer que l’instruction des marchands à une époque donnée est déterminée par l’activité économique de cette époque",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Négociants d'Égypte et de Babylonie instruits ; l'écriture est une invention des Phéniciens, peuple commerçant.",
+   "ancrage": "§2",
+   "citation": "notre système d’écriture est une invention de ce peuple essentiellement commerçant que furent les Phéniciens",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Aux IXe-Xe siècles, les transactions des marchés de bourg se font de vive voix et au comptant ; les mercatores sont des paysans et des colporteurs (n. 2).",
+   "ancrage": "§3",
+   "citation": "se traitent, dans les petits marchés des bourgs du ixe et du xe siècle, de vive voix et au comptant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E6",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Seuls quelques Juifs pratiquent l'importation d'épices, sans influence sur le commerce indigène.",
+   "ancrage": "§3",
+   "citation": "ils n’ont exercé sur le commerce indigène aucune influence",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "I",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Depuis les débuts carolingiens, ce qui subsiste du commerce est aux mains d'illettrés.",
+   "ancrage": "§3",
+   "citation": "ce qu’il subsiste de celui-ci n’est plus qu’aux mains d’illettrés",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Thèse adverse : l'illettrisme des marchands aurait duré jusqu'à la fin du moyen âge (Sombart, n. 3 ; contre lui Rörig, Davidsohn).",
+   "ancrage": "§4",
+   "citation": "comme on l’a prétendu, qu’elle a duré jusqu’à la fin du moyen âge",
+   "statut": "attribue"
+  },
+  {
+   "id": "E9",
+   "section": "I",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Une « modeste contribution », un « coup de sonde » dans un terrain vierge.",
+   "ancrage": "§5",
+   "citation": "je n’ai prétendu, faut-il le dire ? qu’y apporter une modeste contribution",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "I",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Bornage aux origines, avant le milieu du XIIIe siècle.",
+   "ancrage": "§6",
+   "citation": "J’ai donc, de propos délibéré, borné ce petit travail à la période des origines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "A",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les invasions germaniques n'expliquent pas le passage au marchand illettré.",
+   "ancrage": "§8",
+   "citation": "Ce serait, à mon sens, une erreur que de vouloir expliquer ce fait par les invasions germaniques",
+   "statut": "explicite"
+  },
+  {
+   "id": "E12",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le commerce méditerranéen au long cours et les marchands syriens persistent au Bas-Empire (Rostovtzeff, Cumont).",
+   "ancrage": "§8",
+   "citation": "Les échanges sont constants entre l’Orient et l’Occident",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Germains n'ont pas voulu substituer une civilisation germanique à la romaine (Dopsch, n. 7, qui rejoint Fustel).",
+   "ancrage": "§9",
+   "citation": "ils n’ont pas pu et surtout ils n’ont pas voulu",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Gaule mérovingienne : Marseille, marchands syriens et juifs, papyrus, solidus d'or (renvoi de l'auteur à ses propres travaux, n. 8).",
+   "ancrage": "§9",
+   "citation": "Marseille demeure le grand port par où elle communique avec l’Orient",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les recueils de formules contiennent de nombreux contrats.",
+   "ancrage": "§10",
+   "citation": "de relever dans les recueils de formules les nombreux contrats qui y sont insérés",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le papyrus est extrêmement abondant en Gaule jusqu'au début du VIIIe siècle (n. 9, article de l'auteur).",
+   "ancrage": "§10",
+   "citation": "L’extrême abondance du papyrus employé en Gaule jusqu’au commencement du viiie siècle",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les écoles publiques étaient « loin d'avoir disparu ».",
+   "ancrage": "§10",
+   "citation": "dans les écoles publiques qui étaient loin d’avoir disparu",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "A",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "« la vraisemblance doit suffire à notre édification » faute de preuves décisives.",
+   "ancrage": "§10",
+   "citation": "la vraisemblance doit suffire à notre édification",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : les marchands mérovingiens étaient instruits (identité du commerce, donc identité de la culture).",
+   "ancrage": "§10",
+   "citation": "on doit inférer l’identité de la culture des hommes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Au VIIIe siècle, l'Islam fait de la Méditerranée « un vaste fossé ».",
+   "ancrage": "§11",
+   "citation": "ne fut plus pour de longs siècles qu’un vaste fossé",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape (reprise de 1922) : la fermeture de la mer provoque l'extinction de la vie urbaine et de la classe marchande ; « on peut prouver jusqu'à l'évidence ».",
+   "ancrage": "§12",
+   "citation": "On peut prouver jusqu’à l’évidence que l’interruption de la navigation méditerranéenne",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Économie de régression, non économie primitive.",
+   "ancrage": "§12",
+   "citation": "n’est pas du tout, comme on le suppose parfois, une économie primitive",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "L'instruction disparaît de la société laïque et ne se conserve que dans l'Église.",
+   "ancrage": "§13",
+   "citation": "Aussi bien l’instruction a-t-elle disparu au sein de la société laïque",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La minuscule remplace la cursive romaine au début de l'époque carolingienne : « l'irrécusable démonstration ».",
+   "ancrage": "§13",
+   "citation": "La paléographie nous en fournit l’irrécusable démonstration",
+   "statut": "explicite"
+  },
+  {
+   "id": "E25",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La cursive est l'écriture des sociétés où l'on écrit beaucoup, la minuscule celle d'un monopole de lettrés.",
+   "ancrage": "§13",
+   "citation": "La cursive est, en effet, caractéristique des civilisations où l’écriture était indispensable",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : la décadence consécutive à la conquête musulmane fait du marchand un illettré.",
+   "ancrage": "§13",
+   "citation": "au moment même où la décadence économique consécutive à la conquête musulmane faisait du marchand un illettré",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Avec la reprise du trafic, une classe de mercatores professionnels se reconstitue ; un minimum d'instruction « dut s'imposer ».",
+   "ancrage": "§14",
+   "citation": "Un minimum d’instruction dut s’imposer aux marchands de l’Europe Occidentale",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les affaires des marchands de Flandre (laine anglaise, prêts) sont trop étendues pour des illettrés.",
+   "ancrage": "§15",
+   "citation": "Comment pourrait-on admettre que, dès cette époque, les marchands de Flandre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "R",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "« L'indigence de nos sources est trop grande » pour voir comment enseignement et commerce se sont rejoints.",
+   "ancrage": "§16",
+   "citation": "L’indigence de nos sources est trop grande",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Hypothèse : des clercs ont figuré parmi les premiers marchands.",
+   "ancrage": "§16",
+   "citation": "il est permis de supposer que, parmi les premiers marchands, ont figuré bon nombre de clercs",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Des clercs ont « indubitablement » tenu les comptes des marchands ; le mot « clerc » a fini par désigner un commis.",
+   "ancrage": "§16",
+   "citation": "le mot « clerc » a fini par désigner un commis",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le notaire de la gilde de Saint-Omer (coutumes antérieures à 1083) est « le plus ancien teneur de livres connu ».",
+   "ancrage": "§16",
+   "citation": "que l’on peut considérer comme le plus ancien teneur de livres connu",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Abundus, fils d'un marchand de Huy, confié au couvent pour apprendre à tenir les comptes de son père, devient moine (Gesta de Villers, n. 12).",
+   "ancrage": "§17",
+   "citation": "afin de s’y rendre capable de tenir note des opérations commerciales et de dettes de son père",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : au XIIe siècle, des abbayes instruisent les enfants des marchands comme « auditeurs libres ».",
+   "ancrage": "§18",
+   "citation": "nous pouvons donc affirmer que, dans le courant du xiie siècle, des abbayes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le latin, langue de l'Église, « dut être et fut » la langue du commerce à ses débuts.",
+   "ancrage": "§17",
+   "citation": "le latin dut être et fut en réalité la langue du commerce à ses débuts",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les moines tiennent que le marchand ne peut guère sauver son âme (n. 14) ; leur programme ne convient pas aux marchands.",
+   "ancrage": "§18",
+   "citation": "le marchand ne peut pas, ou ne peut que bien difficilement sauver son âme",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Un texte d'Ypres de 1253 parle des bourgeois qui font instruire leurs enfants par un clerc (n. 15).",
+   "ancrage": "§19",
+   "citation": "Ce texte ne date, il est vrai, que de 1253",
+   "statut": "explicite"
+  },
+  {
+   "id": "E38",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "L'enseignement à domicile est bien antérieur à 1253 (« il n'est pas croyable » que les négociants aient attendu).",
+   "ancrage": "§19",
+   "citation": "Mais il n’est pas croyable que les opulents négociants",
+   "statut": "explicite"
+  },
+  {
+   "id": "E39",
+   "section": "E",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "C'est en Flandre que se pose pour la première fois, « à ma connaissance », la question des écoles (n. 16 : « Peut-être cette affirmation est-elle trop catégorique »).",
+   "ancrage": "§20",
+   "citation": "c’est dans ses villes que l’on voit se poser pour la première fois, à ma connaissance",
+   "statut": "explicite"
+  },
+  {
+   "id": "E40",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les chapitres fondés par les comtes dans les castra ont chacun une école (n. 17-18).",
+   "ancrage": "§22",
+   "citation": "De chacun de ces chapitres dépendait une école",
+   "statut": "explicite"
+  },
+  {
+   "id": "E41",
+   "section": "E",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le conflit Église-bourgeoisie est une forme de « la question de l'enseignement moderne et professionnel ».",
+   "ancrage": "§25",
+   "citation": "une forme tout de même de la question de l’enseignement moderne et professionnel",
+   "statut": "explicite"
+  },
+  {
+   "id": "E42",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "À Gand, après l'incendie de Sainte-Pharaïlde, des bourgeois ouvrent des écoles ; Saint-Pierre conteste devant le pape (n. 19-20).",
+   "ancrage": "§27",
+   "citation": "De riches bourgeois s’étaient empressés de profiter de cette catastrophe pour ouvrir des écoles",
+   "statut": "explicite"
+  },
+  {
+   "id": "E43",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "L'enquête d'Alexandre III tourne contre les moines (n. 21 : aucun écrit, mais le silence ultérieur des moines « prouve suffisamment »).",
+   "ancrage": "§27",
+   "citation": "tourna à leur désavantage",
+   "statut": "explicite"
+  },
+  {
+   "id": "E44",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La charte de 1179 confie au notaire comtal Simon la direction des écoles ; les écoles bourgeoises sont « tolérées » et « garanties ».",
+   "ancrage": "§27",
+   "citation": "Elle confère au chanoine Simon, qui remplissait les fonctions de notaire comtal, la direction des écoles urbaines",
+   "statut": "explicite"
+  },
+  {
+   "id": "E45",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Oppermann tient la charte de 1179 pour un faux du XIIIe siècle ; « sa démonstration ne tient pas » (n. 22).",
+   "ancrage": "§27, n. 22",
+   "citation": "Mais sa démonstration ne tient pas",
+   "statut": "explicite"
+  },
+  {
+   "id": "E46",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1191 : la charte de Mathilde donne la liberté d'ouvrir une école à Gand (n. 23) ; Baudouin IX la renouvelle.",
+   "ancrage": "§28",
+   "citation": "personne ne pourra l’en empêcher",
+   "statut": "explicite"
+  },
+  {
+   "id": "E47",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1235 : Marguerite rend la maîtrise des écoles à Sainte-Pharaïlde, sous approbation comtale.",
+   "ancrage": "§28",
+   "citation": "Cette princesse déclare formellement que la maîtrise (magisterium) des écoles",
+   "statut": "explicite"
+  },
+  {
+   "id": "E48",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Ypres, 1195 : Célestin III confirme le droit du chapitre de Saint-Martin ; « on en doit conclure » qu'il avait été contesté.",
+   "ancrage": "§29",
+   "citation": "On en doit conclure que ce droit avait donc été contesté",
+   "statut": "explicite"
+  },
+  {
+   "id": "E49",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Compromis d'Ypres (1253) : trois grandes écoles, rétribution plafonnée à 10 sous, petites écoles libres.",
+   "ancrage": "§29",
+   "citation": "il y aura désormais à Ypres trois grandes écoles",
+   "statut": "explicite"
+  },
+  {
+   "id": "E50",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : au milieu du XIIIe siècle, toutes les villes flamandes, grandes et petites, ont des écoles.",
+   "ancrage": "§30",
+   "citation": "Toutes, grandes et petites, possèdent désormais des écoles",
+   "statut": "explicite"
+  },
+  {
+   "id": "E51",
+   "section": "E",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Des artisans de Douai savent écrire : une tendeuse s'en rapporte à ses « escrits » (n. 29).",
+   "ancrage": "§30, n. 29",
+   "citation": "s’en rapporte à ses « escrits » pour revendiquer une dette",
+   "statut": "explicite"
+  },
+  {
+   "id": "E52",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Des commis travaillent à Douai chez Simon Malet et Jehan Boinebroke ; « nous devons l'appliquer à leurs pareils » des autres villes.",
+   "ancrage": "§31",
+   "citation": "ce que nous savons à leur sujet nous devons l’appliquer à leurs pareils",
+   "statut": "explicite"
+  },
+  {
+   "id": "E53",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le coffre (« huge ») de Jacques Le Blont, en 1301, contient chartes, lettres et chirographes (n. 32).",
+   "ancrage": "§31",
+   "citation": "ses livres de commerce, ses chirographes et ses lettres",
+   "statut": "explicite"
+  },
+  {
+   "id": "E54",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les « clercs des foires » circulent entre la Champagne et les villes de l'Escaut (n. 33).",
+   "ancrage": "§32",
+   "citation": "les « clercs des foires » vont et viennent perpétuellement",
+   "statut": "explicite"
+  },
+  {
+   "id": "E55",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Un manuscrit de l'Université de Gand (fin XIIIe) contient des modèles de lettres, dont des lettres commerciales (n. 34-35).",
+   "ancrage": "§33",
+   "citation": "Un curieux manuscrit de la Bibliothèque de l’Université de Gand",
+   "statut": "explicite"
+  },
+  {
+   "id": "E56",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Ce manuscrit est écrit en petite cursive gothique, « type » de l'écriture des écoles urbaines (n. 36).",
+   "ancrage": "§34",
+   "citation": "C’est une petite cursive gothique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E57",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La plus ancienne charte en langue vulgaire (1204) vient de Douai ; à Ypres les lettres de foire passent au français (n. 37).",
+   "ancrage": "§35",
+   "citation": "si la plus ancienne charte en langue vulgaire que l’on possède (1204) provient de Douai",
+   "statut": "explicite"
+  },
+  {
+   "id": "E58",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse principale : le commerce du moyen âge n'a pas été un commerce d'illettrés ; l'instruction des marchands est aussi ancienne que le renouveau économique.",
+   "ancrage": "§36",
+   "citation": "le commerce du moyen âge n’a pas été un commerce d’illettrés",
+   "statut": "explicite"
+  },
+  {
+   "id": "E59",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale : cela « prouve jusqu'à l'évidence » que les marchands médiévaux ne sont pas les continuateurs des mercatores des IXe-Xe siècles.",
+   "ancrage": "§36",
+   "citation": "il prouve jusqu’à l’évidence que les marchands médiévaux ne sont pas les continuateurs des mercatores",
+   "statut": "explicite"
+  },
+  {
+   "id": "E60",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale : l'enseignement laïque urbain est le premier depuis l'extinction, « vers le viie siècle », de celui de l'Antiquité.",
+   "ancrage": "§36",
+   "citation": "qui est le premier que l’Europe ait connu depuis l’extinction",
+   "statut": "explicite"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E1",
+   "vers": "E3",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "causalité",
+   "justification": "La nécessité de l'instruction pour tout commerce développé fonde la règle.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Un commerce développé ne se conçoit pas sans correspondance ni calcul.",
+    "fondement": "absent",
+    "modalisation": "« nécessairement », « on ne le conçoit pas »."
+   }
+  },
+  {
+   "de": "E2",
+   "vers": "E1",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "Les illettrés enrichis ne réfutent pas la règle.",
+   "incertaine": false
+  },
+  {
+   "de": "E4",
+   "vers": "E3",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Exemples antiques.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "« ce qui est vrai de notre temps l'a toujours été ».",
+    "fondement": "absent (« Nous savons »)",
+    "modalisation": "« On peut affirmer », « indice certain »."
+   }
+  },
+  {
+   "de": "E3",
+   "vers": "E7",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle appliquée à l'époque de régression.",
+   "incertaine": false
+  },
+  {
+   "de": "E5",
+   "vers": "E7",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "causalité",
+   "justification": "Des transactions au comptant n'exigent pas l'écriture.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Un commerce local, au comptant et sans crédit, n'a pas besoin d'écriture.",
+    "fondement": "Pirenne, Les villes du moyen âge (n. 2), qui ajoute que l'étude des « soi-disant marchands » reste à faire.",
+    "modalisation": "« En somme »."
+   }
+  },
+  {
+   "de": "E6",
+   "vers": "E7",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "L'exception juive, sans influence.",
+   "incertaine": false
+  },
+  {
+   "de": "E58",
+   "vers": "E8",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "La conclusion réfute la thèse de Sombart.",
+   "incertaine": false
+  },
+  {
+   "de": "E9",
+   "vers": "E58",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Coup de sonde : la conclusion est annoncée comme provisoire.",
+   "incertaine": false
+  },
+  {
+   "de": "E10",
+   "vers": "E58",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "La thèse vaut pour les origines (avant le milieu du XIIIe siècle).",
+   "incertaine": false
+  },
+  {
+   "de": "E12",
+   "vers": "E11",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "causalité",
+   "justification": "Le commerce persiste malgré le déclin.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Un commerce qui résiste au déclin du IIIe siècle a résisté aux invasions.",
+    "fondement": "Rostovtzeff (n. 5), Cumont (n. 6).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E13",
+   "vers": "E11",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "autorité",
+   "justification": "Les Germains conservent la civilisation romaine.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "« on le sait aujourd'hui à suffisance ».",
+    "fondement": "Dopsch, qui rejoint Fustel de Coulanges (n. 7).",
+    "modalisation": "« à suffisance »."
+   }
+  },
+  {
+   "de": "E11",
+   "vers": "E14",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La continuité mérovingienne suppose que les invasions n'ont rien changé.",
+   "incertaine": false
+  },
+  {
+   "de": "E14",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "analogie / règle de justice",
+   "justification": "Identité du commerce mérovingien et antique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "De l'identité du commerce on doit inférer l'identité de la culture des marchands.",
+    "fondement": "Travaux de l'auteur, cités « provisoirement » (n. 8).",
+    "modalisation": "« on doit inférer »."
+   }
+  },
+  {
+   "de": "E15",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les contrats des formulaires.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Des contrats nombreux dans les formulaires montrent que la pratique commerciale exigeait l'écriture.",
+    "fondement": "absent (aucun recueil nommé)",
+    "modalisation": "« Il suffit pour s'en convaincre »."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "meilleure explication",
+   "justification": "L'abondance du papyrus.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Un papyrus abondant suppose une écriture répandue, à laquelle les marchands ont dû s'initier.",
+    "fondement": "Pirenne, Le commerce du papyrus (n. 9).",
+    "modalisation": "« ce serait faire preuve d'un parti pris vraiment excessif »."
+   }
+  },
+  {
+   "de": "E17",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Des écoles publiques accessibles.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Les marchands avaient le moyen de s'instruire, donc l'ont fait.",
+    "fondement": "absent",
+    "modalisation": "« Rien n'était plus facile »."
+   }
+  },
+  {
+   "de": "E18",
+   "vers": "E19",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La thèse d'étape repose sur la vraisemblance, non sur des preuves décisives.",
+   "incertaine": false
+  },
+  {
+   "de": "E3",
+   "vers": "E19",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle du §2.",
+   "incertaine": false
+  },
+  {
+   "de": "E19",
+   "vers": "E21",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La culture marchande dure jusqu'à la fermeture de la mer.",
+   "incertaine": false
+  },
+  {
+   "de": "E20",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "causalité",
+   "justification": "La fermeture de la Méditerranée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "L'interruption de la navigation entraîne l'extinction des villes et des marchands.",
+    "fondement": "Thèse de l'auteur (Mahomet et Charlemagne, n. 8 et 10), non démontrée ici.",
+    "modalisation": "« On peut prouver jusqu'à l'évidence »."
+   }
+  },
+  {
+   "de": "E22",
+   "vers": "E21",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Régression et non économie primitive.",
+   "incertaine": false
+  },
+  {
+   "de": "E21",
+   "vers": "E23",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "causalité",
+   "justification": "Avec le commerce s'éteint la culture commerciale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "La disparition de la classe marchande entraîne celle de l'instruction laïque.",
+    "fondement": "absent",
+    "modalisation": "« En même temps que »."
+   }
+  },
+  {
+   "de": "E25",
+   "vers": "E24",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La signification sociale des écritures.",
+   "incertaine": false
+  },
+  {
+   "de": "E24",
+   "vers": "E23",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "meilleure explication",
+   "justification": "Le passage de la cursive à la minuscule.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Le type d'écriture révèle le nombre de ceux qui écrivent.",
+    "fondement": "« La paléographie » (aucun manuscrit, aucun manuel cité).",
+    "modalisation": "« irrécusable démonstration », « atteste d'une manière frappante »."
+   }
+  },
+  {
+   "de": "E23",
+   "vers": "E26",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "L'instruction n'est plus que cléricale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Sans instruction laïque, le marchand est illettré.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E26",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "causalité",
+   "justification": "La cause islamique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "La décadence consécutive à la conquête musulmane fait du marchand un illettré.",
+    "fondement": "Thèse de l'auteur.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E26",
+   "vers": "E7",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le marchand illettré du §3 est celui du §13.",
+   "incertaine": false
+  },
+  {
+   "de": "E7",
+   "vers": "E59",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les mercatores illettrés sont le terme de comparaison de la thèse finale.",
+   "incertaine": false
+  },
+  {
+   "de": "E3",
+   "vers": "E27",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle appliquée à la reprise du trafic.",
+   "incertaine": false
+  },
+  {
+   "de": "E28",
+   "vers": "E27",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "argument par les conséquences",
+   "justification": "Des affaires trop étendues pour des illettrés.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Sans comptes ni correspondance, ces affaires seraient impossibles.",
+    "fondement": "absent",
+    "modalisation": "« évidemment », « à n'en pas douter », « Incontestablement »."
+   }
+  },
+  {
+   "de": "E29",
+   "vers": "E30",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "L'hypothèse est posée faute de sources.",
+   "incertaine": false
+  },
+  {
+   "de": "E30",
+   "vers": "E27",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "analogie / règle de justice",
+   "justification": "Les clercs marchands.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Les clercs sont nombreux parmi les marchands des siècles postérieurs, donc sans doute dès le XIe.",
+    "fondement": "absent (aucune source pour les « siècles postérieurs »)",
+    "modalisation": "« il est permis de supposer »."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E27",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "meilleure explication",
+   "justification": "Des clercs tiennent les comptes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "L'évolution du mot « clerc » vers « commis » a de « profondes raisons historiques ».",
+    "fondement": "Fait de langue ; analogie slave (« diacre », n. 11).",
+    "modalisation": "« indubitablement »."
+   }
+  },
+  {
+   "de": "E32",
+   "vers": "E31",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Le notaire de Saint-Omer.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "Un notaire de gilde du XIe siècle était sans doute comptable.",
+    "fondement": "Coutumes de la gilde, §24-25 (éd. Espinas et Pirenne), qui ne parlent que de l'inscription au rôle et d'un repas.",
+    "modalisation": "« il n'est pas téméraire de penser », « sans doute »."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E34",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Le cas d'Abundus.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "« Son cas n'ayant certainement pas été isolé ».",
+    "fondement": "Gesta de Villers (MGH SS XXV, n. 12).",
+    "modalisation": "« certainement », « nous pouvons donc affirmer »."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E34",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Apprendre à écrire, c'est apprendre le latin.",
+   "incertaine": false
+  },
+  {
+   "de": "E36",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Les dangers et défauts de l'école monastique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Un enseignement périlleux et inadapté pousse les riches vers le précepteur.",
+    "fondement": "Adage « Homo mercator vix aut numquam potest Deo placere » (n. 14), source non nommée.",
+    "modalisation": "« durent »."
+   }
+  },
+  {
+   "de": "E37",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "meilleure explication",
+   "justification": "Le texte d'Ypres de 1253.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Une clause de 1253 suppose une pratique « courante et sans doute déjà fort ancienne ».",
+    "fondement": "Warnkoenig-Gheldolf, Histoire d'Ypres (n. 15).",
+    "modalisation": "« il n'est pas croyable », « sans doute »."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Instruction monastique dès le XIIe siècle.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Les étapes de l'instruction marchande s'additionnent.",
+    "fondement": "§17-19.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E38",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Précepteurs à domicile.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Les étapes de l'instruction marchande s'additionnent.",
+    "fondement": "§19.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E39",
+   "vers": "E41",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La question des écoles posée en Flandre.",
+   "incertaine": false
+  },
+  {
+   "de": "E40",
+   "vers": "E42",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les écoles capitulaires précèdent les écoles bourgeoises.",
+   "incertaine": false
+  },
+  {
+   "de": "E42",
+   "vers": "E41",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Gand comme péripétie du conflit.",
+   "incertaine": false
+  },
+  {
+   "de": "E43",
+   "vers": "E44",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "argument e silentio",
+   "justification": "L'enquête papale perdue par les moines.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument e silentio",
+    "statut": "explicite",
+    "regle": "Les moines ne revendiquent plus rien ensuite, donc l'enquête a tourné contre eux.",
+    "fondement": "absent (aucun corpus désigné pour ce silence)",
+    "modalisation": "« prouve suffisamment »."
+   }
+  },
+  {
+   "de": "E45",
+   "vers": "E44",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "Authenticité de la charte défendue contre Oppermann.",
+   "incertaine": false
+  },
+  {
+   "de": "E44",
+   "vers": "E46",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "1191 parachève 1179 (« Quelques années plus tard, ils arrivaient au but »).",
+   "incertaine": false
+  },
+  {
+   "de": "E47",
+   "vers": "E46",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La liberté de 1191 ne dure pas.",
+   "incertaine": false
+  },
+  {
+   "de": "E48",
+   "vers": "E49",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le conflit d'Ypres précède le compromis.",
+   "incertaine": false
+  },
+  {
+   "de": "E42",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Le cas de Gand.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Gand « illustre d'un exemple particulièrement bien connu » une situation commune aux villes de Flandre.",
+    "fondement": "Miraeus, Van Lokeren, Warnkoenig (n. 19-25).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E44",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "La charte de 1179.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Gand vaut pour les autres villes.",
+    "fondement": "Charte de 1179 (n. 22).",
+    "modalisation": "« de tous points authentique »."
+   }
+  },
+  {
+   "de": "E46",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "La liberté scolaire de 1191.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Gand vaut pour les autres villes.",
+    "fondement": "Warnkoenig-Gheldof (n. 23-24).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E49",
+   "vers": "E50",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Le compromis d'Ypres.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Deux villes documentées valent pour « toutes, grandes et petites ».",
+    "fondement": "Warnkoenig-Gheldof, Histoire d'Ypres (n. 27-28).",
+    "modalisation": "« Ce n'était certainement pas à Ypres seulement »."
+   }
+  },
+  {
+   "de": "E47",
+   "vers": "E50",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Le retour du chapitre en 1235.",
+   "incertaine": false
+  },
+  {
+   "de": "E41",
+   "vers": "E50",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le sens donné au conflit.",
+   "incertaine": false
+  },
+  {
+   "de": "E51",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Des artisans lettrés.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Deux artisans qui écrivent montrent que l'instruction descend jusqu'aux métiers.",
+    "fondement": "Espinas et Pirenne, Recueil (n. 29).",
+    "modalisation": "« il paraît probable »."
+   }
+  },
+  {
+   "de": "E50",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Les écoles urbaines.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Les étapes de l'instruction marchande s'additionnent.",
+    "fondement": "§20-30.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E50",
+   "vers": "E60",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Les écoles urbaines sont laïques.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "L'enseignement urbain est le premier enseignement laïque depuis l'Antiquité.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Les commis de Douai.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "« ce que nous savons à leur sujet nous devons l'appliquer à leurs pareils ».",
+    "fondement": "Duthillœul ; Espinas et Pirenne (n. 30-31).",
+    "modalisation": "« nous devons »."
+   }
+  },
+  {
+   "de": "E53",
+   "vers": "E52",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "La « huge » de 1301.",
+   "incertaine": false
+  },
+  {
+   "de": "E54",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les clercs des foires.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une correspondance perpétuelle suppose des marchands instruits.",
+    "fondement": "Duthillœul (n. 33).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E55",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "meilleure explication",
+   "justification": "Les modèles de lettres.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Un recueil de modèles que « les maîtres dictaient sans doute » révèle l'enseignement des écoles.",
+    "fondement": "De Pauw (n. 34-35).",
+    "modalisation": "« sans doute »."
+   }
+  },
+  {
+   "de": "E56",
+   "vers": "E55",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "L'écriture du manuscrit.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E56",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le retour de la cursive annoncé au §13 (« on verra reparaître la cursive »).",
+   "incertaine": false
+  },
+  {
+   "de": "E56",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "La cursive revient avec le commerce.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "Un manuscrit en cursive donne « le type » de l'écriture des écoles urbaines.",
+    "fondement": "Album belge de diplomatique, pl. XXXI (n. 36), de l'auteur.",
+    "modalisation": "« que l'on peut considérer »."
+   }
+  },
+  {
+   "de": "E57",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "meilleure explication",
+   "justification": "La langue vulgaire à Douai et à Ypres.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "La première charte en langue vulgaire vient de la ville la plus commerçante.",
+    "fondement": "des Marez (n. 37) ; charte de 1204 non référencée.",
+    "modalisation": "« On peut supposer à bon droit »."
+   }
+  },
+  {
+   "de": "E10",
+   "vers": "E55",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Le manuscrit (fin XIIIe), la « huge » (1301) et les lettres de foire sortent du bornage annoncé (avant le milieu du XIIIe).",
+   "incertaine": true
+  },
+  {
+   "de": "E29",
+   "vers": "E58",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "« En dépit de leur indigence, ces quelques notes suffisent ».",
+   "incertaine": false
+  },
+  {
+   "de": "E58",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "De l'instruction au caractère nouveau des marchands.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "S'ils n'avaient pratiqué que le petit commerce local, ils n'eussent pas éprouvé le besoin de s'instruire.",
+    "fondement": "La règle du §2 [E3], elle-même sans fondement.",
+    "modalisation": "« prouve jusqu'à l'évidence »."
+   }
+  },
+  {
+   "de": "E3",
+   "vers": "E59",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle du §2 appliquée à rebours.",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E59",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les mercatores du haut moyen âge étaient illettrés.",
+   "incertaine": false
+  },
+  {
+   "de": "E58",
+   "vers": "E60",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "L'enseignement laïque comme aboutissement.",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E60",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« vers le viie siècle » (§36) contre l'extinction carolingienne du VIIIe (§13) et des écoles mérovingiennes « loin d'avoir disparu » (§10).",
+   "incertaine": true
+  }
+ ]
+}

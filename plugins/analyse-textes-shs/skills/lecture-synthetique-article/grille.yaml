@@ -1,0 +1,27 @@
+contrat: 1
+grille: lecture-synthetique-article
+collection: analyse-textes-shs
+version: 1.0.0
+question: "Que soutient l'article, avec quels actants, quelles séquences et quels matériaux ?"
+domaine:
+  valide_pour:
+    - "articles et chapitres de SHS"
+  pauvre_pour:
+    - "textes très courts, entretiens"
+  non_valide_pour:
+    - "textes de fiction"
+portee: texte_entier
+objets:
+  these: enonce/these
+  resultat_sequence: enonce/these_intermediaire
+  actant: acteur
+  materiau: trace
+relations:
+  chaine_centrale: appuie
+  limite: conteste
+non_projetable:
+  - "relations entre actants (produire, légitimer, rivaliser…)"
+  - "séquences et opérations argumentatives"
+  - "schèmes de dérivation et modèles théoriques"
+  - "chronologie et fonction analytique des dates"
+visualisation: null

@@ -1,0 +1,20 @@
+{
+  "name": "analyse-textes-shs",
+  "version": "1.0.0",
+  "description": "Noyau de « Lectures historiennes et critique computationnelle », valable pour tout texte argumentatif : lecture synthétique, carte argumentative, carte rhétorique selon Perelman, confrontation de lectures en questions au texte, et vérification des sorties. Accueille les grilles de collections locales qui respectent le contrat de grille.",
+  "author": {
+    "name": "Philippe Rygiel"
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "sciences humaines",
+    "histoire",
+    "analyse argumentative",
+    "rhétorique",
+    "Perelman",
+    "Toulmin",
+    "lecture",
+    "confrontation de lectures",
+    "contrat de grille"
+  ]
+}

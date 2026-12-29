@@ -1,0 +1,1627 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "François Guizot, Essais sur l'histoire de France (1823), premier essai « Du régime municipal dans l'Empire romain au cinquième siècle »",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-14",
+ "portee": "Premier essai entier, §1-151 et notes 1-67 (4e éd., 1836, p. 1-50)",
+ "sections": {
+  "P": "Le problème : une nation muette (§1-10)",
+  "U": "Première époque : municipes et cité romaine (§11-35)",
+  "D": "Deuxième époque : l'autonomie compensatoire (§36-42)",
+  "R": "Troisième époque : despotisme, christianisme, ruine des curies (§43-62)",
+  "C": "Classes, privilèges et charges des curiales (§63-100)",
+  "Q": "La curie : formes de liberté, magistratures, défenseur (§101-125)",
+  "G": "Conclusions générales (§126-151)",
+  "T": "Thèses (§7-9, §61, §126, §134-137, §150-151)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Phénomène : à la chute de l'Empire d'Occident, la nation ne résiste pas, ne parle pas, ne paraît pas.",
+   "ancrage": "§1",
+   "citation": "sans agir, sans parler, sans paraître",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Ce phénomène est sans exemple : ailleurs, même vaincue, la nation laisse des récits et des monuments.",
+   "ancrage": "§2",
+   "citation": "il est sans exemple",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Au Ve siècle, seuls les évêques et le clergé paraissent ; sans les lois, on douterait qu'une population romaine couvrît le sol.",
+   "ancrage": "§3",
+   "citation": "Si les lois n'étaient là pour nous apprendre qu'une population romaine couvrait encore le sol",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Bretons, moins romains, ont résisté aux Saxons (lettre à Aetius, Bède) ; Italiens, Gaulois, Espagnols non.",
+   "ancrage": "§4",
+   "citation": "ont résisté aux Saxons, et leur résistance a une histoire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Explication reçue : le despotisme impérial, l'avilissement et l'apathie des peuples.",
+   "ancrage": "§6",
+   "citation": "On allègue le despotisme du gouvernement impérial",
+   "statut": "attribue"
+  },
+  {
+   "id": "E6",
+   "section": "P",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Concession : « On a raison », mais une cause générale ne suffit pas, il faut pénétrer l'état de la société.",
+   "ancrage": "§6",
+   "citation": "On a raison. C'est là en effet la grande cause d'un fait si étrange",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse principale : le despotisme impérial a détruit la classe moyenne ; c'est pourquoi il n'y avait plus de nation.",
+   "ancrage": "§7",
+   "citation": "c'est la dissolution, la destruction, la disparition de la classe moyenne dans le monde romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : cet anéantissement fut surtout l'œuvre du régime municipal, instrument et prison de la classe moyenne.",
+   "ancrage": "§8",
+   "citation": "ce fut dans le régime municipal qu'il l'emprisonna pour l'asservir",
+   "statut": "explicite"
+  },
+  {
+   "id": "E9",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Ce fait seul explique la facilité des invasions et l'état social qui suivit ; qui l'ignore ne peut rendre raison des premiers siècles de notre histoire.",
+   "ancrage": "§9",
+   "citation": "Seul il explique la prodigieuse facilité des invasions des Barbares",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "U",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Périodisation en trois époques : jusqu'au Ier siècle de l'Empire, jusqu'à Constantin, jusqu'à la chute (et Léon le Philosophe en Orient).",
+   "ancrage": "§11-12",
+   "citation": "offre trois époques bien distinctes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "U",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les Romains n'exterminèrent ni n'asservirent les vaincus, qui vivaient en cités ; et ils rentraient à Rome après la guerre.",
+   "ancrage": "§13-15",
+   "citation": "n'eurent garde d'exterminer ni de réduire en servitude les nations vaincues",
+   "statut": "explicite"
+  },
+  {
+   "id": "E12",
+   "section": "U",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Cœre (an 365 de Rome) garde ses lois et ses magistrats en recevant en partie la cité romaine ; les degrés d'incorporation varient (Tite-Live).",
+   "ancrage": "§18-19",
+   "citation": "La ville de Cœre est la première qui, réunie à Rome, ait conservé ses lois",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "U",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Après la guerre des Alliés, toute l'Italie reçoit la cité ; ces villes s'appellent municipia.",
+   "ancrage": "§20-21",
+   "citation": "Les villes ainsi admises à tous les droits de la cité romaine s'appelaient municipia",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "U",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le municipe garde le culte, ses biens, la police et une petite juridiction ; les droits politiques ne s'exercent qu'à Rome (Cicéron, Roth).",
+   "ancrage": "§24-26",
+   "citation": "Les seconds étaient transportés à Rome, et ne pouvaient être exercés que dans ses murs",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "U",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les affaires locales sont régies par des magistrats élus et par la curie, collège des possesseurs d'un revenu foncier.",
+   "ancrage": "§27",
+   "citation": "soit par la curie de la ville ou collège des décurions",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "U",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "L'origine du mot decurio est incertaine ; « membre de la curie » est le sens le plus probable.",
+   "ancrage": "§30",
+   "citation": "L'origine du mot decurio est incertaine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "U",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Bilan de la première époque : politique centralisé à Rome, administratif local, nomination sur place, assemblée ouverte aux possesseurs.",
+   "ancrage": "§31-35",
+   "citation": "Dans les murs de Rome seule se consommaient tous les actes du citoyen romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "D",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La séparation du politique et du local vidait les villes ; l'indépendance locale provenait « surtout de la nullité ».",
+   "ancrage": "§36",
+   "citation": "provenait surtout de la nullité",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "D",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Auguste permet à des municipes d'Italie de voter sans quitter leur ville (Suétone) ; puis les comices sont abolis et la cité étendue à tous.",
+   "ancrage": "§37-38",
+   "citation": "Suétone nous apprend qu'Auguste accorda aux citoyens d'un grand nombre de municipes d'Italie",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "D",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "L'extension de la cité fut plutôt une spéculation financière ; mais le despotisme a des instincts qui ne le trompent point.",
+   "ancrage": "§38-39",
+   "citation": "Il y a lieu de croire que cette mesure fut plutôt",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "D",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "En compensation, l'importance perdue par Rome revint aux municipes, que le pouvoir central ne cherchait pas encore à envahir.",
+   "ancrage": "§39",
+   "citation": "Une portion de l'importance qu'avait perdue Rome était retournée dans les municipes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "D",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "De Nerva à Dioclétien, lois favorables aux villes : fidéicommis, legs, péculat, exemption de la peine de mort pour les décurions.",
+   "ancrage": "§40-42",
+   "citation": "Un grand nombre de lois ont pour objet d'accroître et d'assurer les propriétés et les revenus des villes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "D",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le nombre des lois et l'attention des jurisconsultes attestent l'importance du régime municipal à cette époque.",
+   "ancrage": "§42",
+   "citation": "ce qui atteste l'importance et l'extension que prit, durant cette époque, le régime municipal, c'est le nombre des lois dont il fut l'objet",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les révolutions déclarent ce qui s'est passé plutôt qu'elles ne commencent ; la crise sous Constantin en est une preuve.",
+   "ancrage": "§43-44",
+   "citation": "bien moins le symptôme de ce qui commence que la déclaration de ce qui s'est passé",
+   "statut": "explicite"
+  },
+  {
+   "id": "E25",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Deux causes : le despotisme en déclin, qui rejette ses charges, et la société chrétienne.",
+   "ancrage": "§45-47",
+   "citation": "C'est par l'action de ces deux causes, d'abord divisées, ensuite unies",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le despotisme exige d'autant plus que ses moyens décroissent ; trois dangers (Barbares, populace, soldats) lui imposent des charges immenses.",
+   "ancrage": "§48-50",
+   "citation": "son exigence croît dans la même proportion que décroissent ses moyens",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Sous Constantin, l'empereur s'empare de propriétés municipales ; les décurions paient sur leurs biens les dépenses locales et répondent des impôts.",
+   "ancrage": "§51",
+   "citation": "l'empereur s'empara d'un grand nombre de propriétés municipales",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le décurionat devient une cause de ruine ; l'exemption devient un privilège qui réduit le nombre des décurions.",
+   "ancrage": "§52-53",
+   "citation": "La qualité de décurion devint ainsi une cause de ruine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "D'où une longue série de lois qui font de chaque curie une prison héréditaire.",
+   "ancrage": "§54-55",
+   "citation": "qui constituent chaque curie en une prison dans laquelle les décurions sont héréditairement enfermés",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le chrétien quitte sa ville pour la société chrétienne ; la paroisse prend la place du municipe ; biens et autorité passent aux églises et aux évêques.",
+   "ancrage": "§56-57",
+   "citation": "La paroisse prit la place du municipe",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les clercs sont exempts des charges municipales ; des lois empêchent les décurions de se faire clercs (Code Théodosien).",
+   "ancrage": "§57",
+   "citation": "il fallut des lois pour empêcher tous les décurions de se faire clercs",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le mal naît du mal : l'oppression assure la ruine en voulant la retarder ; les tentatives de Julien restent sans effet.",
+   "ancrage": "§58-59",
+   "citation": "Ainsi le mal naissait du mal",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les Barbares trouvent les villes en état de ruine matérielle et d'anéantissement moral.",
+   "ancrage": "§59",
+   "citation": "C'est en cet état de ruine matérielle et d'anéantissement moral que les Barbares",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "En Orient, Léon le Philosophe abolit d'un coup le régime municipal : ces lois « errent… sans objet autour du sol légal » (Novelle 46).",
+   "ancrage": "§60",
+   "citation": "ces lois errent, en quelque sorte, vainement et sans objet autour du sol légal",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : le régime municipal fut une liberté de fait, puis un droit compensatoire, puis un fardeau imposé à une classe.",
+   "ancrage": "§61",
+   "citation": "dans la troisième, un fardeau imposé à une certaine classe de citoyens",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Au Ve siècle, trois classes : privilégiés, curiales, menu peuple.",
+   "ancrage": "§63-66",
+   "citation": "étaient divisés en trois classes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le privilège commun à tous les privilégiés est l'exemption des charges municipales : armée, clergé, sénateurs et clarissimes, nommés par l'empereur.",
+   "ancrage": "§67-74",
+   "citation": "c'était l'exemption des fonctions et des charges municipales",
+   "statut": "explicite"
+  },
+  {
+   "id": "E38",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Despotisme et privilège ont fait alliance ; le privilège, dépendant, n'a liberté ni dignité, sauf dans le clergé.",
+   "ancrage": "§76",
+   "citation": "Ainsi le despotisme et le privilège avaient fait une étroite alliance",
+   "statut": "explicite"
+  },
+  {
+   "id": "E39",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le privilège est héréditaire ; la milice cohortale est liée héréditairement à son service.",
+   "ancrage": "§77-78",
+   "citation": "n'était pas purement personnel, mais aussi héréditaire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E40",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Est curiale tout habitant possédant plus de vingt-cinq arpents ; on l'est par naissance ou par désignation.",
+   "ancrage": "§79-82",
+   "citation": "possédant une propriété foncière de plus de vingt-cinq arpens",
+   "statut": "explicite"
+  },
+  {
+   "id": "E41",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le curiale ne peut quitter sa condition : interdit d'habiter la campagne, d'entrer dans l'armée, le clergé ou les emplois ; une multitude de lois le ramène à la curie.",
+   "ancrage": "§83-85",
+   "citation": "une multitude de lois prescrivent la recherche de ceux qui ont fui",
+   "statut": "explicite"
+  },
+  {
+   "id": "E42",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Charges : administrer sous sa responsabilité, percevoir l'impôt, payer celui des terres désertes ; ne pas vendre ni s'absenter sans permission ; quart des biens à la curie ; confiscation ; or coronaire.",
+   "ancrage": "§86-94",
+   "citation": "Percevoir les impôts publics, aussi sous la responsabilité de leurs biens propres",
+   "statut": "explicite"
+  },
+  {
+   "id": "E43",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Dédommagements : exemption de la torture et de certaines peines, honneurs après la carrière, assistance aux décurions pauvres.",
+   "ancrage": "§95-99",
+   "citation": "L'exemption de la torture, si ce n'est dans des cas très graves",
+   "statut": "explicite"
+  },
+  {
+   "id": "E44",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le menu peuple avait sur eux l'avantage de pouvoir s'élever par l'armée et les emplois.",
+   "ancrage": "§100",
+   "citation": "toutes les carrières lui étaient ouvertes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E45",
+   "section": "Q",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Il est constaté que la condition des curiales était onéreuse et sans liberté : l'administration municipale était un service, non un droit.",
+   "ancrage": "§101",
+   "citation": "Il est bien constaté que la condition des curiales",
+   "statut": "explicite"
+  },
+  {
+   "id": "E46",
+   "section": "Q",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Dans la curie subsistent les formes de la liberté : album, convocation, majorité, quorum des deux tiers, assemblée des habitants pour les grandes affaires.",
+   "ancrage": "§102-108",
+   "citation": "Ici subsistent encore les formes et même les principes de la liberté",
+   "statut": "explicite"
+  },
+  {
+   "id": "E47",
+   "section": "Q",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "On ne trouve nulle part l'énumération des affaires de la curie ; « tout indique » qu'aucune dépense ne se faisait sans elle.",
+   "ancrage": "§107",
+   "citation": "On ne trouve nulle part l'énumération des affaires qui appartenaient à la curie en corps",
+   "statut": "explicite"
+  },
+  {
+   "id": "E48",
+   "section": "Q",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le pouvoir impérial s'immisce : autorisation du gouverneur, appel, annulation des élections à la demande des élus.",
+   "ancrage": "§109-111",
+   "citation": "la faculté donnée au gouverneur de la province d'annuler les nominations de la curie, sur la réclamation des élus",
+   "statut": "explicite"
+  },
+  {
+   "id": "E49",
+   "section": "Q",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les droits d'élection et d'administration deviennent nuls : les formes subsistent, la réalité n'y est plus.",
+   "ancrage": "§112",
+   "citation": "Les formes de la liberté et les apparences du droit subsistaient",
+   "statut": "reconstruit"
+  },
+  {
+   "id": "E50",
+   "section": "Q",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Magistratures (duumvir, édile, curateur) et emplois (susceptor, irénarques, curateurs, scribes) d'après Roth.",
+   "ancrage": "§113-124",
+   "citation": "Duumvir : c'était le nom le plus ordinaire du premier magistrat municipal",
+   "statut": "explicite"
+  },
+  {
+   "id": "E51",
+   "section": "Q",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le défenseur, créé pour protéger le peuple, élu par les habitants avec l'évêque et les clercs, tombe aux mains du clergé.",
+   "ancrage": "§125",
+   "citation": "ce fut dans ses mains que tomba presque partout cette institution nouvelle",
+   "statut": "explicite"
+  },
+  {
+   "id": "E52",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : les faits démontrent la destruction de la classe moyenne ; le régime municipal y contribua plus que les dévastations des Barbares.",
+   "ancrage": "§126",
+   "citation": "Le régime que je viens de décrire y contribua beaucoup plus que les dévastations des Barbares",
+   "statut": "explicite"
+  },
+  {
+   "id": "E53",
+   "section": "G",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le fait dominant est la séparation absolue des droits politiques et des droits municipaux, funeste aux deux.",
+   "ancrage": "§129-130",
+   "citation": "c'est la séparation absolue des droits et des intérêts politiques d'avec les droits et les intérêts municipaux",
+   "statut": "explicite"
+  },
+  {
+   "id": "E54",
+   "section": "G",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Comparaison avec les États modernes : la bourgeoisie, formée dans les villes, n'a pu s'élever au centre ; au moment de la Révolution le régime municipal n'était plus qu'une ombre.",
+   "ancrage": "§133-134",
+   "citation": "le régime municipal n'était plus en France qu'une ombre vaine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E55",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : libertés municipales et politiques sont inséparables ; leur séparation amène la classification de la société et le privilège.",
+   "ancrage": "§134-136",
+   "citation": "ces deux ordres de libertés et de droits sont inséparables l'un de l'autre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E56",
+   "section": "G",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Conséquence philosophique : pour que le droit existe sûrement quelque part, il faut qu'il existe partout.",
+   "ancrage": "§137",
+   "citation": "pour que le droit existe sûrement quelque part, il faut qu'il existe partout",
+   "statut": "explicite"
+  },
+  {
+   "id": "E57",
+   "section": "G",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La constitution intérieure de la curie présente un amalgame singulier de principes de liberté (capacité, élection, assemblée) et de despotisme (fardeau, agents gratuits, annulation, absence de sanction).",
+   "ancrage": "§138-149",
+   "citation": "le plus singulier amalgame des principes de la liberté et de ceux du despotisme",
+   "statut": "explicite"
+  },
+  {
+   "id": "E58",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : la liberté, c'est la participation au pouvoir ; où les libertés ne sont pas des droits et les droits des pouvoirs, il n'y a ni droits ni libertés.",
+   "ancrage": "§150",
+   "citation": "Dans l'état social, la liberté c'est la participation au pouvoir",
+   "statut": "explicite"
+  },
+  {
+   "id": "E59",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale : l'évêque, devenu le véritable maire, fait du régime municipal ecclésiastique la transition vers les communes du moyen âge, surtout chez les Wisigoths.",
+   "ancrage": "§151",
+   "citation": "le régime municipal ecclésiastique est placé comme transition",
+   "statut": "explicite"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E1",
+   "vers": "E2",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "analogie / règle de justice",
+   "justification": "Le phénomène qualifié.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Comparé à d'autres nations vaincues, le mutisme est sans exemple.",
+    "fondement": "Contre-exemple des Bretons (§4).",
+    "modalisation": "« sans exemple »."
+   }
+  },
+  {
+   "de": "E3",
+   "vers": "E1",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "argument e silentio",
+   "justification": "Les évêques seuls visibles.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument e silentio",
+    "statut": "explicite",
+    "regle": "Le silence des récits sur la population vaut absence d'action.",
+    "fondement": "absent",
+    "modalisation": "« il semble »."
+   }
+  },
+  {
+   "de": "E4",
+   "vers": "E2",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "analogie / règle de justice",
+   "justification": "Le contre-exemple breton.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Le moins romain résiste : la romanité est en cause.",
+    "fondement": "Bède (n. 1).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E5",
+   "vers": "E6",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "L'explication reçue concédée.",
+   "incertaine": false
+  },
+  {
+   "de": "E6",
+   "vers": "E7",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "meilleure explication",
+   "justification": "De la cause générale à la cause précise.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Une cause générale qui ailleurs n'a pas produit le même effet doit être précisée.",
+    "fondement": "absent",
+    "modalisation": "« On a raison »."
+   }
+  },
+  {
+   "de": "E2",
+   "vers": "E7",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le phénomène à expliquer.",
+   "incertaine": false
+  },
+  {
+   "de": "E8",
+   "vers": "E7",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le mécanisme de la destruction.",
+   "incertaine": false
+  },
+  {
+   "de": "E7",
+   "vers": "E9",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "meilleure explication",
+   "justification": "La thèse explique la suite.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Seul ce fait explique invasions et état social postérieur.",
+    "fondement": "Annoncé, développé §11-125.",
+    "modalisation": "« Seul »."
+   }
+  },
+  {
+   "de": "E10",
+   "vers": "E35",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La périodisation porte la thèse d'étape.",
+   "incertaine": false
+  },
+  {
+   "de": "E11",
+   "vers": "E12",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le système romain de conquête.",
+   "incertaine": false
+  },
+  {
+   "de": "E12",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "induction à partir d'exemples",
+   "justification": "De Cœre aux municipia.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les degrés d'incorporation s'étendent jusqu'à toute l'Italie.",
+    "fondement": "Tite-Live, Velleius (n. 2-6).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E13",
+   "vers": "E14",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le municipe défini.",
+   "incertaine": false
+  },
+  {
+   "de": "E14",
+   "vers": "E17",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "La séparation du politique et du local.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Bilan des attributions.",
+    "fondement": "Cicéron, Tite-Live, Roth (n. 7-12).",
+    "modalisation": "« L'histoire indique cependant »."
+   }
+  },
+  {
+   "de": "E15",
+   "vers": "E17",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "La curie.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "Roth (n. 10-13).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E15",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le mot decurio.",
+   "incertaine": false
+  },
+  {
+   "de": "E17",
+   "vers": "E35",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "définition / qualification",
+   "justification": "Première époque : liberté de fait.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Une indépendance non garantie est une liberté de fait.",
+    "fondement": "§31-35.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E17",
+   "vers": "E18",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "causalité",
+   "justification": "La séparation vide les villes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Si tout se fait à Rome, les villes perdent leurs citoyens.",
+    "fondement": "absent",
+    "modalisation": "« devaient »."
+   }
+  },
+  {
+   "de": "E19",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "causalité",
+   "justification": "Fin de la vie politique, retour aux villes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Quand Rome ne compte plus, les citoyens restent chez eux.",
+    "fondement": "Suétone (sans référence).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E20",
+   "vers": "E19",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Motif de l'extension de la cité.",
+   "incertaine": false
+  },
+  {
+   "de": "E22",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les lois favorables.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les lois montrent la faveur accordée aux villes.",
+    "fondement": "Roth, Ulpien, Digeste (n. 14-18).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E23",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "inférence sérielle",
+   "justification": "Le nombre des lois.",
+   "incertaine": false,
+   "garantie": {
+    "type": "inférence sérielle",
+    "statut": "explicite",
+    "regle": "Beaucoup de lois sur un objet montrent son importance.",
+    "fondement": "absent",
+    "modalisation": "« Évidemment »."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E35",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "définition / qualification",
+   "justification": "Deuxième époque : droit compensatoire.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Une indépendance reconnue par la loi est un droit.",
+    "fondement": "§40-42.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E24",
+   "vers": "E25",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Lire la crise sous Constantin comme aboutissement.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E26",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Première cause.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E30",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Seconde cause.",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E27",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "La règle du despotisme appliquée aux villes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le pouvoir obéré rejette ses charges sur les villes.",
+    "fondement": "Roth (n. 19).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E27",
+   "vers": "E28",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "Des charges à la ruine des décurions.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Responsables sur leurs biens, les décurions se ruinent.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E28",
+   "vers": "E29",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Il faut retenir les décurions.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Pour que la charge soit portée, il faut enfermer ceux qui la portent.",
+    "fondement": "Lois annoncées, citées §79-93.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E30",
+   "vers": "E31",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "La fuite vers l'Église.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "L'exemption des clercs attire les décurions.",
+    "fondement": "Code Théodosien XVI, 2 (n. 22) ; Roth (n. 20-21).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E29",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "Les lois contre l'entrée en cléricature.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Même logique de clôture.",
+    "fondement": "n. 22.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E29",
+   "vers": "E32",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "Le cercle vicieux.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Plus on retient, plus on ruine.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E32",
+   "vers": "E33",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "L'état trouvé par les Barbares.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "Ammien pour Julien (n. 23).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E33",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "analogie / règle de justice",
+   "justification": "La Novelle de Léon confirme l'agonie.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Ce que l'Orient a aboli par décret, l'Occident l'avait laissé mourir.",
+    "fondement": "Novelle 46.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E33",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La Novelle de Léon date de la fin du IXe siècle et porte sur l'Orient : elle ne renseigne pas sur l'état des villes d'Occident au Ve siècle.",
+   "incertaine": true
+  },
+  {
+   "de": "E33",
+   "vers": "E35",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "définition / qualification",
+   "justification": "Troisième époque : fardeau.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Une fonction imposée et ruineuse est un fardeau.",
+    "fondement": "§43-60.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g9",
+   "scheme": "reprise / conjonction",
+   "justification": "La périodisation appuie la démonstration.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Voilà l'histoire.",
+    "fondement": "§11-61.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E36",
+   "vers": "E37",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les trois classes.",
+   "incertaine": false
+  },
+  {
+   "de": "E37",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "définition / qualification",
+   "justification": "L'exemption comme privilège.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Un privilège conféré par l'empereur lie le privilégié au despote.",
+    "fondement": "Code Théodosien, Digeste, Théorie des lois (n. 24-26).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E39",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "reprise / conjonction",
+   "justification": "L'hérédité du privilège.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "n. 27-28.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E40",
+   "vers": "E45",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Qui est curiale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les lois définissent une condition subie.",
+    "fondement": "Code Théodosien XII, 1 (n. 29-30).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E41",
+   "vers": "E45",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "La clôture légale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les lois interdisent de sortir de la condition.",
+    "fondement": "Code Théodosien XII (n. 31-35).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E42",
+   "vers": "E45",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les charges.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Les lois énumèrent les charges.",
+    "fondement": "Code Théodosien, Code Justinien, Digeste, Roth (n. 36-44).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E43",
+   "vers": "E45",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Les dédommagements, maigres.",
+   "incertaine": false
+  },
+  {
+   "de": "E44",
+   "vers": "E45",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "L'avantage du menu peuple.",
+   "incertaine": false
+  },
+  {
+   "de": "E41",
+   "vers": "E45",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": "g8",
+   "scheme": "définition / qualification",
+   "justification": "Des lois répétées contre la fuite des curiales prouvent la volonté du législateur, et que la fuite était fréquente ; elles ne disent pas combien de curiales restaient enfermés ni ruinés.",
+   "incertaine": true,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "reconstruite",
+    "regle": "Ce que la loi prescrit est ce qui se fait.",
+    "fondement": "absent",
+    "modalisation": "« Il est bien constaté »."
+   }
+  },
+  {
+   "de": "E45",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g9",
+   "scheme": "reprise / conjonction",
+   "justification": "La condition des curiales.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Tels sont les faits.",
+    "fondement": "§63-125.",
+    "modalisation": "« démontrent »."
+   }
+  },
+  {
+   "de": "E46",
+   "vers": "E49",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les formes de la liberté.",
+   "incertaine": false
+  },
+  {
+   "de": "E47",
+   "vers": "E46",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Lacune avouée.",
+   "incertaine": false
+  },
+  {
+   "de": "E48",
+   "vers": "E49",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g10",
+   "scheme": "causalité",
+   "justification": "L'immixtion impériale.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "L'annulation possible vide l'élection.",
+    "fondement": "Roth, Théorie des lois (n. 53-57).",
+    "modalisation": "« à peu près »."
+   }
+  },
+  {
+   "de": "E50",
+   "vers": "E46",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Les magistratures détaillées.",
+   "incertaine": false
+  },
+  {
+   "de": "E51",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g11",
+   "scheme": "causalité",
+   "justification": "Le défenseur passe au clergé.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le seul corps qui a crédit capte l'institution.",
+    "fondement": "Roth (n. 67).",
+    "modalisation": "« presque partout »."
+   }
+  },
+  {
+   "de": "E49",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g9",
+   "scheme": "reprise / conjonction",
+   "justification": "Ni droit d'administrer ni droit d'élire.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§101-125.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E7",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g9",
+   "scheme": "reprise / conjonction",
+   "justification": "La démonstration revient à la thèse.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Les faits démontrent le phénomène indiqué d'abord.",
+    "fondement": "§126.",
+    "modalisation": "« démontrent »."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E9",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "« plus que les dévastations des Barbares » compare deux causes dont l'une, les dévastations, n'est jamais examinée dans l'essai.",
+   "incertaine": true
+  },
+  {
+   "de": "E35",
+   "vers": "E53",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g12",
+   "scheme": "reprise / conjonction",
+   "justification": "De l'histoire au fait général.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Le fait dominant de l'histoire parcourue.",
+    "fondement": "§11-61.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E53",
+   "vers": "E55",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g12",
+   "scheme": "causalité",
+   "justification": "Séparation funeste.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Les garanties disparaissent quand les citoyens ne comptent plus au centre.",
+    "fondement": "§130.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E54",
+   "vers": "E55",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g12",
+   "scheme": "analogie / règle de justice",
+   "justification": "La marche inverse des modernes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Deux marches inverses, même résultat : la règle est générale.",
+    "fondement": "Aucun document sur les villes modernes ; « Personne n'ignore ».",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E55",
+   "vers": "E56",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g12",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Généralisation philosophique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "explicite",
+    "regle": "De Rome et de la France à toute société.",
+    "fondement": "absent",
+    "modalisation": "« on reconnaîtra »."
+   }
+  },
+  {
+   "de": "E57",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g13",
+   "scheme": "définition / qualification",
+   "justification": "Formes de liberté sans pouvoir.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Des droits sans pouvoir ne sont pas des libertés.",
+    "fondement": "§139-149.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E46",
+   "vers": "E57",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Les principes de liberté.",
+   "incertaine": false
+  },
+  {
+   "de": "E48",
+   "vers": "E57",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g13",
+   "scheme": "reprise / conjonction",
+   "justification": "Les principes de despotisme.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§145-149.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E56",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g13",
+   "scheme": "reprise / conjonction",
+   "justification": "Le droit partout ou nulle part.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Même conclusion.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g11",
+   "scheme": "causalité",
+   "justification": "La nation disparue, le clergé investi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Une société sans classe moyenne se range autour de l'évêque.",
+    "fondement": "§151.",
+    "modalisation": "« Il ne faut donc s'étonner »."
+   }
+  },
+  {
+   "de": "E30",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g11",
+   "scheme": "reprise / conjonction",
+   "justification": "La paroisse à la place du municipe.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§57.",
+    "modalisation": "Aucune."
+   }
+  }
+ ]
+}

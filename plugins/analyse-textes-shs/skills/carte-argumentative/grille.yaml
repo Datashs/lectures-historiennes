@@ -1,0 +1,31 @@
+contrat: 1
+grille: carte-argumentative
+collection: analyse-textes-shs
+version: 1.0.0
+question: "Les énoncés du texte sont-ils étayés, et par quelles règles de passage ?"
+domaine:
+  valide_pour:
+    - "sections argumentées d'articles de SHS, introductions, conclusions"
+    - "textes juridiques, rapports, essais argumentés"
+  pauvre_pour:
+    - "sections narratives ou descriptives"
+  non_valide_pour:
+    - "textes de fiction, poésie"
+portee: passages
+objets:
+  pose: enonce/donnee
+  choix: decision/choix_conceptuel
+  cadre: enonce/interpretation
+  these: enonce/these
+  limite: enonce
+relations:
+  presuppose: appuie
+  soutient: appuie
+  precise: precise
+  nuance: precise
+  illustre: appuie
+  repond_objection: conteste
+non_projetable:
+  - "garanties (type, statut, fondement, modalisation), gardées en attributs de la relation"
+  - "distinction entre présupposition (condition) et soutien (inférence) : `presuppose` est traduit par `appuie` avec scheme « condition »"
+visualisation: "export/Carte-argumentative-<section>.html"

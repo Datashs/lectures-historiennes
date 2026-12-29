@@ -1,0 +1,399 @@
+{
+ "contrat": 1,
+ "texte": "Lavisse, La Bataille de Bouvines (Journal des débats, 1888)",
+ "date": "2026-12-13",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1-3, n. 1-2",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "E1",
+     "A2"
+    ],
+    "regime-de-preuve": []
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La commande commémorative et la déclaration de méthode (« relu les vieux auteurs ») : posé et choix pour la carte argumentative, valeur et autorité pour Perelman ; aucune affirmation de fait sur le passé, donc rien pour le régime de preuve."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§4-9",
+   "objets": {
+    "carte-argumentative": [
+     "E4",
+     "E5",
+     "E6",
+     "E7"
+    ],
+    "carte-rhetorique-perelman": [
+     "E2",
+     "D1",
+     "E3",
+     "E4"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2",
+     "F3",
+     "F4"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La France naissante : faits de notoriété (Capétiens, conquêtes de Philippe) et éloges de villes non attribués."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§10-13",
+   "objets": {
+    "carte-argumentative": [
+     "E8",
+     "E9",
+     "E10",
+     "E11",
+     "E12",
+     "E13"
+    ],
+    "carte-rhetorique-perelman": [
+     "D2",
+     "A3",
+     "E5"
+    ],
+    "regime-de-preuve": [
+     "F5",
+     "F6",
+     "F7"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "La règle d'anti-anachronisme (« Ne les introduisons pas trop tôt ») est un choix de méthode (CA) et une dissociation (PR) ; côté preuve, elle repose sur un sentiment collectif des Normands sans aucune trace (F5)."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§14-17",
+   "objets": {
+    "carte-argumentative": [
+     "E14",
+     "E15",
+     "E16"
+    ],
+    "carte-rhetorique-perelman": [
+     "E6",
+     "E7",
+     "D3"
+    ],
+    "regime-de-preuve": [
+     "F8",
+     "F9"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Suger et l'acte de Louis VII : les deux seules traces non narratives de la première partie, citées sans référence."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§18-21",
+   "objets": {
+    "carte-argumentative": [
+     "E17",
+     "E18",
+     "E19",
+     "E60"
+    ],
+    "carte-rhetorique-perelman": [
+     "E8",
+     "A4",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F10",
+     "F11",
+     "F12",
+     "F13",
+     "F14"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "L'enjeu de la bataille : le « déjà » des Français glorieux (§ 20) est un cadre (CA), un accord de valeur (PR) et une affirmation de mentalité sans trace (RP), en tension avec la règle du § 13."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§22-29",
+   "objets": {
+    "carte-argumentative": [
+     "E20",
+     "E21",
+     "E22",
+     "E23",
+     "E24"
+    ],
+    "carte-rhetorique-perelman": [
+     "E9",
+     "E10",
+     "D4",
+     "A5",
+     "E11",
+     "E12"
+    ],
+    "regime-de-preuve": [
+     "F15",
+     "F16",
+     "F17",
+     "F18",
+     "F19"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Le « moderne » de Bouvines : analogie et lieu commun (PR), présomption anti-anglaise partagée avec le lecteur de 1888 ; le projet de partage de la France vient des sources du camp français, sans critique (F19)."
+  },
+  {
+   "id": "K7",
+   "ancrage": "§30-31",
+   "objets": {
+    "carte-argumentative": [
+     "E25"
+    ],
+    "carte-rhetorique-perelman": [
+     "E13"
+    ],
+    "regime-de-preuve": [
+     "F20",
+     "F21",
+     "F22"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "« Un contre trois » : lieu de quantité (PR), posé (CA), chiffres sans source (RP) ; c'est pourtant la prémisse de l'explication du § 52."
+  },
+  {
+   "id": "K8",
+   "ancrage": "§32-36",
+   "objets": {
+    "carte-argumentative": [
+     "E26",
+     "E27",
+     "E28"
+    ],
+    "carte-rhetorique-perelman": [
+     "E14",
+     "E15"
+    ],
+    "regime-de-preuve": [
+     "F23",
+     "F24",
+     "F25"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Tactique et manœuvre : poète non nommé, intention attribuée au roi (« sachant bien ce qu'il faisait »)."
+  },
+  {
+   "id": "K9",
+   "ancrage": "§37-42, n. 3",
+   "objets": {
+    "carte-argumentative": [
+     "E29",
+     "E30",
+     "E31",
+     "E32",
+     "E33",
+     "E59"
+    ],
+    "carte-rhetorique-perelman": [
+     "D5",
+     "E16",
+     "E17",
+     "E18"
+    ],
+    "regime-de-preuve": [
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F56",
+     "F57",
+     "F58"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Le roi prêtre et chevalier : la seule critique explicite d'un récit (la couronne) se fait par principe, non par source ; la prière est citée sans être garantie ; la note 3 (Gérard la Truie, patriotisme lorrain) contredit la règle du § 13."
+  },
+  {
+   "id": "K10",
+   "ancrage": "§43-52",
+   "objets": {
+    "carte-argumentative": [
+     "E34",
+     "E35",
+     "E36",
+     "E37",
+     "E61"
+    ],
+    "carte-rhetorique-perelman": [
+     "E19",
+     "E20",
+     "D6",
+     "E21",
+     "E22",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F31",
+     "F32",
+     "F33",
+     "F34",
+     "F35",
+     "F36"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "L'explication de la victoire : thèse d'étape pour les deux cartes, renvoi non dit à Delpech pour le régime de preuve ; « templier » pour Guérin est à vérifier."
+  },
+  {
+   "id": "K11",
+   "ancrage": "§53-74",
+   "objets": {
+    "carte-argumentative": [
+     "E38",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43"
+    ],
+    "carte-rhetorique-perelman": [
+     "E23",
+     "E24",
+     "D7",
+     "E25",
+     "E26",
+     "E27"
+    ],
+    "regime-de-preuve": [
+     "F37",
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42",
+     "F43",
+     "F44",
+     "F45"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Les épisodes : tous tirés du chapelain, nommé ou non ; la carte rhétorique y voit l'hypotypose et les analogies anachroniques (le canon), la carte argumentative des illustrations."
+  },
+  {
+   "id": "K12",
+   "ancrage": "§75-78",
+   "objets": {
+    "carte-argumentative": [
+     "E44",
+     "E45",
+     "E46",
+     "E47"
+    ],
+    "carte-rhetorique-perelman": [
+     "E28",
+     "E29"
+    ],
+    "regime-de-preuve": [
+     "F46",
+     "F47",
+     "F48",
+     "F49"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Retour et fêtes ; l'auteur témoin de 1859 et de 1871 : la seule trace de première main du texte porte sur le XIXe siècle."
+  },
+  {
+   "id": "K13",
+   "ancrage": "§79-84",
+   "objets": {
+    "carte-argumentative": [
+     "E48",
+     "E49",
+     "E50",
+     "E51",
+     "E52",
+     "E53",
+     "E62"
+    ],
+    "carte-rhetorique-perelman": [
+     "A6",
+     "A7",
+     "E30",
+     "E31",
+     "T3"
+    ],
+    "regime-de-preuve": [
+     "F50",
+     "F51",
+     "F52",
+     "F53",
+     "F54"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La thèse négative (pas de nation des trois ordres) est la plus argumentée (CA) et la plus prudente (PR : « n'allons pas si vite ») ; côté preuve, elle repose sur des affirmations nues, dont une (« la théorie des trois ordres n'était pas faite ») est à vérifier."
+  },
+  {
+   "id": "K14",
+   "ancrage": "§85-89, n. 4",
+   "objets": {
+    "carte-argumentative": [
+     "E54",
+     "E55",
+     "E56",
+     "E57",
+     "E58",
+     "E63",
+     "E64"
+    ],
+    "carte-rhetorique-perelman": [
+     "D8",
+     "E32",
+     "T4",
+     "E33",
+     "T5",
+     "D9",
+     "E34"
+    ],
+    "regime-de-preuve": [
+     "F55"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Les thèses finales (l'unité dans le roi, la « vraie France ») sont hors du domaine du régime de preuve, sauf la réception universelle de la victoire (F55), sans trace. La dissociation finale (« jour indécis » / « netteté crue des faits ») soustrait explicitement la conclusion à la preuve."
+  }
+ ]
+}

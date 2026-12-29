@@ -1,0 +1,1712 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "Pirenne, Mahomet et Charlemagne (RBPH, 1922)",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-13",
+ "portee": "texte entier (§1-16 et notes 1-4)",
+ "sections": {
+  "I": "Le constat : l'axe du monde déplacé (§1-4)",
+  "P": "Le problème et la critique des périodisations (§5-8)",
+  "M": "La Méditerranée reste le centre après les invasions (§9-13)",
+  "R": "La rupture : l'invasion musulmane (§14-15)",
+  "C": "Conclusion (§16)",
+  "T": "Thèses (§13, §15, §16)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "À la fin du VIIIe siècle, le foyer de la civilisation passe, pour la première fois, du bassin méditerranéen à celui de la mer du Nord.",
+   "ancrage": "§1",
+   "citation": "le foyer, non seulement du mouvement politique, mais du mouvement général de la civilisation, s’y est transporté",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le pivot de l'Empire romain était en Italie ; celui de l'Empire carolingien est entre Rhin et Seine.",
+   "ancrage": "§1",
+   "citation": "Le pivot de l’Empire romain était en Italie ; celui de l’Empire carolingien est situé dans la région comprise entre le Rhin et la Seine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Morins, jadis « extremi hominum », deviennent centraux ; Rome est reléguée à la frontière de l'Europe nouvelle.",
+   "ancrage": "§1",
+   "citation": "c’est Rome qui se trouve maintenant reléguée et comme jetée en flèche à la frontière de l’Europe nouvelle",
+   "statut": "explicite"
+  },
+  {
+   "id": "E60",
+   "section": "I",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Posture : exposé « beaucoup trop sommaire » d'une idée, borné aux traits principaux et au point de vue.",
+   "ancrage": "§1, n. 1",
+   "citation": "Je me suis borné à en marquer les traits principaux et surtout à déterminer clairement le point de vue d’où elle apparaît",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "I",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "On n'a pas assez réfléchi à cette transformation, extraordinaire et anormale : c'est elle qu'il faut interroger.",
+   "ancrage": "§2",
+   "citation": "On n’a peut-être pas suffisamment réfléchi à l’importance de cette transformation",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La civilisation européenne s'est élaborée aux bords de la Méditerranée (Égypte, Syrie, Phénicie, Grèce, Rome).",
+   "ancrage": "§2",
+   "citation": "la civilisation européenne s’est élaborée aux bords de la Méditerranée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E6",
+   "section": "I",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "L'Empire romain, qui réunit tous ces peuples, est essentiellement méditerranéen.",
+   "ancrage": "§2",
+   "citation": "est donc un Empire essentiellement méditerranéen",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La frontière du Rhin n'est qu'un glacis protégeant le bassin méditerranéen.",
+   "ancrage": "§2, n. 2",
+   "citation": "l’Empire n’a étendu au nord sa frontière jusqu’au Rhin que pour protéger, comme par un glacis, le bassin de la Méditerranée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "I",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La mer unit les provinces par une navigation rapide et lie Europe, Asie et Afrique dans une même civilisation.",
+   "ancrage": "§2",
+   "citation": "Au lieu de les séparer elle les rapproche en les unissant les unes aux autres par une navigation rapide et facile",
+   "statut": "explicite"
+  },
+  {
+   "id": "E9",
+   "section": "I",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La civilisation se développe surtout dans l'Orient méditerranéen ; Rome n'en est que le centre politique et le garant.",
+   "ancrage": "§3",
+   "citation": "Rome n’en est guère que le centre politique et le garant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Diffusion vers l'Occident des cultes orientaux et du christianisme.",
+   "ancrage": "§3",
+   "citation": "Qu’il suffise de rappeler ici la diffusion des cultes orientaux et du christianisme",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Avec l'Empire carolingien, l'équilibre millénaire se rompt pour toujours : l'axe du monde passe du sud au nord.",
+   "ancrage": "§4",
+   "citation": "c’est cet équilibre millénaire de notre Europe qui se rompt, non point momentanément, mais pour toujours",
+   "statut": "explicite"
+  },
+  {
+   "id": "E12",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La navigation méditerranéenne n'atteint plus la Gaule : disparition du commerce, villes en ruine, économie rurale sans débouchés.",
+   "ancrage": "§4",
+   "citation": "La navigation méditerranéenne n’atteint plus les rivages de la Gaule, et sa disparition y entraîne celle du commerce et de l’industrie",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Oppositions en tous domaines : Empire franc / byzantin, Église latine / grecque, seigneuries / cités manufacturières.",
+   "ancrage": "§4",
+   "citation": "L’Empire franc s’oppose à l’Empire byzantin, l’Église latine à l’Église grecque",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "P",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Question : comment expliquer un phénomène qui a déterminé le cours de la civilisation européenne ?",
+   "ancrage": "§5",
+   "citation": "Comment expliquer un phénomène d’une portée si vaste qu’il a déterminé le cours de la civilisation européenne ?",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les historiens ont négligé de répondre à la question et même de remarquer qu'elle existait.",
+   "ancrage": "§5",
+   "citation": "il semble que les historiens aient négligé non seulement d’y répondre, mais même de remarquer qu’elle existait",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Cause de l'oubli : l'habitude de traiter antiquité et moyen âge comme des quantités incommensurables.",
+   "ancrage": "§5",
+   "citation": "l’habitude invétérée que nous avons prise de considérer en soi et pour ainsi dire comme des quantités incommensurables l’antiquité et le moyen âge",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Presque toutes les histoires générales commencent à la fin de l'antiquité ; la conception philologique a contribué à cette coupure.",
+   "ancrage": "§5, n. 3",
+   "citation": "presque toutes les histoires dites générales ou universelles commencent à la fin de l’antiquité",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Antiquisants et médiévistes, travaillant chacun du dedans, n'obtiennent qu'une vue incomplète et déformée.",
+   "ancrage": "§5",
+   "citation": "ils n’en obtiennent qu’une vue incomplète et déformée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les divisions de l'histoire sont des étiquettes commodes, sans précision scientifique.",
+   "ancrage": "§6",
+   "citation": "Ce sont des étiquettes commodes, des manières de parler auxquelles il convient de n’attribuer aucune précision scientifique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La vie individuelle n'est qu'une série de transformations sans date fixe (enfance, jeunesse, âge mûr, vieillesse).",
+   "ancrage": "§6",
+   "citation": "notre vie n’est qu’une série de transformations dont aucune ne commence ni ne s’achève à date fixe",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La vie sociale est continue : l'antiquité se prolonge dans le moyen âge.",
+   "ancrage": "§6",
+   "citation": "L’antiquité ne finit pas, elle se prolonge à travers quantité de nuances et de dégradations, dans le moyen âge",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "P",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Les périodes de transition doivent retenir surtout l'attention, car on y observe le mieux les changements sociaux.",
+   "ancrage": "§6",
+   "citation": "ce sont justement les périodes intermédiaires, les périodes de transition qui s’imposent surtout à l’attention",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les médiévistes posent mal le problème de l'Empire carolingien : ils ne le regardent que du côté du moyen âge.",
+   "ancrage": "§7",
+   "citation": "les médiévistes, en abordant l’étude de l’Empire carolingien comme ils le font, posent mal le problème à résoudre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Thèse reçue : dès Clovis, le peuple franc a déterminé l'avenir de l'Europe ; les Germains ont une importance capitale (pas seulement pour l'école allemande).",
+   "ancrage": "§7",
+   "citation": "À leurs yeux, le peuple franc, dès la conquête de la Gaule par Clovis, a déterminé l’avenir de l’Europe",
+   "statut": "attribue"
+  },
+  {
+   "id": "E25",
+   "section": "P",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Concession : Clovis prépare Charlemagne et les institutions germaniques ont agi, mais seulement dans une certaine mesure.",
+   "ancrage": "§8",
+   "citation": "Il est évident que Clovis prépare Charlemagne",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "P",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Question reformulée : l'influence des Germains s'est-elle imposée par sa vigueur propre ou par les circonstances ?",
+   "ancrage": "§8",
+   "citation": "s’est imposée en vertu de sa vigueur propre ou tout simplement en vertu des circonstances",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "P",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Il ne s'agit pas de refaire l'histoire autrement qu'elle n'a été, mais d'apprécier les forces réelles.",
+   "ancrage": "§8",
+   "citation": "Il s’agit – ce qui est bien différent – d’apprécier à leur valeur réelle les forces qui ont agi sur son développement",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "M",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Changer de focale : regarder le Ve siècle vers la Méditerranée, du point de vue de « l'Europe qui est encore ».",
+   "ancrage": "§9",
+   "citation": "non pas en portant le regard vers le nord, mais en le portant vers la Méditerranée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Vue ainsi, la Gaule mérovingienne n'est qu'une puissance secondaire.",
+   "ancrage": "§9",
+   "citation": "La Gaule mérovingienne, au lieu de concentrer sur elle l’intérêt, n’apparaît que comme une puissance secondaire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Malgré l'effondrement de l'Empire en Occident, la Méditerranée reste le foyer de la vie historique.",
+   "ancrage": "§9",
+   "citation": "la Méditerranée ne cesse pas de constituer le foyer de la vie historique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les barbares se dirigent vers la mer : Vandales en Afrique, Wisigoths en Aquitaine et Espagne, Burgondes, Ostrogoths en Italie.",
+   "ancrage": "§9",
+   "citation": "les Vandales s’installent en Afrique, les Wisigoths en Aquitaine et en Espagne",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Expéditions franques vers le Midi : Provence (Clovis, puis cession de 536), Pyrénées (542), Alpes (539, 584-585, 588-590).",
+   "ancrage": "§9",
+   "citation": "en 536, ils profiteront de l’offensive de Justinien contre les Ostrogoths pour se faire céder par Vitigès la région convoitée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La dynastie mérovingienne tend inlassablement à devenir une puissance méditerranéenne.",
+   "ancrage": "§9",
+   "citation": "la dynastie mérovingienne tend inlassablement à devenir, à son tour, une puissance méditerranéenne",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Donc l'invasion germanique n'a pas mis fin à l'importance historique de la Méditerranée.",
+   "ancrage": "§10",
+   "citation": "On peut donc affirmer que l’invasion germanique n’a pas mis fin à l’importance historique de la Méditerranée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Théodoric exerce son hégémonie sur les États barbares parce qu'il occupe l'Italie.",
+   "ancrage": "§10",
+   "citation": "C’est parce qu’il l’occupe que Théodoric (493-526) exerce sur les États barbares une hégémonie",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Justinien reconquiert l'Afrique, l'Espagne, l'Italie : la Méditerranée redevient un lac romain.",
+   "ancrage": "§10",
+   "citation": "L’Afrique, l’Espagne, l’Italie sont reconquises ; la Méditerranée redevient un lac romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Byzance, épuisée, ne peut maintenir la restauration (Lombards en 568, Wisigoths affranchis).",
+   "ancrage": "§10",
+   "citation": "Byzance, il est vrai, épuisée par l’immense effort qu’elle vient de fournir, ne peut ni parfaire ni même maintenir cette restauration",
+   "statut": "explicite"
+  },
+  {
+   "id": "E38",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "La lutte de Byzance prouve que le sort de l'Europe se joue toujours autour de la Méditerranée.",
+   "ancrage": "§10",
+   "citation": "prouve bien que celui-ci ne cesse pas de se jouer autour de la Méditerranée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E39",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les grandes figures de la culture sont italiennes (Boèce, Cassiodore, saint Benoît, Grégoire le Grand) ou espagnole (Isidore).",
+   "ancrage": "§11",
+   "citation": "Boëce (480-525) et Cassiodore (477-c. 562) sont Italiens comme saint Benoît (480-543)",
+   "statut": "explicite"
+  },
+  {
+   "id": "E40",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "L'Italie conserve les dernières écoles, répand le monachisme au nord des Alpes et porte le christianisme aux Anglo-Saxons (596).",
+   "ancrage": "§11",
+   "citation": "C’est l’Italie qui conserve les dernières écoles en même temps qu’elle répand le monachisme au nord des Alpes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E41",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Jusqu'au milieu du VIIe siècle, l'Occident reste, par la navigation, sous l'influence économique de l'Orient.",
+   "ancrage": "§11",
+   "citation": "jusqu’au milieu du viie siècle, l’Occident demeure, grâce à la navigation méditerranéenne, sous l’influence économique de l’Orient",
+   "statut": "explicite"
+  },
+  {
+   "id": "E42",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Des marchands juifs et surtout syriens apportent luxe, étoffes, vins, l'or des monnaies et le papyrus.",
+   "ancrage": "§11",
+   "citation": "il reçoit l’or nécessaire à la frappe de ses monnaies et le papyrus dont se servent les copistes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E43",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La Gaule mérovingienne se débat dans une effroyable décadence (politique, sociale, morale).",
+   "ancrage": "§12",
+   "citation": "la Gaule mérovingienne se débat dans une effroyable décadence",
+   "statut": "explicite"
+  },
+  {
+   "id": "E44",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les faits démentent le thème convenu de l'invasion germanique rajeunissant le monde romain.",
+   "ancrage": "§12",
+   "citation": "Les faits donnent le démenti le plus tragique au thème convenu de l’invasion germanique rajeunissant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E45",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les Francs ne savent pas propager le christianisme : il faut des apôtres venus d'Aquitaine, d'Irlande ou d'Italie.",
+   "ancrage": "§12",
+   "citation": "Il faut attendre que ce soient des apôtres venus d’Aquitaine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E46",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "L'activité de l'Église irlandaise confirme la thèse : le christianisme est venu en Irlande par des missionnaires de Marseille.",
+   "ancrage": "§12, n. 4",
+   "citation": "On sait que le christianisme fut introduit en Irlande, à l’époque romaine, par des missionnaires venus de Marseille",
+   "statut": "explicite"
+  },
+  {
+   "id": "E47",
+   "section": "M",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Grégoire de Tours, témoin épouvanté, résume son impression : « mundus senescit ».",
+   "ancrage": "§12",
+   "citation": "mundus senescit, le monde vieillit",
+   "statut": "explicite"
+  },
+  {
+   "id": "E49",
+   "section": "M",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Seul le royaume franc, isolé au nord, semble privé de tout avenir.",
+   "ancrage": "§13",
+   "citation": "Seul, le royaume franc, confiné dans son isolement septentrional, semble privé de toute chance d’avenir",
+   "statut": "explicite"
+  },
+  {
+   "id": "E50",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Rien de ce qu'il était rationnel de prévoir ne s'est réalisé : un événement imprévu a coupé court à la tradition.",
+   "ancrage": "§14",
+   "citation": "un événement imprévu s’est jeté au travers du courant de l’histoire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E51",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Chronologie de l'expansion musulmane : Perse, Syrie, Égypte, Afrique, Espagne (711), îles ; arrêt en 718 et 732.",
+   "ancrage": "§15",
+   "citation": "elle enlève successivement à l’Empire byzantin la Syrie (634-636), l’Égypte (640-642), l’Afrique (698), l’Espagne (711)",
+   "statut": "explicite"
+  },
+  {
+   "id": "E53",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Dans les pays conquis, l'islam remplace la foi chrétienne, le droit romain et les langues grecque et latine : la Méditerranée devient un lac musulman.",
+   "ancrage": "§15",
+   "citation": "La Méditerranée avait été un lac romain : elle devient un lac musulman",
+   "statut": "explicite"
+  },
+  {
+   "id": "E54",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La navigation byzantine se replie, plus de vaisseaux syriens en mer Tyrrhénienne ; l'intercours Orient-Occident disparaît au VIIIe siècle.",
+   "ancrage": "§15",
+   "citation": "De l’intercours encore si actif au vie siècle entre l’Orient et l’Occident on perd toute trace au viiie siècle",
+   "statut": "explicite"
+  },
+  {
+   "id": "E55",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "En Gaule, la monnaie d'argent remplace la monnaie d'or et le parchemin le papyrus.",
+   "ancrage": "§15",
+   "citation": "La substitution qui s’accomplit en Gaule à cette époque de la monnaie d’argent à la monnaie d’or et du parchemin au papyrus",
+   "statut": "explicite"
+  },
+  {
+   "id": "E56",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Coupée de Byzance, l'Europe occidentale se replie sur elle-même et vit à huis clos.",
+   "ancrage": "§16",
+   "citation": "elle est forcée de se replier sur soi-même et de vivre à huis clos",
+   "statut": "explicite"
+  },
+  {
+   "id": "E57",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "C'est alors que le centre de gravité passe au nord et que l'État franc devient l'arbitre des destinées de l'Europe.",
+   "ancrage": "§16",
+   "citation": "son centre de gravité, si l’on peut ainsi dire, se déplace enfin du sud au nord",
+   "statut": "explicite"
+  },
+  {
+   "id": "E48",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse intermédiaire : au début du VIIe siècle, l'Occident n'a pas rompu avec l'antiquité ; le monde nouveau reste méditerranéen.",
+   "ancrage": "§13",
+   "citation": "Malgré l’invasion germanique le monde nouveau n’a pas perdu le caractère méditerranéen du monde antique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E52",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse intermédiaire : la poussée de l'Islam a détruit l'Europe antique et la communauté méditerranéenne.",
+   "ancrage": "§15",
+   "citation": "La poussée soudaine de l’Islam a détruit l’Europe antique",
+   "statut": "explicite"
+  },
+  {
+   "id": "E58",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse : entre le blocus de la Méditerranée par l'Islam et l'avènement des Carolingiens, il y a un rapport de cause à effet.",
+   "ancrage": "§16",
+   "citation": "À envisager les choses de haut, on aperçoit clairement entre l’un et l’autre un rapport de cause à effet",
+   "statut": "explicite"
+  },
+  {
+   "id": "E59",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale : sans l'Islam, l'Empire franc n'aurait sans doute jamais existé ; Charlemagne sans Mahomet serait inconcevable.",
+   "ancrage": "§16",
+   "citation": "Sans l’Islam, l’Empire franc n’aurait sans doute jamais existé, et Charlemagne, sans Mahomet, serait inconcevable",
+   "statut": "explicite"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E2",
+   "vers": "E1",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Le déplacement du pivot géographique donne une forme concrète au transfert du foyer.",
+   "incertaine": false
+  },
+  {
+   "de": "E3",
+   "vers": "E1",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Le renversement Morins / Rome rend sensible le déplacement.",
+   "incertaine": false
+  },
+  {
+   "de": "E1",
+   "vers": "E4",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La transformation doit être posée pour qu'on puisse dire qu'on n'y a pas assez réfléchi.",
+   "incertaine": false
+  },
+  {
+   "de": "E6",
+   "vers": "E4",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "induction à partir d'exemples",
+   "justification": "C'est le contraste avec un ordre méditerranéen millénaire qui rend la transformation « anormale ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "reconstruite",
+    "regle": "Ce qui contredit une régularité de plusieurs millénaires est anormal et appelle une explication.",
+    "fondement": "Absent (régularité donnée comme évidente).",
+    "modalisation": "« presque monstrueux ou du moins d'anormal » : gradation qui corrige l'hyperbole."
+   }
+  },
+  {
+   "de": "E5",
+   "vers": "E6",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "définition / qualification",
+   "justification": "« donc » : l'Empire, héritier de tous les peuples méditerranéens, est méditerranéen.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Un État qui réunit tous les peuples riverains d'une mer est défini par cette mer.",
+    "fondement": "Absent (notoriété historique).",
+    "modalisation": "« essentiellement » : sans réserve."
+   }
+  },
+  {
+   "de": "E8",
+   "vers": "E6",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "La note neutralise l'objection de la frontière rhénane : le Rhin n'est qu'un glacis.",
+   "incertaine": false
+  },
+  {
+   "de": "E7",
+   "vers": "E6",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "L'unité géographique et commerciale spécifie en quoi l'Empire est méditerranéen.",
+   "incertaine": false
+  },
+  {
+   "de": "E9",
+   "vers": "E6",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le foyer vivant est oriental ; Rome n'est que garant politique.",
+   "incertaine": false
+  },
+  {
+   "de": "E10",
+   "vers": "E9",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "« Qu'il suffise de rappeler » : un exemple tenu pour suffisant.",
+   "incertaine": false
+  },
+  {
+   "de": "E1",
+   "vers": "E11",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le § 4 reprend et radicalise le constat d'ouverture.",
+   "incertaine": false
+  },
+  {
+   "de": "E12",
+   "vers": "E11",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Effets économiques et urbains du renversement.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "reconstruite",
+    "regle": "Si tous les domaines (navigation, commerce, villes) changent ensemble, l'ordre d'ensemble est renversé.",
+    "fondement": "Absent : aucun fait économique n'est sourcé au § 4.",
+    "modalisation": "« Bref, dans tous les domaines » : généralisation sans réserve."
+   }
+  },
+  {
+   "de": "E13",
+   "vers": "E11",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Même spectacle politique, religieux et économique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Ce qui se vérifie du point de vue politique, religieux et économique vaut « partout ».",
+    "fondement": "Absent (oppositions de notoriété).",
+    "modalisation": "« c'est partout le même spectacle »."
+   }
+  },
+  {
+   "de": "E11",
+   "vers": "E14",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La question porte sur ce phénomène.",
+   "incertaine": false
+  },
+  {
+   "de": "E15",
+   "vers": "E14",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "« La question vaut la peine d'être posée, car » les historiens l'ont négligée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Une question décisive négligée par la discipline mérite d'être posée.",
+    "fondement": "Absent : aucun historien n'est nommé.",
+    "modalisation": "« il semble » : réserve."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E15",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "meilleure explication",
+   "justification": "« Il convient d'en chercher la raison dans l'habitude invétérée ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "L'oubli s'explique par la coupure disciplinaire entre antiquité et moyen âge.",
+    "fondement": "Note 3 (histoires générales), sans titre cité.",
+    "modalisation": "« ce semble »."
+   }
+  },
+  {
+   "de": "E17",
+   "vers": "E16",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "induction à partir d'exemples",
+   "justification": "La note donne un indice de l'habitude : les histoires générales s'ouvrent à la fin de l'antiquité.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Si presque toutes les histoires générales commencent après l'antiquité, la coupure est une habitude du métier.",
+    "fondement": "Absent : aucune histoire générale n'est citée.",
+    "modalisation": "« presque toutes »."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E18",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "« Il en résulte » : la coupure produit une vue du dedans, donc déformée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Qui étudie un objet comme un bloc autonome n'en voit qu'une partie.",
+    "fondement": "Absent (argument de bon sens, métaphore de l'horizon).",
+    "modalisation": "« il est clair »."
+   }
+  },
+  {
+   "de": "E20",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "a fortiori",
+   "justification": "« ce qui est vrai d'elle l'est bien plus encore de la vie de la société ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "a fortiori",
+    "statut": "explicite",
+    "regle": "Si la vie individuelle n'a pas de coupures fixes, la vie sociale, plus complexe, en a encore moins.",
+    "fondement": "Absent (analogie de la vie humaine).",
+    "modalisation": "« bien plus encore »."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E19",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "définition / qualification",
+   "justification": "La continuité du social fait des périodes de simples étiquettes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "reconstruite",
+    "regle": "Si la réalité est continue, toute coupure est une convention de langage.",
+    "fondement": "Absent.",
+    "modalisation": "« Il faut bien reconnaître »."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E22",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "définition / qualification",
+   "justification": "« parce que c'est en elles que peuvent le mieux s'observer les changements sociaux ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "L'objet de l'histoire étant le changement social, les transitions sont le lieu privilégié de son observation.",
+    "fondement": "Définition de l'histoire comme science du changement social, donnée sans référence.",
+    "modalisation": "« justement », « surtout »."
+   }
+  },
+  {
+   "de": "E19",
+   "vers": "E18",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "Si les périodes sont des étiquettes, s'y enfermer déforme la vue.",
+   "incertaine": true,
+   "garantie": {
+    "type": "causalité",
+    "statut": "reconstruite",
+    "regle": "Prendre une convention pour une réalité produit une vision déformée.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E23",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« Si cela est vrai, il en résulte que les médiévistes posent mal le problème ».",
+   "incertaine": false
+  },
+  {
+   "de": "E18",
+   "vers": "E23",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Le cas des médiévistes est l'application de la myopie générale décrite au § 5.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "reconstruite",
+    "regle": "Ce qui vaut des spécialistes d'une période vaut des médiévistes face à l'Empire carolingien.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E24",
+   "vers": "E23",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "La thèse reçue sur Clovis et les Germains montre le problème mal posé.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E24",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "« je veux bien que tout cela soit exact, mais il ne l'est que dans une certaine mesure ».",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E14",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "La question du § 5 est reformulée en termes de forces et de circonstances.",
+   "incertaine": false
+  },
+  {
+   "de": "E27",
+   "vers": "E26",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Prévient l'objection d'histoire contrefactuelle (« jeu puéril ») en redéfinissant la question.",
+   "incertaine": false
+  },
+  {
+   "de": "E23",
+   "vers": "E28",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Puisque le problème est mal posé du côté nord, il faut changer de point de vue.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "reconstruite",
+    "regle": "Si un point de vue fausse le problème, on doit en adopter un autre.",
+    "fondement": "Absent.",
+    "modalisation": "« Si… on jette un coup d'œil d'ensemble » : conditionnel."
+   }
+  },
+  {
+   "de": "E22",
+   "vers": "E28",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "Le privilège de la transition justifie de regarder le Ve siècle depuis l'antiquité.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "reconstruite",
+    "regle": "Pour observer une transition, il faut la regarder depuis l'état qui précède.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E28",
+   "vers": "E29",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le déclassement de la Gaule n'apparaît que sous la nouvelle focale.",
+   "incertaine": false
+  },
+  {
+   "de": "E28",
+   "vers": "E30",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« le spectacle que l'on découvre est bien différent ».",
+   "incertaine": false
+  },
+  {
+   "de": "E31",
+   "vers": "E30",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "induction à partir d'exemples",
+   "justification": "« Son attraction s'impose irrésistiblement aux barbares » : énumération des établissements.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Si tous les peuples germaniques se dirigent vers la mer, la mer reste le centre d'attraction.",
+    "fondement": "Absent (faits de notoriété, aucune source).",
+    "modalisation": "« irrésistiblement »."
+   }
+  },
+  {
+   "de": "E32",
+   "vers": "E33",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "induction à partir d'exemples",
+   "justification": "Série d'expéditions franques vers le Midi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une suite de tentatives répétées sur un siècle révèle une tendance durable.",
+    "fondement": "Absent (dates de notoriété, aucune source).",
+    "modalisation": "« inlassablement », « Constamment déçus, ils s'obstinent »."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E30",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "analogie / règle de justice",
+   "justification": "« Les Francs… ne font pas exception à la règle générale ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Les Francs relèvent de la même règle que les autres barbares.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E29",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Même la Gaule secondaire regarde vers la Méditerranée.",
+   "incertaine": true
+  },
+  {
+   "de": "E30",
+   "vers": "E34",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "reprise / conjonction",
+   "justification": "« On peut donc affirmer » : reprise de la conclusion du § 9.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Les constats du § 9 conduisent à la conclusion partielle.",
+    "fondement": "Les énumérations du § 9.",
+    "modalisation": "« On peut donc affirmer »."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E34",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "L'Italie, centre de l'hégémonie de Théodoric.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Tenir l'Italie, c'est dominer l'Occident barbare.",
+    "fondement": "Absent.",
+    "modalisation": "« C'est parce que »."
+   }
+  },
+  {
+   "de": "E36",
+   "vers": "E34",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "argument par les conséquences",
+   "justification": "La reconquête de Justinien montre la force persistante de l'équilibre traditionnel.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Si la reconstitution de l'Empire est encore possible, l'équilibre ancien subsiste.",
+    "fondement": "Absent.",
+    "modalisation": "« presque entièrement achever »."
+   }
+  },
+  {
+   "de": "E37",
+   "vers": "E36",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "« il est vrai » : la restauration n'est pas maintenue.",
+   "incertaine": false
+  },
+  {
+   "de": "E37",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "meilleure explication",
+   "justification": "« la lutte qu'elle soutient… prouve bien ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Si l'enjeu de la lutte est l'Europe, et que cette lutte se joue en Méditerranée, le sort de l'Europe s'y joue.",
+    "fondement": "Absent.",
+    "modalisation": "« prouve bien »."
+   }
+  },
+  {
+   "de": "E38",
+   "vers": "E34",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "reprise / conjonction",
+   "justification": "Prolongement de la conclusion au-delà de 568.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "reconstruite",
+    "regle": "La persistance de la lutte confirme la conclusion partielle.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E48",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "« Ce qui est vrai du mouvement politique » : le volet politique de la continuité.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "La continuité politique est l'un des volets de la continuité d'ensemble.",
+    "fondement": "§ 9-10.",
+    "modalisation": "« Si l'on se reporte… on remarque donc »."
+   }
+  },
+  {
+   "de": "E39",
+   "vers": "E48",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "induction à partir d'exemples",
+   "justification": "« Faut-il rappeler » : les grandes figures sont méditerranéennes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Si les principaux acteurs de la culture sont italiens ou espagnols, la culture reste méditerranéenne.",
+    "fondement": "Absent (noms et dates de notoriété).",
+    "modalisation": "« Faut-il rappeler » : accord présumé."
+   }
+  },
+  {
+   "de": "E40",
+   "vers": "E48",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "induction à partir d'exemples",
+   "justification": "L'Italie, foyer des écoles et de la mission.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Le rôle missionnaire et scolaire de l'Italie montre que la culture vient encore du sud.",
+    "fondement": "Absent.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E42",
+   "vers": "E41",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les marchands syriens et juifs, l'or et le papyrus matérialisent l'influence économique.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "La présence de marchands orientaux et de produits d'Orient prouve la dépendance économique.",
+    "fondement": "Absent : aucun texte, aucune trouvaille monétaire, aucun acte cité.",
+    "modalisation": "« continuent à l'approvisionner »."
+   }
+  },
+  {
+   "de": "E41",
+   "vers": "E48",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "reprise / conjonction",
+   "justification": "« pour achever de montrer… constatons enfin ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Le volet économique complète la continuité.",
+    "fondement": "Absent.",
+    "modalisation": "« constatons »."
+   }
+  },
+  {
+   "de": "E43",
+   "vers": "E44",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "argument par les conséquences",
+   "justification": "La décadence mérovingienne fait démentir le thème du rajeunissement.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Si les Germains avaient rajeuni le monde romain, la Gaule franque n'aurait pas décliné.",
+    "fondement": "Absent ; seul Grégoire de Tours est invoqué.",
+    "modalisation": "« le démenti le plus tragique »."
+   }
+  },
+  {
+   "de": "E44",
+   "vers": "E24",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "Le démenti vise directement la thèse germaniste rapportée au § 7.",
+   "incertaine": false
+  },
+  {
+   "de": "E45",
+   "vers": "E43",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "induction à partir d'exemples",
+   "justification": "Incapacité missionnaire des Francs.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Un peuple qui ne sait pas propager sa foi témoigne de son inertie.",
+    "fondement": "Absent.",
+    "modalisation": "« aussi incapables »."
+   }
+  },
+  {
+   "de": "E47",
+   "vers": "E43",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "autorité",
+   "justification": "Témoignage d'un contemporain épouvanté.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Un contemporain qui a vécu au milieu de cette société en témoigne avec autorité.",
+    "fondement": "Grégoire de Tours, « qui a vécu au milieu d'elle » ; œuvre et passage non cités.",
+    "modalisation": "« résume mélancoliquement son impression »."
+   }
+  },
+  {
+   "de": "E46",
+   "vers": "E48",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "« loin d'infirmer la thèse exposée ici, la confirme au contraire ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Si l'Église irlandaise vient de Marseille, son activité prolonge l'influence méditerranéenne.",
+    "fondement": "« On sait que » : aucune référence.",
+    "modalisation": "« la confirme au contraire »."
+   }
+  },
+  {
+   "de": "E43",
+   "vers": "E49",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "argument par les conséquences",
+   "justification": "La décadence de la Gaule fonde le pronostic sans avenir.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "reconstruite",
+    "regle": "Un royaume en décomposition, isolé au nord, n'a pas d'avenir prévisible.",
+    "fondement": "Absent.",
+    "modalisation": "« semble »."
+   }
+  },
+  {
+   "de": "E49",
+   "vers": "E48",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "« Seul, le royaume franc » : l'exception qui borne la continuité.",
+   "incertaine": false
+  },
+  {
+   "de": "E48",
+   "vers": "E50",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« de tout ce qu'il était alors naturel et rationnel de prévoir, rien ne s'est réalisé » suppose le pronostic de continuité.",
+   "incertaine": false
+  },
+  {
+   "de": "E49",
+   "vers": "E50",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le royaume franc « sans avenir » est ce que l'événement va démentir.",
+   "incertaine": false
+  },
+  {
+   "de": "E52",
+   "vers": "E50",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "L'événement imprévu est l'invasion musulmane.",
+   "incertaine": false
+  },
+  {
+   "de": "E51",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Ampleur et rapidité des conquêtes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "La perte de toutes les rives sud et est détruit la communauté méditerranéenne.",
+    "fondement": "Absent (chronologie de notoriété).",
+    "modalisation": "« Rien ne résiste devant elle »."
+   }
+  },
+  {
+   "de": "E53",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "définition / qualification",
+   "justification": "Substitution de religion, droit et langue sur les rives conquises.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Une civilisation commune cesse quand ses rives n'ont plus la même foi, le même droit, la même langue.",
+    "fondement": "Absent.",
+    "modalisation": "« tout à coup »."
+   }
+  },
+  {
+   "de": "E54",
+   "vers": "E52",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "argument e silentio",
+   "justification": "Fin de la navigation et de l'intercours.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument e silentio",
+    "statut": "explicite",
+    "regle": "Si l'on perd toute trace d'échanges, c'est que les échanges ont cessé.",
+    "fondement": "Absent ; les conditions de survie des traces ne sont pas discutées.",
+    "modalisation": "« on perd toute trace »."
+   }
+  },
+  {
+   "de": "E55",
+   "vers": "E54",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "meilleure explication",
+   "justification": "« nous fournit la preuve significative et irrécusable de sa disparition ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Si la Gaule abandonne l'or et le papyrus, qui venaient d'Orient, c'est que l'échange avec l'Orient a cessé.",
+    "fondement": "Absent : ni monnaies, ni actes, ni travaux numismatiques cités.",
+    "modalisation": "« preuve significative et irrécusable » : modalisation maximale."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E56",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "« Coupée de ses relations avec Byzance, elle est forcée de se replier ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Une région privée de ses échanges extérieurs se replie sur elle-même.",
+    "fondement": "Absent.",
+    "modalisation": "« forcée »."
+   }
+  },
+  {
+   "de": "E56",
+   "vers": "E57",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "« Et c'est alors précisément » : le repli entraîne le déplacement du centre de gravité.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Quand la mer devient barrière, le centre de gravité se déplace vers les forces du nord.",
+    "fondement": "Absent.",
+    "modalisation": "« si l'on peut ainsi dire »."
+   }
+  },
+  {
+   "de": "E57",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "causalité",
+   "justification": "Simultanéité du blocus et de l'entrée en scène des Carolingiens.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Une simultanéité aussi frappante ne peut être un hasard : elle révèle un rapport de cause à effet.",
+    "fondement": "Absent : la chronologie fine (blocus vs avènement de 751) n'est pas établie.",
+    "modalisation": "« Il est impossible de ne voir qu'un jeu du hasard », « on aperçoit clairement »."
+   }
+  },
+  {
+   "de": "E52",
+   "vers": "E58",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "causalité",
+   "justification": "Le blocus musulman est la cause invoquée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le blocus précède et conditionne l'entrée en scène des Carolingiens.",
+    "fondement": "Absent.",
+    "modalisation": "« clairement »."
+   }
+  },
+  {
+   "de": "E11",
+   "vers": "E58",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le phénomène à expliquer (§ 4) est ce que la cause doit rendre compte.",
+   "incertaine": false
+  },
+  {
+   "de": "E58",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "causalité",
+   "justification": "« Rien ne l'y aurait appelé si l'évolution historique n'avait été détournée ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Si l'Islam est cause nécessaire, sans lui l'effet n'aurait pas eu lieu (contrefactuel).",
+    "fondement": "Absent : la nécessité de la cause n'est pas établie, seulement sa simultanéité.",
+    "modalisation": "« sans doute jamais », puis « serait inconcevable » : glissement vers le nécessaire."
+   }
+  },
+  {
+   "de": "E48",
+   "vers": "E59",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Sans la continuité jusqu'au VIIe siècle, la rupture pourrait être germanique : la thèse finale suppose la thèse intermédiaire.",
+   "incertaine": false
+  },
+  {
+   "de": "E44",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "meilleure explication",
+   "justification": "Le démenti de la thèse germaniste écarte la cause concurrente.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "reconstruite",
+    "regle": "Si la vigueur germanique n'explique pas l'essor carolingien, reste la cause extérieure.",
+    "fondement": "Absent ; l'élimination des autres causes n'est pas menée.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E49",
+   "vers": "E59",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "meilleure explication",
+   "justification": "Un royaume sans avenir n'a pu s'élever que par les circonstances : réponse à la question du § 8.",
+   "incertaine": true,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "reconstruite",
+    "regle": "Ce qui n'avait pas de force propre ne s'est imposé que par les circonstances.",
+    "fondement": "Absent.",
+    "modalisation": "« semble »."
+   }
+  },
+  {
+   "de": "E26",
+   "vers": "E59",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La thèse finale est la réponse à la question du § 8 (« en vertu des circonstances ») : elle en présuppose les termes.",
+   "incertaine": true
+  },
+  {
+   "de": "E60",
+   "vers": "E59",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La note de tête présente l'ensemble comme une idée exposée « beaucoup trop sommairement ».",
+   "incertaine": false
+  }
+ ]
+}

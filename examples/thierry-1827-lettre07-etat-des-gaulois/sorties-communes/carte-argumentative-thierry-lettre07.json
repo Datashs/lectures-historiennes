@@ -1,0 +1,1070 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "Augustin Thierry, Lettres sur l'histoire de France, lettre VII « Sur l'état des Gaulois après la conquête »",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-14",
+ "portee": "Lettre VII entière, §1-23 et notes 1-27 (éd. 1866, p. 100-115)",
+ "sections": {
+  "L": "La loi salique et sa limite (§1-6)",
+  "A": "L'analogie grecque (§7)",
+  "G": "Quatre extraits des chroniqueurs (§8-11)",
+  "R": "Le récit de l'Auvergne, 530-532 (§12-22)",
+  "V": "Les captifs et les Vies de saints (§23)",
+  "T": "Thèses (§6, §7, §22-23)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "L",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Loi salique : le meurtre d'un Franc ou Barbare vaut 200 sous, celui d'un Romain possesseur 100 sous (n. 1).",
+   "ancrage": "§1",
+   "citation": "il sera jugé coupable au taux de deux cents sous",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "L",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Même rapport du simple au double pour l'antrustion (600) et le Romain convive du roi (300) (n. 2).",
+   "ancrage": "§2",
+   "citation": "Si un Romain, convive du roi, a été tué, la composition sera de trois cents sous",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "L",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Même rapport pour le meurtre en bande : moitié pour un lite ou un Romain (n. 3).",
+   "ancrage": "§3",
+   "citation": "il ne sera payé que la moitié de cette composition",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "L",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Lier ou dépouiller un Franc coûte au Romain le double de ce que paie le Franc pour le même acte (n. 4-5).",
+   "ancrage": "§4-5",
+   "citation": "Mais si un Frank lie un Romain pareillement sans motif, il sera jugé coupable à quinze sous",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "L",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La question de la différence originelle de condition entre Francs et Gaulois est « tant débattue ».",
+   "ancrage": "§6",
+   "citation": "la question tant débattue de la différence originelle de condition entre les Franks et les Gaulois",
+   "statut": "explicite"
+  },
+  {
+   "id": "E6",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : la loi donne pour tout résultat un wergeld du Barbare double de celui du Romain.",
+   "ancrage": "§6",
+   "citation": "le wergheld, ou prix de l’homme, était, dans tous les cas, pour le Barbare, double de ce qu’il était pour le Romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "L",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le Romain libre et propriétaire est assimilé au lite, Germain de la dernière condition, probablement issu d'une race anciennement subjuguée.",
+   "ancrage": "§6",
+   "citation": "Le Romain libre et propriétaire était assimilé au lite",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "L",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Cette solution est « inattaquable » mais ne livre pas le secret de l'ordre social établi par la conquête.",
+   "ancrage": "§6",
+   "citation": "Je doute que cette solution, bien qu’elle soit inattaquable, vous satisfasse pleinement",
+   "statut": "explicite"
+  },
+  {
+   "id": "E9",
+   "section": "L",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Méthode : le texte des lois est lettre morte ; il faut observer la vie de l'époque, rebelle aux classifications légales.",
+   "ancrage": "§6",
+   "citation": "Le texte des lois est une lettre morte",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "L",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Méthode : rien n'aide mieux à comprendre le passé que la comparaison avec ce que le monde actuel offre d'analogue.",
+   "ancrage": "§6",
+   "citation": "la recherche et la comparaison de ce que l’état actuel du monde peut offrir d’analogue ou d’approchant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La Grèce sous les Turcs : Raïas, Phanariotes, minorité anoblie par les emplois, oppression brutale et terreur.",
+   "ancrage": "§7",
+   "citation": "Rappelez-vous la Grèce sous l’empire des Turks",
+   "statut": "explicite"
+  },
+  {
+   "id": "E12",
+   "section": "A",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Ce tableau donne vie aux mots de la loi : Romain possesseur, Romain tributaire, Romain convive du roi.",
+   "ancrage": "§7",
+   "citation": "quelque chose de vivant et de réel vous apparaîtra sous les simples mots de Romain possesseur, Romain tributaire, Romain convive du roi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse principale : la servitude gallo-romaine sous la domination des Barbares revêtait des formes diverses ; condition et attitude morale des vaincus sont analogues à celles des Grecs modernes.",
+   "ancrage": "§7",
+   "citation": "combien de formes diverses pouvait revêtir la servitude gallo-romaine sous la domination des Barbares",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "A",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Réserve : distance des temps, opposition de croyance d'un côté, communauté du culte de l'autre.",
+   "ancrage": "§7",
+   "citation": "malgré la distance des temps et les différences produites",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "A",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Grégoire de Tours montre les souffrances des « pauvres Raïas » et l'intrigue du noble indigène au service des conquérants.",
+   "ancrage": "§7",
+   "citation": "On retrouve dans les récits de Grégoire de Tours non-seulement les souffrances journalières des pauvres Raïas",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "G",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "584 : Chilpéric fait déporter de force des familles du fisc avec Rigonthe ; suicides, testaments (Grégoire VI, 45).",
+   "ancrage": "§8",
+   "citation": "le roi ordonna qu’on prît un grand nombre de familles dans les maisons qui appartenaient au fisc",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "G",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le patrice Celsus enlève les biens des églises pour arrondir son domaine (Grégoire IV, 24).",
+   "ancrage": "§9",
+   "citation": "souvent il enlevait les biens des églises pour les réunir à son domaine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "G",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Mummolus achète au roi le comté de son père qu'il devait servir et monte jusqu'au patriciat (Grégoire IV, 42).",
+   "ancrage": "§10",
+   "citation": "Celui-ci donna l’argent en son propre nom, brigua le comté, et supplanta son père",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "G",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Protadius, maire du palais, remplit le fisc et abaisse les nobles (Frédégaire, 27).",
+   "ancrage": "§11",
+   "citation": "Tout ce qu’il voyait d’hommes de naissance noble, il travaillait à les abaisser",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "R",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Plutôt que multiplier les citations, prendre un long morceau d'histoire « à peu près tout fait ».",
+   "ancrage": "§12",
+   "citation": "j’aime mieux prendre un long morceau d’histoire qui se présente à peu près tout fait",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Trois générations d'Apollinaires : Sidoine dernier patriote romain, son fils combat pour les Wisigoths à Vouillé, Arcadius cherche fortune auprès des Francs.",
+   "ancrage": "§13",
+   "citation": "fut, en Gaule, le dernier représentant du patriotisme romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Arcadius met dans un égal oubli la patrie gothique et la patrie romaine.",
+   "ancrage": "§13",
+   "citation": "mettant dans un égal oubli la patrie gothique et la patrie romaine",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "530 : sur le faux bruit de la mort de Thierry, Arcadius appelle Childebert, puis lui ouvre une porte de Clermont fermée par les habitants.",
+   "ancrage": "§14-15",
+   "citation": "Son ami le tira d’incertitude en brisant, avec l’aide de ses clients, la serrure d’une des portes de la ville",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Peut-être les habitants espéraient-ils, sous les souffrances de la conquête, un soulagement en changeant de maître.",
+   "ancrage": "§14",
+   "citation": "Peut-être y avait-il au fond de cela quelque chose de vrai",
+   "statut": "explicite"
+  },
+  {
+   "id": "E25",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Les habitants fermaient leurs portes par crainte de se compromettre ou pour se délivrer des Francs.",
+   "ancrage": "§15",
+   "citation": "il paraît que les habitants avaient craint de se compromettre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "R",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le pays est gouverné sous le nom de Childebert par la faction d'Arcadius, qui jouit « probablement » des honneurs recherchés.",
+   "ancrage": "§16",
+   "citation": "par la faction d’Arcadius, qui jouit probablement alors des honneurs",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "532 : les Francs orientaux menacent Thierry de le quitter s'il ne va pas piller la Burgondie (Grégoire III, 11).",
+   "ancrage": "§17",
+   "citation": "Si tu ne veux pas aller en Burgondie avec tes frères, nous te quittons",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Thierry leur promet l'Auvergne : or, argent, troupeaux, esclaves ; chacun pourra faire esclave qui il voudra.",
+   "ancrage": "§18",
+   "citation": "de faire esclave qui il voudrait parmi les gens du pays",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Ravage de la Limagne, habitants vendables attachés deux à deux, siège de Clermont soutenu par l'évêque Quintianus.",
+   "ancrage": "§19",
+   "citation": "attachés deux à deux par le cou, suivaient à pied les chariots de bagages",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Clermont prise et saccagée ; seules les églises des remparts et la crainte religieuse sauvent les murs.",
+   "ancrage": "§20",
+   "citation": "terreurs religieuses, seule garantie qu’eussent les indigènes de la Gaule contre la furie des Barbares",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Prise des lieux forts : Thiers, Volorre (Proculus tué à l'autel), Brioude, Issoire, Merliac rendu pour sauver cinquante captifs.",
+   "ancrage": "§21",
+   "citation": "ils mirent en pièces au pied de l’autel un prêtre nommé Proculus",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Désolation : les hommes illustres réduits à l'aumône ; rien ne reste que la terre.",
+   "ancrage": "§22",
+   "citation": "Rien ne fut laissé aux habitants, si ce n’est la terre que les Barbares ne pouvaient emporter",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "R",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Longues files de captifs ; enfants et jeunes gens mis à l'enchère.",
+   "ancrage": "§22",
+   "citation": "que les Franks mettaient à l’enchère dans tous les lieux où ils passaient",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Clercs déportés répartis dans les églises du Rhin ; Gallus, de famille sénatoriale, attaché à la chapelle royale ; Fidolus racheté à Troyes par l'abbé Aventin.",
+   "ancrage": "§23",
+   "citation": "Parmi ces clercs déportés se trouvait un nommé Gallus, d’une famille sénatoriale",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "V",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Fidolus a « probablement » été racheté par pitié pour sa figure et sa résignation, plutôt que par révélation.",
+   "ancrage": "§23",
+   "citation": "probablement touché de la figure et de la résignation du jeune esclave",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse finale (méthode) : les Vies de saints, écrites pour exalter les vertus, sont les seuls documents capables de constater l'état du monde romain désolé par ses conquérants.",
+   "ancrage": "§23",
+   "citation": "leurs pieuses légendes sont les seuls documents capables de constater, aux yeux de la science, l’état du monde romain",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape reconstruite : la conquête franque a fait des Gallo-Romains, nobles compris, un peuple vaincu livré au pillage, à la déportation et à l'esclavage.",
+   "ancrage": "§19-23",
+   "citation": "l’état du monde romain, tourmenté et désolé par ses conquérants",
+   "statut": "reconstruit"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E1",
+   "vers": "E6",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Premier tarif.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Quatre tarifs concordants donnent une règle générale « dans tous les cas ».",
+    "fondement": "Cinq articles de la loi salique (§1-5).",
+    "modalisation": "« dans tous les cas »."
+   }
+  },
+  {
+   "de": "E2",
+   "vers": "E6",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Deuxième tarif.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§1-5.",
+    "modalisation": "Idem."
+   }
+  },
+  {
+   "de": "E3",
+   "vers": "E6",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Troisième tarif.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§1-5.",
+    "modalisation": "Idem."
+   }
+  },
+  {
+   "de": "E4",
+   "vers": "E6",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Quatrième tarif.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§1-5.",
+    "modalisation": "Idem."
+   }
+  },
+  {
+   "de": "E5",
+   "vers": "E6",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La question débattue que la loi tranche.",
+   "incertaine": false
+  },
+  {
+   "de": "E6",
+   "vers": "E7",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "définition / qualification",
+   "justification": "Du tarif à l'assimilation au lite.",
+   "incertaine": false,
+   "garantie": {
+    "type": "définition / qualification",
+    "statut": "explicite",
+    "regle": "Deux personnes de même composition ont même condition ; le Romain vaut le lite.",
+    "fondement": "Le §3 met lite et Romain dans la même phrase.",
+    "modalisation": "« probablement » pour l'origine des lites."
+   }
+  },
+  {
+   "de": "E6",
+   "vers": "E8",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La solution jugée inattaquable.",
+   "incertaine": false
+  },
+  {
+   "de": "E8",
+   "vers": "E9",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "argument par les conséquences",
+   "justification": "De l'insuffisance de la loi à la méthode.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument par les conséquences",
+    "statut": "explicite",
+    "regle": "Si la loi ne dit pas tout, il faut chercher la vie de l'époque.",
+    "fondement": "absent",
+    "modalisation": "« Je doute »."
+   }
+  },
+  {
+   "de": "E9",
+   "vers": "E10",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "moyen-fin (nécessité pratique)",
+   "justification": "La vie de l'époque par le présent.",
+   "incertaine": false,
+   "garantie": {
+    "type": "moyen-fin (nécessité pratique)",
+    "statut": "explicite",
+    "regle": "Pour saisir une vie rebelle aux catégories, comparer avec un état présent analogue.",
+    "fondement": "absent",
+    "modalisation": "« rien ne facilite mieux »."
+   }
+  },
+  {
+   "de": "E10",
+   "vers": "E11",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La règle autorise le recours à la Grèce.",
+   "incertaine": false
+  },
+  {
+   "de": "E11",
+   "vers": "E12",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "analogie / règle de justice",
+   "justification": "Le tableau grec anime les mots de la loi.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Des situations de domination semblables se comprennent l'une par l'autre.",
+    "fondement": "Ce que le lecteur « a lu ou entendu raconter ».",
+    "modalisation": "« ou je me trompe fort »."
+   }
+  },
+  {
+   "de": "E12",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "analogie / règle de justice",
+   "justification": "Des mots de la loi aux formes de la servitude.",
+   "incertaine": false,
+   "garantie": {
+    "type": "analogie / règle de justice",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "Idem.",
+    "modalisation": "« Vous comprendrez »."
+   }
+  },
+  {
+   "de": "E14",
+   "vers": "E13",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Les différences reconnues.",
+   "incertaine": false
+  },
+  {
+   "de": "E7",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "reprise / conjonction",
+   "justification": "La condition légale de lite.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "La loi et l'analogie convergent.",
+    "fondement": "§1-7.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E15",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g5",
+   "scheme": "autorité",
+   "justification": "Grégoire confirme les deux faces de l'analogie.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Le chroniqueur contemporain montre ce que la comparaison fait voir.",
+    "fondement": "Grégoire de Tours, cité §8-10.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E16",
+   "vers": "E15",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Les familles du fisc déportées.",
+   "incertaine": false
+  },
+  {
+   "de": "E17",
+   "vers": "E15",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "L'avidité d'un patrice.",
+   "incertaine": false
+  },
+  {
+   "de": "E18",
+   "vers": "E15",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "L'intrigue d'un noble indigène.",
+   "incertaine": false
+  },
+  {
+   "de": "E19",
+   "vers": "E15",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Le fisc et l'abaissement des nobles.",
+   "incertaine": false
+  },
+  {
+   "de": "E16",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": "g5",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Les familles du fisc sont dépendantes du roi : leur déportation illustre l'arbitraire royal, non une condition propre aux vaincus ; le texte ne dit pas qu'elles sont gallo-romaines.",
+   "incertaine": true,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "reconstruite",
+    "regle": "Un abus royal vaut pour la condition des vaincus.",
+    "fondement": "absent",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E20",
+   "vers": "E21",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le choix d'un récit continu.",
+   "incertaine": false
+  },
+  {
+   "de": "E21",
+   "vers": "E22",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "causalité",
+   "justification": "Trois générations, trois fidélités.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le passage des générations montre l'oubli des patries.",
+    "fondement": "Grégoire II, 37 (n. 11) pour Vouillé.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E22",
+   "vers": "E15",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Arcadius, figure du Phanariote.",
+   "incertaine": false
+  },
+  {
+   "de": "E23",
+   "vers": "E22",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "reprise / conjonction",
+   "justification": "La trahison d'Arcadius.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "L'acte confirme le portrait.",
+    "fondement": "Grégoire III, 9 (n. 12-13).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E24",
+   "vers": "E23",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Une hypothèse sur l'accueil du bruit.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E23",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Une hypothèse sur les portes fermées.",
+   "incertaine": false
+  },
+  {
+   "de": "E25",
+   "vers": "E24",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Les habitants ferment leurs portes à Childebert (§15) après avoir accueilli avec joie la mort supposée de Thierry (§14) : le désir de changer de maître est mis en doute par le récit même.",
+   "incertaine": true
+  },
+  {
+   "de": "E23",
+   "vers": "E26",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g6",
+   "scheme": "meilleure explication",
+   "justification": "La faction récompensée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Celui qui a livré la ville en reçoit les honneurs.",
+    "fondement": "absent",
+    "modalisation": "« probablement »."
+   }
+  },
+  {
+   "de": "E27",
+   "vers": "E28",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "causalité",
+   "justification": "La révolte des guerriers explique la promesse.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Le roi achète la fidélité par le butin.",
+    "fondement": "Grégoire III, 11 (n. 14-15).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E26",
+   "vers": "E28",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "L'Auvergne passée à Childebert est la cible.",
+   "incertaine": false
+  },
+  {
+   "de": "E28",
+   "vers": "E29",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "causalité",
+   "justification": "La promesse exécutée.",
+   "incertaine": false,
+   "garantie": {
+    "type": "causalité",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "Vie de saint Austremoine (n. 16), Vie de saint Quintien (n. 17).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E29",
+   "vers": "E30",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "reprise / conjonction",
+   "justification": "Du siège à la prise.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Suite du récit.",
+    "fondement": "Vie de saint Quintien (n. 18).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E30",
+   "vers": "E31",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g7",
+   "scheme": "reprise / conjonction",
+   "justification": "Puis les lieux forts.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Suite du récit.",
+    "fondement": "Grégoire, Gloire des martyrs ; Vies (n. 19-22).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E29",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Le ravage et la réduction en esclavage.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une expédition vaut pour l'état du pays conquis.",
+    "fondement": "§19-22.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les lieux forts saccagés.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "§21.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E32",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "autorité",
+   "justification": "La désolation dite par les contemporains.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "« les historiens de ces événements » décrivent la ruine.",
+    "fondement": "Chronique d'Hugues de Flavigny ; Vie de saint Fidole (n. 23).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les enfants vendus.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Idem.",
+    "fondement": "Vie de saint Fidole (n. 24).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g8",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Les fils de sénateurs esclaves.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Même les nobles sont réduits en esclavage.",
+    "fondement": "Vies de saint Gal et de saint Fidole (n. 25-27).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E34",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Une lecture rationalisée de la légende.",
+   "incertaine": false
+  },
+  {
+   "de": "E27",
+   "vers": "E37",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "L'expédition de 532 punit une province passée à un autre roi franc (§16-18) : c'est une guerre entre rois francs, non un acte de la conquête contre les vaincus en général.",
+   "incertaine": true
+  },
+  {
+   "de": "E37",
+   "vers": "E13",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g9",
+   "scheme": "généralisation à partir d'un cas",
+   "justification": "Le récit donne vie à la thèse.",
+   "incertaine": false,
+   "garantie": {
+    "type": "généralisation à partir d'un cas",
+    "statut": "reconstruite",
+    "regle": "L'Auvergne de 532 vaut pour la Gaule sous les Francs.",
+    "fondement": "Le récit annoncé au §12.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E37",
+   "vers": "E36",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Ce que les légendes constatent.",
+   "incertaine": false
+  },
+  {
+   "de": "E34",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g10",
+   "scheme": "critique du témoignage",
+   "justification": "Les détails viennent des Vies.",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Des auteurs qui écrivaient pour un autre intérêt sont des témoins involontaires.",
+    "fondement": "§23 : « n'eussent pas travaillé pour un autre intérêt ».",
+    "modalisation": "« seuls documents » (forte)."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E36",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La révélation écartée, la légende retenue.",
+   "incertaine": false
+  },
+  {
+   "de": "E9",
+   "vers": "E36",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La vie de l'époque contre la loi morte.",
+   "incertaine": false
+  }
+ ]
+}

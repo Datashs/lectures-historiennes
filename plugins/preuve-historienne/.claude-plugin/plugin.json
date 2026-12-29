@@ -1,0 +1,17 @@
+{
+  "name": "preuve-historienne",
+  "version": "1.1.0",
+  "description": "Collection locale pour les textes d'historiens : relevé du régime de preuve (affirmations factuelles, traces, chaînes de transmission, modes d'inférence, critique, modalisation). Se branche sur le noyau analyse-textes-shs par le contrat de grille.",
+  "author": {
+    "name": "Philippe Rygiel"
+  },
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "histoire",
+    "administration de la preuve",
+    "critique des sources",
+    "régime de preuve",
+    "historiographie",
+    "contrat de grille"
+  ]
+}

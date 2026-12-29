@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Si vous utilisez ces outils, merci de les citer ainsi."
+title: "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve"
+version: 1.0.0
+date-released: 2026-12-29
+license: CC-BY-4.0
+type: software
+authors:
+  - family-names: Rygiel
+    given-names: Philippe
+    affiliation: "École normale supérieure de Lyon, LARHRA (UMR 5190)"
+    orcid: "https://orcid.org/0000-0002-5308-8961"
+repository-code: "https://github.com/Datashs/lectures-historiennes"
+keywords:
+  - histoire
+  - sciences humaines et sociales
+  - analyse argumentative
+  - rhétorique
+  - Perelman
+  - critique des sources
+  - régime de preuve
+  - administration de la preuve
+  - historiographie
+  - histoire du droit
+  - Claude
+  - agent skills
+abstract: >-
+  Plugins pour Claude destinés à la lecture des textes savants et des sources
+  en histoire et en sciences humaines et sociales : un noyau valable pour tout
+  texte argumentatif (carte argumentative, carte rhétorique selon Perelman,
+  lecture synthétique, confrontation des lectures en questions au texte,
+  contrat de grille, vérification des citations) et une collection locale qui
+  relève le régime de preuve des textes d'historiens.

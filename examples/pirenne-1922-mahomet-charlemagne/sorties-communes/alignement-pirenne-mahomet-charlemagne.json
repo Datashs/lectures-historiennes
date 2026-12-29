@@ -1,0 +1,404 @@
+{
+ "contrat": 1,
+ "texte": "Pirenne, Mahomet et Charlemagne (RBPH, 1922)",
+ "date": "2026-12-13",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1, n. 1",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "E1",
+     "E37"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "L'explanandum (déplacement du foyer vers le nord) est posé comme constat par les trois couches ; le régime de preuve note qu'il est sans trace."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§2-3, n. 2",
+   "objets": {
+    "carte-argumentative": [
+     "E4",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9",
+     "E10"
+    ],
+    "carte-rhetorique-perelman": [
+     "A2",
+     "A3",
+     "E2",
+     "E3",
+     "A4"
+    ],
+    "regime-de-preuve": [
+     "F3",
+     "F4",
+     "F5"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "L'Empire méditerranéen : qualification (CA), accord de valeur et analogie du parc (PR), faits de notoriété sans trace (RP)."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§4",
+   "objets": {
+    "carte-argumentative": [
+     "E11",
+     "E12",
+     "E13"
+    ],
+    "carte-rhetorique-perelman": [
+     "A5",
+     "E4",
+     "E5",
+     "E38"
+    ],
+    "regime-de-preuve": [
+     "F6",
+     "F7"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Le renversement économique du § 4 est un « posé » pour la carte argumentative et un accord pour Perelman ; le régime de preuve en fait une affirmation centrale sans trace, étayée seulement par le § 15."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§5, n. 3",
+   "objets": {
+    "carte-argumentative": [
+     "E14",
+     "E15",
+     "E16",
+     "E17",
+     "E18"
+    ],
+    "carte-rhetorique-perelman": [
+     "E6",
+     "E7",
+     "A6"
+    ],
+    "regime-de-preuve": [
+     "F8",
+     "F9"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "L'oubli des historiens : soutien par une série non constituée (n. 3), e silentio pour le régime de preuve."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§6",
+   "objets": {
+    "carte-argumentative": [
+     "E19",
+     "E20",
+     "E21",
+     "E22"
+    ],
+    "carte-rhetorique-perelman": [
+     "A7",
+     "E8",
+     "E9",
+     "D1",
+     "A8"
+    ],
+    "regime-de-preuve": []
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Argument de méthode (périodisation) : hors du domaine du régime de preuve, ce qui est attendu."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§7-8",
+   "objets": {
+    "carte-argumentative": [
+     "E23",
+     "E24",
+     "E25",
+     "E26",
+     "E27"
+    ],
+    "carte-rhetorique-perelman": [
+     "E10",
+     "A9",
+     "E12",
+     "D2",
+     "O1",
+     "D3",
+     "A10"
+    ],
+    "regime-de-preuve": [
+     "F10",
+     "F11"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La thèse germaniste, attribuée à un collectif non nommé, est reprise par les trois couches."
+  },
+  {
+   "id": "K7",
+   "ancrage": "§9",
+   "objets": {
+    "carte-argumentative": [
+     "E28",
+     "E29",
+     "E30",
+     "E31",
+     "E32",
+     "E33"
+    ],
+    "carte-rhetorique-perelman": [
+     "D4",
+     "E13",
+     "A11",
+     "E15"
+    ],
+    "regime-de-preuve": [
+     "F12",
+     "F13",
+     "F14",
+     "F15",
+     "F16"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "La « tendance inlassable » des Mérovingiens vers le Midi est un cadre soutenu par induction (CA) ; le régime de preuve la juge trop forte au regard d'une série de six épisodes sans source."
+  },
+  {
+   "id": "K8",
+   "ancrage": "§10",
+   "objets": {
+    "carte-argumentative": [
+     "E34",
+     "E35",
+     "E36",
+     "E37",
+     "E38"
+    ],
+    "carte-rhetorique-perelman": [
+     "E16",
+     "E17",
+     "E18"
+    ],
+    "regime-de-preuve": [
+     "F17",
+     "F18"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Théodoric et Justinien : faits de notoriété, causalité affirmée."
+  },
+  {
+   "id": "K9",
+   "ancrage": "§11",
+   "objets": {
+    "carte-argumentative": [
+     "E39",
+     "E40",
+     "E41",
+     "E42"
+    ],
+    "carte-rhetorique-perelman": [
+     "E19",
+     "E20"
+    ],
+    "regime-de-preuve": [
+     "F19",
+     "F20",
+     "F21"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "L'influence économique de l'Orient (marchands syriens, or, papyrus) est un « posé » (CA) et un exemple (PR) ; pour le régime de preuve, c'est un fait central sans aucune trace."
+  },
+  {
+   "id": "K10",
+   "ancrage": "§12",
+   "objets": {
+    "carte-argumentative": [
+     "E43",
+     "E44",
+     "E45",
+     "E47"
+    ],
+    "carte-rhetorique-perelman": [
+     "E21",
+     "D5",
+     "E23"
+    ],
+    "regime-de-preuve": [
+     "F22",
+     "F23",
+     "F24"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Décadence mérovingienne : les trois couches convergent sur le rôle du seul témoin cité, Grégoire de Tours."
+  },
+  {
+   "id": "K11",
+   "ancrage": "§12, n. 4",
+   "objets": {
+    "carte-argumentative": [
+     "E46"
+    ],
+    "carte-rhetorique-perelman": [
+     "O2",
+     "E24"
+    ],
+    "regime-de-preuve": [
+     "F25"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Le contre-indice irlandais, prévu et retourné ; « On sait que » sans référence."
+  },
+  {
+   "id": "K12",
+   "ancrage": "§13",
+   "objets": {
+    "carte-argumentative": [
+     "E48",
+     "E49"
+    ],
+    "carte-rhetorique-perelman": [
+     "T1",
+     "E25"
+    ],
+    "regime-de-preuve": [
+     "F34"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La thèse intermédiaire de continuité (CA, PR) repose, côté preuve, sur un e silentio explicite (« Aucun indice »)."
+  },
+  {
+   "id": "K13",
+   "ancrage": "§14-15",
+   "objets": {
+    "carte-argumentative": [
+     "E50",
+     "E51",
+     "E52",
+     "E53",
+     "E54"
+    ],
+    "carte-rhetorique-perelman": [
+     "E26",
+     "E27",
+     "E28",
+     "E29",
+     "E30",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La rupture musulmane : chronologie de notoriété, puis fin de l'intercours tirée de l'absence de traces."
+  },
+  {
+   "id": "K14",
+   "ancrage": "§15",
+   "objets": {
+    "carte-argumentative": [
+     "E55"
+    ],
+    "carte-rhetorique-perelman": [
+     "A12",
+     "E31"
+    ],
+    "regime-de-preuve": [
+     "F31"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "L'indice monnaie / papyrus est un « posé » et un accord de fait pour les cartes ; pour le régime de preuve, c'est une affirmation sans trace qui porte la « preuve irrécusable »."
+  },
+  {
+   "id": "K15",
+   "ancrage": "§16",
+   "objets": {
+    "carte-argumentative": [
+     "E56",
+     "E57",
+     "E58",
+     "E59"
+    ],
+    "carte-rhetorique-perelman": [
+     "E32",
+     "E33",
+     "E34",
+     "T3",
+     "T4",
+     "E37b",
+     "E36"
+    ],
+    "regime-de-preuve": [
+     "F32",
+     "F33"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Conclusion : la thèse causale et le contrefactuel sont hors du domaine du régime de preuve, qui n'en retient que la base factuelle (simultanéité, repli)."
+  },
+  {
+   "id": "K16",
+   "ancrage": "§1, n. 1 (posture)",
+   "objets": {
+    "carte-argumentative": [
+     "E60"
+    ],
+    "carte-rhetorique-perelman": [
+     "E35"
+    ],
+    "regime-de-preuve": []
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Posture de modestie de la note de tête."
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+contrat: 1
+grille: carte-rhetorique-perelman
+collection: analyse-textes-shs
+version: 1.0.0
+question: "Comment le texte cherche-t-il l'adhésion de son auditoire ?"
+domaine:
+  valide_pour:
+    - "tout texte qui vise à persuader : articles de SHS, plaidoiries, décisions motivées, essais, discours"
+  pauvre_pour:
+    - "relevés techniques, catalogues, éditions de sources"
+  non_valide_pour: []
+portee: passages
+objets:
+  accord_prealable: enonce/accord_prealable
+  enonce: enonce
+  these: enonce/these
+relations:
+  liaison_quasi_logique: appuie
+  liaison_structure_reel: appuie
+  liaison_fondant_reel: appuie
+  dissociation: neutralise
+non_projetable:
+  - "auditoire visé et ce qu'il est supposé admettre"
+  - "nature des accords préalables (fait, vérité, présomption, valeur, hiérarchie, lieu), gardée en sous-type local"
+  - "présence et ordre des énoncés"
+  - "ethos de l'orateur"
+visualisation: "export/Carte-rhetorique-<section>.html"

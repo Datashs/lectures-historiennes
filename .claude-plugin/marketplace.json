@@ -1,0 +1,21 @@
+{
+  "name": "lecture-historienne",
+  "owner": {
+    "name": "Philippe Rygiel"
+  },
+  "metadata": {
+    "description": "Lectures historiennes et critique computationnelle : un noyau de grilles pour tout texte argumentatif et une collection pour l'administration de la preuve chez les historiens, reliés par un contrat de grille."
+  },
+  "plugins": [
+    {
+      "name": "analyse-textes-shs",
+      "source": "./plugins/analyse-textes-shs",
+      "description": "Noyau : carte argumentative, carte Perelman, lecture synthétique, confrontation des lectures, vérification des sorties."
+    },
+    {
+      "name": "preuve-historienne",
+      "source": "./plugins/preuve-historienne",
+      "description": "Collection locale pour les textes d'historiens : régime de preuve."
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+ "contrat": 1,
+ "texte": "Guizot, premier essai (régime municipal dans l'Empire romain)",
+ "date": "2026-12-14",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1-10, n. 1",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "E5",
+     "E6",
+     "E7",
+     "E8",
+     "E9"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "A2",
+     "A3",
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "D1",
+     "E5",
+     "E6",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6",
+     "F7"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Le phénomène et la thèse : la CA lit une meilleure explication, la PR une concession suivie d'une dissociation (cause apparente / mécanisme réel) et une définition implicite de la nation, le RP un double e silentio et une thèse posée sans trace avant la preuve."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§11-35, n. 2-13",
+   "objets": {
+    "carte-argumentative": [
+     "E10",
+     "E11",
+     "E12",
+     "E13",
+     "E14",
+     "E15",
+     "E16",
+     "E17"
+    ],
+    "carte-rhetorique-perelman": [
+     "A4",
+     "E7",
+     "E8",
+     "E9"
+    ],
+    "regime-de-preuve": [
+     "F8",
+     "F9",
+     "F10",
+     "F11",
+     "F12",
+     "F13",
+     "F14",
+     "F15",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Première époque : induction sur Tite-Live et Cicéron (CA), autorité des anciens et traduction en catégories modernes (PR). Le RP relève que les attributions locales ne reposent que sur Roth et que l'équivalence curiales / hommes libres est une déduction."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§36-42, n. 14-18",
+   "objets": {
+    "carte-argumentative": [
+     "E18",
+     "E19",
+     "E20",
+     "E21",
+     "E22",
+     "E23"
+    ],
+    "carte-rhetorique-perelman": [
+     "A5",
+     "E10",
+     "A6",
+     "E11"
+    ],
+    "regime-de-preuve": [
+     "F21",
+     "F22",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F31",
+     "F32"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Deuxième époque : les trois grilles voient le nombre des lois comme preuve (inférence sérielle en CA, lieu de quantité en PR, inférence sérielle non chiffrée et trop forte en RP). Les lois favorables sont attestées une à une ; l'état général de l'Empire (F29) ne l'est pas."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§43-62, n. 19-23",
+   "objets": {
+    "carte-argumentative": [
+     "E24",
+     "E25",
+     "E26",
+     "E27",
+     "E28",
+     "E29",
+     "E30",
+     "E31",
+     "E32",
+     "E33",
+     "E34",
+     "E35"
+    ],
+    "carte-rhetorique-perelman": [
+     "D2",
+     "E12",
+     "E13",
+     "E14",
+     "E15",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F33",
+     "F34",
+     "F35",
+     "F36",
+     "F37",
+     "F38",
+     "F39",
+     "F40",
+     "F41",
+     "F42",
+     "F43",
+     "F44"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Troisième époque : chaîne causale (CA), proportion inverse et images de prison (PR), affirmations nues et e silentio absent mais aucune trace du Ve siècle sur les villes (RP). La Novelle de Léon est une analogie en CA, un aveu du législateur en PR, une attestation orientale du IXe siècle en RP."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§63-100, n. 24-48",
+   "objets": {
+    "carte-argumentative": [
+     "E36",
+     "E37",
+     "E38",
+     "E39",
+     "E40",
+     "E41",
+     "E42",
+     "E43",
+     "E44",
+     "E45"
+    ],
+    "carte-rhetorique-perelman": [
+     "E16",
+     "E17",
+     "D3",
+     "E18"
+    ],
+    "regime-de-preuve": [
+     "F45",
+     "F46",
+     "F47",
+     "F48",
+     "F49",
+     "F50",
+     "F51",
+     "F52",
+     "F53",
+     "F54",
+     "F55",
+     "F56"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "Les classes et la condition des curiales : les trois grilles s'accordent sur une induction à partir des lois (induction, accumulation, attestations directes). Le RP ajoute que la norme est prise pour la condition vécue (F56) et qu'une loi citée (n. 24) nuance l'exemption de l'armée."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§101-125, n. 49-67",
+   "objets": {
+    "carte-argumentative": [
+     "E46",
+     "E47",
+     "E48",
+     "E49",
+     "E50",
+     "E51"
+    ],
+    "carte-rhetorique-perelman": [
+     "E19",
+     "E20",
+     "D4",
+     "E21"
+    ],
+    "regime-de-preuve": [
+     "F57",
+     "F58",
+     "F59",
+     "F60",
+     "F61",
+     "F62",
+     "F63"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La curie : la dissociation formes / réalité (PR, D4) correspond à la qualification de la CA (E49) ; le RP montre que tout ce passage repose sur Roth et la Théorie des lois, et que la seule critique explicite de l'essai (aucune énumération dans les sources, F58) est ici."
+  },
+  {
+   "id": "K7",
+   "ancrage": "§126-151",
+   "objets": {
+    "carte-argumentative": [
+     "E52",
+     "E53",
+     "E54",
+     "E55",
+     "E56",
+     "E57",
+     "E58",
+     "E59"
+    ],
+    "carte-rhetorique-perelman": [
+     "E22",
+     "E23",
+     "A7",
+     "E24",
+     "E25",
+     "E26",
+     "E27",
+     "D5",
+     "T3",
+     "T4",
+     "E28",
+     "T5"
+    ],
+    "regime-de-preuve": [
+     "F64",
+     "F65",
+     "F66"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Les leçons : thèses générales (CA), dissociation apparences / liberté réelle et enjeu présent (PR) ; le RP ne trouve que trois affirmations factuelles, sans trace ou appuyées sur le savoir commun du lecteur (« Personne n'ignore »)."
+  }
+ ]
+}

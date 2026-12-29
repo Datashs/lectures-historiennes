@@ -1,0 +1,210 @@
+{
+ "contrat": 1,
+ "texte": "Thierry, lettre VII (état des Gaulois après la conquête)",
+ "date": "2026-12-14",
+ "mode": "independant",
+ "grilles": {
+  "carte-argumentative": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "carte-rhetorique-perelman": "analyse-textes-shs 0.3.1 (grille 0.3.0)",
+  "regime-de-preuve": "gestes-historiens 0.5.1"
+ },
+ "correspondances": [
+  {
+   "id": "K1",
+   "ancrage": "§1-6, n. 1-5",
+   "objets": {
+    "carte-argumentative": [
+     "E1",
+     "E2",
+     "E3",
+     "E4",
+     "E5",
+     "E6",
+     "E7",
+     "E8"
+    ],
+    "carte-rhetorique-perelman": [
+     "A1",
+     "A2",
+     "E1",
+     "E2",
+     "E3",
+     "T1"
+    ],
+    "regime-de-preuve": [
+     "F1",
+     "F2",
+     "F3",
+     "F4",
+     "F5",
+     "F6"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La loi salique : induction sur cinq articles (CA), lieu de quantité et autorité du texte légal (PR), attestation directe sans critique et modalisation trop forte (« dans tous les cas » pour une seule loi, deux rédactions mêlées) (RP)."
+  },
+  {
+   "id": "K2",
+   "ancrage": "§6-7",
+   "objets": {
+    "carte-argumentative": [
+     "E9",
+     "E10",
+     "E11",
+     "E12",
+     "E13",
+     "E14",
+     "E15"
+    ],
+    "carte-rhetorique-perelman": [
+     "D1",
+     "A3",
+     "E4",
+     "E5",
+     "E6",
+     "T2"
+    ],
+    "regime-de-preuve": [
+     "F7",
+     "F8"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "La méthode : la CA lit une règle (comparer avec le présent), la PR un accord avec le lecteur philhellène, le RP une trace « autre » faute de catégorie. La thèse principale tient à cette analogie."
+  },
+  {
+   "id": "K3",
+   "ancrage": "§8-11, n. 6-10",
+   "objets": {
+    "carte-argumentative": [
+     "E16",
+     "E17",
+     "E18",
+     "E19"
+    ],
+    "carte-rhetorique-perelman": [
+     "E7",
+     "E8",
+     "E9"
+    ],
+    "regime-de-preuve": [
+     "F9",
+     "F10",
+     "F11",
+     "F12"
+    ]
+   },
+   "classement": "divergence",
+   "verdict": null,
+   "note": "Quatre extraits : illustrations de la servitude et du noble intrigant ; le RP relève que les familles de 584 dépendent du fisc royal, sans marque d'origine."
+  },
+  {
+   "id": "K4",
+   "ancrage": "§12-16, n. 11-13",
+   "objets": {
+    "carte-argumentative": [
+     "E20",
+     "E21",
+     "E22",
+     "E23",
+     "E24",
+     "E25",
+     "E26"
+    ],
+    "carte-rhetorique-perelman": [
+     "E10",
+     "E11",
+     "A4",
+     "E12",
+     "E13",
+     "D2"
+    ],
+    "regime-de-preuve": [
+     "F13",
+     "F14",
+     "F15",
+     "F16",
+     "F17",
+     "F18",
+     "F19",
+     "F20",
+     "F21"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "Arcadius : la PR lit un anti-modèle (personne-acte), la CA un portrait étayé par l'acte, le RP un motif prêté sans trace (F15) et un gouvernement inféré (F21). Le récit lui-même nuance le désir de changer de maître."
+  },
+  {
+   "id": "K5",
+   "ancrage": "§17-22, n. 14-24",
+   "objets": {
+    "carte-argumentative": [
+     "E27",
+     "E28",
+     "E29",
+     "E30",
+     "E31",
+     "E32",
+     "E33",
+     "E37"
+    ],
+    "carte-rhetorique-perelman": [
+     "E14",
+     "A5",
+     "E15",
+     "E16",
+     "T3"
+    ],
+    "regime-de-preuve": [
+     "F22",
+     "F23",
+     "F24",
+     "F25",
+     "F26",
+     "F27",
+     "F28",
+     "F29",
+     "F30",
+     "F31",
+     "F32",
+     "F33",
+     "F34",
+     "F35",
+     "F36"
+    ]
+   },
+   "classement": "divergence_entre_couches",
+   "verdict": null,
+   "note": "L'expédition de 532 : récit attesté pas à pas (RP), présence et pathos (PR) ; la CA en tire une thèse générale reconstruite, alors que l'expédition punit une province passée à un autre roi franc. Deux recoupements non indépendants (F31, F35) ; un détail sans source (F26)."
+  },
+  {
+   "id": "K6",
+   "ancrage": "§23, n. 25-27",
+   "objets": {
+    "carte-argumentative": [
+     "E34",
+     "E35",
+     "E36"
+    ],
+    "carte-rhetorique-perelman": [
+     "D3",
+     "D4",
+     "T4"
+    ],
+    "regime-de-preuve": [
+     "F37",
+     "F38",
+     "F39",
+     "F40",
+     "F41"
+    ]
+   },
+   "classement": "accord",
+   "verdict": null,
+   "note": "La thèse sur les Vies de saints : les trois grilles s'accordent sur une critique du témoignage (garantie, dissociation intention / valeur, critique explicite). Le RP ajoute que « les seuls documents » est démenti par l'usage de Grégoire."
+  }
+ ]
+}

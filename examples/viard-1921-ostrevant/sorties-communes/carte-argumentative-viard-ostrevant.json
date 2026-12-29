@@ -1,0 +1,996 @@
+{
+ "contrat": 1,
+ "grille": "carte-argumentative",
+ "collection": "analyse-textes-shs",
+ "version_grille": "0.3.0",
+ "texte": "Viard, L'Ostrevant. Enquête au sujet de la frontière française sous Philippe VI de Valois (BEC, 1921)",
+ "ancrage": "paragraphe",
+ "modele": "claude-opus-5-5",
+ "date": "2026-12-13",
+ "portee": "texte entier : introduction de Viard (§1-14, notes 1-27) et apparat de l'édition (notes 28-79) ; le mémoire édité (§15-34) est traité comme source, non comme argument de l'auteur",
+ "sections": {
+  "I": "Le partage carolingien et les limites de l'Ostrevant (§1-2)",
+  "C": "Un pays bien délimité, des droits enchevêtrés (§3-5)",
+  "P": "Les contestations sous Philippe le Bel (§6-10)",
+  "V": "Les enquêtes sous Philippe de Valois et la date du mémoire (§11-12)",
+  "S": "Suites jusqu'en 1678 (§13-14)",
+  "N": "Apparat critique de l'édition (n. 28-79)",
+  "T": "Thèses (§9, §11-12)"
+ },
+ "objets": [
+  {
+   "id": "E1",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le partage de Verdun (843) donne à Lothaire la bande entre Escaut et Rhin, avec Cambrésis et Hainaut.",
+   "ancrage": "§1",
+   "citation": "Par le traité de Verdun, Lothaire eut une longue bande de terrain comprise entre l’Escaut et le Rhin jusqu’à la mer",
+   "statut": "explicite"
+  },
+  {
+   "id": "E2",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Par l'acte de partage de 870, la partie à l'ouest de l'Escaut revient à Charles le Chauve : le pagus Ostrebanti est réuni à la France.",
+   "ancrage": "§1",
+   "citation": "par conséquent, le territoire formant le pagus Ostrebanti, plus tard l’Ostrevant, fut réuni à la France",
+   "statut": "explicite"
+  },
+  {
+   "id": "E3",
+   "section": "I",
+   "type_local": "limite",
+   "type": "enonce",
+   "texte": "Note 2 : c'est ce que le mémoire « s'efforce de prouver à l'aide d'arguments diplomatiques ».",
+   "ancrage": "§1, n. 2",
+   "citation": "C’est ce que l’on s’efforce de prouver à l’aide d’arguments diplomatiques dans le mémoire que nous publions",
+   "statut": "explicite"
+  },
+  {
+   "id": "E4",
+   "section": "I",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "Le mémoire présenté à Philippe de Valois est pris comme source sur l'étendue et les limites de l'Ostrevant (« permet de répondre avec précision »).",
+   "ancrage": "§2",
+   "citation": "Le mémoire présenté à Philippe de Valois permet de répondre avec précision",
+   "statut": "explicite"
+  },
+  {
+   "id": "E5",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "L'Ostrevant : huit lieues sur cinq, entouré d'eau, borné par la Scarpe, la Sensée et l'Escaut.",
+   "ancrage": "§2",
+   "citation": "On y dit que ce pays avait huit lieues de long et au maximum cinq de large, et que, de plus, il était entouré d’eau",
+   "statut": "explicite"
+  },
+  {
+   "id": "E6",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 3 : correction du mémoire, la Scarpe rejoint l'Escaut à Mortagne, « et non à Antoing ».",
+   "ancrage": "§2, n. 3",
+   "citation": "Et non à Antoing, comme le dit le mémoire",
+   "statut": "explicite"
+  },
+  {
+   "id": "E7",
+   "section": "I",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 5 : le nom subsiste dans les surnoms de communes (Dictionnaire des postes, Cassini).",
+   "ancrage": "§2, n. 5",
+   "citation": "Le souvenir de l’Ostrevant a subsisté et subsiste encore dans les surnoms de plusieurs communes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E8",
+   "section": "C",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Le pays paraît bien délimité, mais l'enchevêtrement des justices et les villes à cheval sur les rivières causent des contestations.",
+   "ancrage": "§3",
+   "citation": "De prime abord, ce pays paraît bien délimité",
+   "statut": "explicite"
+  },
+  {
+   "id": "E9",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La seigneurie de Mortagne relevait de trois pays et de trois diocèses, donc de l'Empire et du royaume.",
+   "ancrage": "§4",
+   "citation": "La seigneurie de Mortagne, à cheval sur l’Escaut et sur la Scarpe, relevait de trois pays et de trois diocèses",
+   "statut": "explicite"
+  },
+  {
+   "id": "E10",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Valenciennes est partagée : selon Henri d'Outreman, le château et la plus grande partie relèvent de l'Empire, le reste du roi, ce qui concorde avec le mémoire.",
+   "ancrage": "§5",
+   "citation": "ce qui concorde avec le mémoire du xive siècle",
+   "statut": "explicite"
+  },
+  {
+   "id": "E11",
+   "section": "C",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "En 1292, les Valenciennois prétendaient que toute la ville était en Ostrevant, donc en France.",
+   "ancrage": "§5",
+   "citation": "prétendaient que toute la ville était en Ostrevant et devait ainsi se trouver en France",
+   "statut": "attribue"
+  },
+  {
+   "id": "E12",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Jusqu'à Philippe le Bel, il ne semble pas que des difficultés aient surgi ; sous lui, des contestations s'élèvent avec le comte de Hainaut.",
+   "ancrage": "§6",
+   "citation": "Jusqu’à Philippe le Bel, il ne semble pas que des difficultés aient surgi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E13",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "Note 10 : conflits semblables en Argonne et au val d'Aran ; ils « justifient bien » ce que dit Wauters des vues ambitieuses de Philippe le Bel (limites du Rhin).",
+   "ancrage": "§6, n. 10",
+   "citation": "Ces entreprises justifient bien ce que dit Wauters des vues ambitieuses de ce roi",
+   "statut": "explicite"
+  },
+  {
+   "id": "E14",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1290 : Jean II d'Avesnes rend l'hommage lige pour l'Ostrevant ; une enquête doit rechercher les parties hors du royaume.",
+   "ancrage": "§7",
+   "citation": "une enquête devait être faite pour rechercher en Ostrevant les parties qui ne seraient pas dans le royaume",
+   "statut": "explicite"
+  },
+  {
+   "id": "E15",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1291 : le roi ordonne de ne pas troubler le comte, mais se réserve la souveraineté et la garde des quatre abbayes.",
+   "ancrage": "§7",
+   "citation": "il se réservait néanmoins le droit de souveraineté et la garde des quatre abbayes qui y étaient situées",
+   "statut": "explicite"
+  },
+  {
+   "id": "E16",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1292 : Valenciennes se donne au roi ; Jean d'Avesnes vient demander merci à Saint-Quentin et est condamné par la cour.",
+   "ancrage": "§8",
+   "citation": "« un fil de soie entour son col en guise de hart »",
+   "statut": "explicite"
+  },
+  {
+   "id": "E17",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1293 : le roi laisse le comte jouir de l'Ostrevant comme les autres barons et conserve les coutumes.",
+   "ancrage": "§9",
+   "citation": "il ordonna au bailli de Vermandois de laisser jouir le comte de Hainaut de sa terre et baronnie d’Ostrevant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E18",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1297 : l'hommage ne s'étend pas hors du royaume ; quatre commissaires, deux de chaque côté.",
+   "ancrage": "§10",
+   "citation": "consentit en même temps à ce que quatre commissaires fussent nommés, deux de chaque côté",
+   "statut": "explicite"
+  },
+  {
+   "id": "E19",
+   "section": "P",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "La nomination de commissaires se renouvelle à chaque hommage (n. 20 : série de 1307 à 1391).",
+   "ancrage": "§10",
+   "citation": "cette nomination de commissaires pour rechercher ce qui pouvait être du royaume se renouvela toutes les fois que le comte de Hainaut rendit hommage",
+   "statut": "explicite"
+  },
+  {
+   "id": "E20",
+   "section": "P",
+   "type_local": "cadre",
+   "type": "enonce/interpretation",
+   "texte": "« Il est bien probable » qu'à la fin les commissaires n'étaient chargés que d'une simple constatation.",
+   "ancrage": "§10",
+   "citation": "Il est bien probable qu’à la fin ils ne devaient être chargés que d’une simple constatation",
+   "statut": "explicite"
+  },
+  {
+   "id": "E21",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Enquêtes de 1331 et de 1337 par Pierre de Cugnières et l'évêque d'Arras ; elles ne sont pas de simple constatation.",
+   "ancrage": "§11",
+   "citation": "Il ne semble pas cependant qu’il dut en être ainsi des enquêtes commencées en 1331",
+   "statut": "explicite"
+  },
+  {
+   "id": "E22",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Requêtes du comte en 1333 et 1334 : aucune solution n'est encore apportée.",
+   "ancrage": "§11",
+   "citation": "qu’aucune solution n’avait encore été apportée à la question de l’Ostrevant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E23",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "17 novembre 1337 : après l'hommage de Guillaume II, Philippe de Valois charge de nouveau l'évêque d'Arras et Cugnières.",
+   "ancrage": "§11",
+   "citation": "Philippe de Valois chargea encore l’évêque d’Arras et Pierre de Cugnières",
+   "statut": "explicite"
+  },
+  {
+   "id": "E24",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Le mémoire fait allusion à Louis X, Philippe V, Charles IV et à « la femme du comte de Hainaut, sœur du roy », qui ne peut être que Jeanne de Valois.",
+   "ancrage": "§12",
+   "citation": "Or, on ne peut désigner ainsi que Jeanne de Valois, épousée en 1305 par Guillaume Ier, dit le Bon",
+   "statut": "explicite"
+  },
+  {
+   "id": "E25",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "« qui mors est derrains » désigne Guillaume Ier, mort le 7 juin 1337.",
+   "ancrage": "§12",
+   "citation": "nous trouvons dans ces termes la preuve que ce mémoire fut rédigé peu après le 7 juin 1337",
+   "statut": "explicite"
+  },
+  {
+   "id": "E26",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Philippe de Valois « dut sans doute » occuper les lieux contestés : le comte l'en accuse dans son défi du 2 avril 1340.",
+   "ancrage": "§13",
+   "citation": "c’est ce dont ce dernier l’accuse nettement dans le défi qu’il lui lança le 2 avril 1340",
+   "statut": "explicite"
+  },
+  {
+   "id": "E27",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Après Esplechin (1340), le comte ne porta plus les armes contre « notre pays ».",
+   "ancrage": "§13",
+   "citation": "il se retira et ne porta plus les armes contre notre pays",
+   "statut": "explicite"
+  },
+  {
+   "id": "E28",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Les hommages continuent au XIVe siècle, toujours pour les seules terres hors de l'Empire, avec enquête.",
+   "ancrage": "§14",
+   "citation": "les comtes de Hainaut continuèrent pendant le reste du xive siècle à prêter hommage lige au roi de France pour l’Ostrevant",
+   "statut": "explicite"
+  },
+  {
+   "id": "E29",
+   "section": "S",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "1427 : l'Ostrevant passe à la Bourgogne puis à l'Autriche ; il revient « à notre pays » après Nimègue (1678).",
+   "ancrage": "§14",
+   "citation": "c’est seulement après le traité de Nimègue, en 1678, qu’il revint à notre pays avec une partie de la Flandre",
+   "statut": "explicite"
+  },
+  {
+   "id": "E30",
+   "section": "V",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 24 : un document publié par Le Glay, « Informations que Ostrevant est et estre doit del Empire », « semble être la contre-partie » du mémoire.",
+   "ancrage": "§11, n. 24",
+   "citation": "semble être la contre-partie de celui que nous publions",
+   "statut": "explicite"
+  },
+  {
+   "id": "E31",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 79 : le mémoire était au Livre rouge de la Chambre des comptes (fol. 580) et au mémorial H ; Menant en a copié le début (ms. de Rouen).",
+   "ancrage": "§34, n. 79",
+   "citation": "nous apprend qu’il l’emprunta au Livre rouge de la Chambre des comptes, fol 580",
+   "statut": "explicite"
+  },
+  {
+   "id": "E32",
+   "section": "N",
+   "type_local": "choix",
+   "type": "decision/choix_conceptuel",
+   "texte": "L'édition donne les variantes du ms. de Rouen et corrige les leçons du ms. (« Ms. : ad fontem », « Ms. : tienne », « Ms. : quant »).",
+   "ancrage": "§16, n. 51",
+   "citation": "Ms. : ad fontem",
+   "statut": "explicite"
+  },
+  {
+   "id": "E33",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 36 : la distinction du mémoire entre le grand sceau (Empire) et l'anneau (royaume) « est erronée » (Giry).",
+   "ancrage": "§15, n. 36",
+   "citation": "Cette distinction est erronée",
+   "statut": "explicite"
+  },
+  {
+   "id": "E34",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 68 : « Il faut lire Salmes » ; note 71 : Waquet rectifie Delisle sur les dates du bailli Coquerel.",
+   "ancrage": "§23, n. 68",
+   "citation": "Il faut lire Salmes",
+   "statut": "explicite"
+  },
+  {
+   "id": "E35",
+   "section": "N",
+   "type_local": "pose",
+   "type": "enonce/donnee",
+   "texte": "Note 74 : la Gallia christiana et Dewez ne donnent aucun abbé « Jean Biernier » à Hasnon.",
+   "ancrage": "§28, n. 74",
+   "citation": "ne donne aucun abbé de ce nom à cette époque",
+   "statut": "explicite"
+  },
+  {
+   "id": "E36",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse d'étape : la question des limites de l'Ostrevant reste en suspens et ne fut jamais réglée (« les deux parties ne parvinrent guère à s'entendre »).",
+   "ancrage": "§9",
+   "citation": "celle des limites de l’Ostrevant restait toujours en suspens",
+   "statut": "explicite"
+  },
+  {
+   "id": "E37",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse principale : le mémoire publié consigne « sans doute » les résultats de l'enquête de 1337 et fut rédigé à la fin de 1337 ou, plus vraisemblablement, en 1338.",
+   "ancrage": "§12",
+   "citation": "on pourra donc dater ce mémoire, soit du dernier mois de cette année, soit, plus vraisemblablement, du courant de 1338",
+   "statut": "explicite"
+  },
+  {
+   "id": "E38",
+   "section": "T",
+   "type_local": "these",
+   "type": "enonce/these",
+   "texte": "Thèse implicite de l'édition : le mémoire est un document de la partie royale, utile pour l'étendue de l'Ostrevant, dont les arguments diplomatiques sont à critiquer.",
+   "ancrage": "§2",
+   "citation": "Le mémoire présenté à Philippe de Valois permet de répondre avec précision",
+   "statut": "reconstruit"
+  }
+ ],
+ "relations": [
+  {
+   "de": "E1",
+   "vers": "E2",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le partage de 870 suppose celui de 843.",
+   "incertaine": false
+  },
+  {
+   "de": "E3",
+   "vers": "E2",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La réunion de 870 est aussi la thèse du mémoire.",
+   "incertaine": false
+  },
+  {
+   "de": "E5",
+   "vers": "E4",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Ce que le mémoire permet d'établir.",
+   "incertaine": false
+  },
+  {
+   "de": "E6",
+   "vers": "E5",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Correction ponctuelle du mémoire.",
+   "incertaine": false
+  },
+  {
+   "de": "E7",
+   "vers": "E5",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "Le nom survit.",
+   "incertaine": false
+  },
+  {
+   "de": "E5",
+   "vers": "E8",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« De prime abord, ce pays paraît bien délimité ».",
+   "incertaine": false
+  },
+  {
+   "de": "E9",
+   "vers": "E8",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Mortagne.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Deux cas (« Ainsi ») font comprendre comment les conflits purent surgir.",
+    "fondement": "D'Herbomez (n. 7).",
+    "modalisation": "« feront comprendre facilement »."
+   }
+  },
+  {
+   "de": "E10",
+   "vers": "E8",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g1",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Valenciennes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une ville partagée entre deux suzerainetés est une source de conflit.",
+    "fondement": "Henri d'Outreman (n. 8) et le mémoire.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E11",
+   "vers": "E10",
+   "type_local": "illustre",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "illustre",
+   "justification": "La prétention des Valenciennois.",
+   "incertaine": false
+  },
+  {
+   "de": "E8",
+   "vers": "E12",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "L'enchevêtrement précède les contestations.",
+   "incertaine": false
+  },
+  {
+   "de": "E13",
+   "vers": "E12",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Comparaison avec l'Argonne et le val d'Aran.",
+   "incertaine": false
+  },
+  {
+   "de": "E12",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "reprise / conjonction",
+   "justification": "Les contestations commencent sous Philippe le Bel.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "explicite",
+    "regle": "Le récit des contestations conduit à leur caractère non résolu.",
+    "fondement": "Funck-Brentano, Wauters (n. 10, 13).",
+    "modalisation": "« il ne semble pas »."
+   }
+  },
+  {
+   "de": "E14",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "induction à partir d'exemples",
+   "justification": "L'enquête prévue en 1290.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "Une enquête toujours prévue et jamais conclue marque une question en suspens.",
+    "fondement": "Arch. nat., JJ 16 et JJ 34 ; Martène et Durand (n. 11).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E15",
+   "vers": "E17",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La réserve de 1291 précède le règlement de 1293.",
+   "incertaine": false
+  },
+  {
+   "de": "E16",
+   "vers": "E17",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« À la suite des hostilités de 1292 ».",
+   "incertaine": false
+  },
+  {
+   "de": "E17",
+   "vers": "E36",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Les droits du comte sont réglés, pas les limites (« Si la question des droits… était ainsi réglée »).",
+   "incertaine": false
+  },
+  {
+   "de": "E18",
+   "vers": "E19",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "La commission de 1297 est la première de la série.",
+   "incertaine": false
+  },
+  {
+   "de": "E19",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "représentativité d'une série",
+   "justification": "La série des commissions.",
+   "incertaine": false,
+   "garantie": {
+    "type": "représentativité d'une série",
+    "statut": "explicite",
+    "regle": "Une commission renouvelée à chaque hommage, de 1307 à 1391, atteste que la question n'est jamais close.",
+    "fondement": "Série datée en n. 20 (Devillers, Arch. nat.).",
+    "modalisation": "« toutes les fois »."
+   }
+  },
+  {
+   "de": "E20",
+   "vers": "E19",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Ces commissions devinrent peut-être de simple forme.",
+   "incertaine": false
+  },
+  {
+   "de": "E21",
+   "vers": "E20",
+   "type_local": "repond_objection",
+   "type": "conteste",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "repond_objection",
+   "justification": "Les enquêtes de 1331-1337 ne sont pas de simple constatation.",
+   "incertaine": false
+  },
+  {
+   "de": "E22",
+   "vers": "E21",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "autorité",
+   "justification": "Les requêtes du comte montrent que la question reste ouverte.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "La requête du comte (« que le Roy mette bon et brief remede ») atteste l'absence de solution.",
+    "fondement": "Jassemin, Papiers de Mile de Noyers (n. 23).",
+    "modalisation": "« On voit »."
+   }
+  },
+  {
+   "de": "E22",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Aucune solution en 1334.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "La question reste ouverte au XIVe siècle.",
+    "fondement": "n. 23.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E21",
+   "vers": "E23",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "1337 reprend la commission de 1331.",
+   "incertaine": false
+  },
+  {
+   "de": "E23",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "meilleure explication",
+   "justification": "La commission du 17 novembre 1337.",
+   "incertaine": false,
+   "garantie": {
+    "type": "meilleure explication",
+    "statut": "explicite",
+    "regle": "Un mémoire sur les limites rédigé à cette date est vraisemblablement le résultat de cette enquête.",
+    "fondement": "Devillers (n. 22, 24).",
+    "modalisation": "« sans doute »."
+   }
+  },
+  {
+   "de": "E24",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "critique du témoignage",
+   "justification": "Allusions internes : rois et « sœur du roy ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Les personnes nommées dans un document en bornent la date (critique interne).",
+    "fondement": "Le texte du mémoire ; n. 78 (Jeanne de Valois).",
+    "modalisation": "« ne put être rédigé que »."
+   }
+  },
+  {
+   "de": "E25",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g3",
+   "scheme": "critique du témoignage",
+   "justification": "« qui mors est derrains ».",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Un défunt désigné comme « mort dernièrement » date le document de peu après sa mort.",
+    "fondement": "n. 78 (Guillaume Ier, mort le 7 juin 1337).",
+    "modalisation": "« la preuve »."
+   }
+  },
+  {
+   "de": "E31",
+   "vers": "E37",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "critique du témoignage",
+   "justification": "La tradition du document : registres de la Chambre des comptes.",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Un mémoire copié dans les registres de la Chambre des comptes est un document de la partie royale.",
+    "fondement": "Menant (ms. de Rouen), Langlois, Registres perdus (n. 79).",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E30",
+   "vers": "E37",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "Le contre-mémoire du comte, signalé sans discussion de ses arguments.",
+   "incertaine": false
+  },
+  {
+   "de": "E37",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": "g4",
+   "scheme": "reprise / conjonction",
+   "justification": "La date et l'origine qualifient le document.",
+   "incertaine": false,
+   "garantie": {
+    "type": "reprise / conjonction",
+    "statut": "reconstruite",
+    "regle": "Un mémoire royal de 1338 vaut pour la position du roi, non pour la vérité des limites.",
+    "fondement": "§ 11-12.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "autorité",
+   "justification": "La distinction diplomatique du mémoire est fausse.",
+   "incertaine": false,
+   "garantie": {
+    "type": "autorité",
+    "statut": "explicite",
+    "regle": "Le manuel de Giry établit que « signer de l'anneau » est une formule, non un usage.",
+    "fondement": "Giry, Manuel de diplomatique, p. 632.",
+    "modalisation": "« est erronée »."
+   }
+  },
+  {
+   "de": "E33",
+   "vers": "E2",
+   "type_local": "nuance",
+   "type": "precise",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "nuance",
+   "justification": "La critique de n. 36 touche l'argument du mémoire pour l'appartenance au royaume ; le texte ne revient pas sur [E2].",
+   "incertaine": true
+  },
+  {
+   "de": "E6",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "critique du témoignage",
+   "justification": "Le mémoire se trompe sur Antoing.",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Une erreur géographique vérifiable invite à contrôler le document.",
+    "fondement": "Géographie actuelle.",
+    "modalisation": "Aucune."
+   }
+  },
+  {
+   "de": "E34",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "critique du témoignage",
+   "justification": "Corrections de noms et de dates.",
+   "incertaine": false,
+   "garantie": {
+    "type": "critique du témoignage",
+    "statut": "explicite",
+    "regle": "Les identifications corrigent le document et les érudits antérieurs.",
+    "fondement": "P. Anselme, Waquet, Delisle.",
+    "modalisation": "« Il faut lire »."
+   }
+  },
+  {
+   "de": "E35",
+   "vers": "E38",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g4",
+   "scheme": "argument e silentio",
+   "justification": "Un abbé introuvable.",
+   "incertaine": false,
+   "garantie": {
+    "type": "argument e silentio",
+    "statut": "explicite",
+    "regle": "Un abbé absent des répertoires est douteux.",
+    "fondement": "Gallia christiana, t. III ; Dewez.",
+    "modalisation": "Aucune réserve explicite sur le mémoire."
+   }
+  },
+  {
+   "de": "E32",
+   "vers": "E38",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "L'édition critique est la condition de l'usage du document.",
+   "incertaine": false
+  },
+  {
+   "de": "E4",
+   "vers": "E38",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le choix du mémoire comme source.",
+   "incertaine": false
+  },
+  {
+   "de": "E36",
+   "vers": "E26",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Une question non réglée prépare l'occupation de 1340.",
+   "incertaine": false
+  },
+  {
+   "de": "E26",
+   "vers": "E28",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le conflit de 1340 n'interrompt pas les hommages.",
+   "incertaine": false
+  },
+  {
+   "de": "E27",
+   "vers": "E28",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le comte cesse les hostilités.",
+   "incertaine": false
+  },
+  {
+   "de": "E28",
+   "vers": "E36",
+   "type_local": "soutient",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": "g2",
+   "scheme": "induction à partir d'exemples",
+   "justification": "Hommages et enquêtes continuent tout le siècle.",
+   "incertaine": false,
+   "garantie": {
+    "type": "induction à partir d'exemples",
+    "statut": "explicite",
+    "regle": "La même clause d'enquête jusqu'en 1391 montre que la question ne fut jamais tranchée.",
+    "fondement": "n. 27 (hommages de 1352, 1353, 1366, 1391).",
+    "modalisation": "« toujours »."
+   }
+  },
+  {
+   "de": "E29",
+   "vers": "E28",
+   "type_local": "precise",
+   "type": "precise",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "precise",
+   "justification": "Le sort de l'Ostrevant jusqu'à Nimègue.",
+   "incertaine": false
+  },
+  {
+   "de": "E2",
+   "vers": "E36",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "explicite",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "Le rattachement de 870 est le point de départ des contestations.",
+   "incertaine": false
+  },
+  {
+   "de": "E2",
+   "vers": "E29",
+   "type_local": "presuppose",
+   "type": "appuie",
+   "statut": "reconstruit",
+   "groupe": null,
+   "scheme": "condition",
+   "justification": "« revint à notre pays » suppose la réunion de 870.",
+   "incertaine": true
+  }
+ ]
+}

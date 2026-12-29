@@ -1,0 +1,19 @@
+# Synthèse : Thierry, *Lettres sur l'histoire de France*, lettre VII (1827)
+
+> **Sortie de machine.** Texte rédigé par Claude (`claude-opus-5-6`) le 29 décembre 2026, à partir des lectures présentes dans ce dossier : trois grilles lues par `claude-opus-5-5` le 14 décembre 2026, une passe chacune. Il n'a été ni relu ni validé par l'auteur du dépôt.
+
+La septième des *Lettres sur l'histoire de France* demande ce que devinrent les Gaulois après la conquête franque. Augustin Thierry s'adresse à un « vous », lecteur libéral de la Restauration, au fait de la querelle des deux races. Il commence par la loi salique, la quitte, puis raconte, d'après Grégoire de Tours et les Vies de saints, le ravage de l'Auvergne en 532.
+
+**La carte argumentative** relève 37 énoncés et 45 relations, qui conduisent à quatre thèses. La loi met le Barbare au double du Romain (§6). La servitude gallo-romaine eut des formes diverses, comparables à celles de la Grèce sous les Turcs (§7). La conquête fit des vaincus, nobles compris, un peuple livré au pillage et à l'esclavage (§19-23) ; cette thèse n'est pas formulée par Thierry, la lecture la reconstruit à partir du récit. Les Vies de saints, enfin, sont « les seuls documents capables de constater » (§23) cet état du monde.
+
+**Le régime de preuve** décrit un récit bien appuyé. Sur 41 affirmations, 29 ont une trace, et Grégoire de Tours en porte 20 si l'on compte ses Vies de saints. La loi est citée article par article, et les épisodes de 530-532 sont suivis pas à pas, sur un ton souvent réservé (« il paraît », §15 ; « Peut-être », §14). Mais les recoupements trompent : quand deux textes se confirment, ils sont du même auteur, ou l'un dépend vraisemblablement de l'autre. Et les familles déportées de 584, données pour des vaincus, vivent « dans les maisons qui appartenaient au fisc » (§8) ; rien ne dit qu'elles soient gallo-romaines.
+
+**La carte rhétorique** relève un déplacement. La réponse de la loi est « inattaquable », et pourtant « Le texte des lois est une lettre morte » (§6) : l'opposition de la lettre et de la vie disqualifie la preuve la plus exacte au profit de la plus parlante. Vient alors l'analogie : « Rappelez-vous la Grèce sous l'empire des Turks » (§7). Elle ne cite rien ; elle s'adresse à une émotion que le lecteur de 1827 éprouve déjà. Les Gaulois deviennent des Raïas avant que le premier document narratif soit produit.
+
+**Le croisement.** Ce que le régime de preuve tient pour solide, un épisode, la carte argumentative le montre au service d'une thèse beaucoup plus large, et la carte rhétorique explique le passage : l'analogie a d'avance donné au cas valeur d'exemple. Or l'épisode est aussi une affaire entre rois francs. Clermont est passée à Hildebert, par l'entremise d'Arcadius (§14-15), et Theoderik vient reprendre une province qui avait cessé de le reconnaître (§16). Le ravage peut dire la condition des vaincus ; il peut dire aussi le châtiment d'une défection. Même écart à la fin : la thèse des « seuls documents » est ce que la lettre a de plus neuf en matière de critique, lire les légendes malgré l'intention de leurs auteurs, mais l'usage constant de l'*Histoire des Francs* la dément dans sa forme exclusive.
+
+Deux questions demeurent. L'Auvergne de 532 montre-t-elle le sort d'un peuple vaincu ou celui d'une province punie ? L'analogie avec la Grèce prouve-t-elle quelque chose, ou apprend-elle seulement à voir ?
+
+**Limites.** La troisième thèse et la dépendance entre certaines sources sont des reconstructions de l'analyste. Le texte lu est celui de l'édition de 1866, non celui de 1827. Une passe par grille et un seul modèle ; les sources citées par l'historien n'ont pas été consultées.
+
+D'autres questions, avec leurs renvois aux grilles, figurent dans [`questions-au-texte.md`](questions-au-texte.md).
