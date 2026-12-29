@@ -1,0 +1,48 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve",
+  "description": "Plugins pour Claude destinés à la lecture des textes savants et des sources en histoire et en sciences humaines et sociales. Un noyau (analyse-textes-shs), valable pour tout texte argumentatif, réunit la carte argumentative, la carte rhétorique selon Perelman, la lecture synthétique, une confrontation des lectures qui rend accords, divergences et absences sous forme de questions au texte, un contrat de grille et un script de vérification des citations. Une collection locale (preuve-historienne) relève le régime de preuve des textes d'historiens : traces, chaînes de transmission, modes d'inférence, critique, modalisation. Exemple de référence : Pirenne, « Mahomet et Charlemagne » (1922). En français.",
+  "identifier": "https://doi.org/10.5281/zenodo.25748724",
+  "version": "1.0.0",
+  "datePublished": "2026-12-29",
+  "license": "https://spdx.org/licenses/CC-BY-4.0",
+  "codeRepository": "https://github.com/Datashs/lectures-historiennes",
+  "issueTracker": "https://github.com/Datashs/lectures-historiennes/issues",
+  "programmingLanguage": [
+    "Python",
+    "Shell"
+  ],
+  "keywords": [
+    "histoire",
+    "historiographie",
+    "histoire du droit",
+    "sciences humaines et sociales",
+    "analyse argumentative",
+    "rhétorique",
+    "Perelman",
+    "administration de la preuve",
+    "critique des sources",
+    "régime de preuve",
+    "Claude",
+    "agent skills",
+    "intelligence artificielle",
+    "llm",
+    "histoire computationnelle"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0000-0002-5308-8961",
+      "givenName": "Philippe",
+      "familyName": "Rygiel",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "École normale supérieure de Lyon, LARHRA (UMR 5190)"
+      }
+    }
+  ],
+  "relatedLink": [
+    "https://doi.org/10.5281/zenodo.21035997"
+  ]
+}
