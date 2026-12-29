@@ -3,6 +3,7 @@ message: "Si vous utilisez ces outils, merci de les citer ainsi."
 title: "Lectures historiennes et critique computationnelle : argumentation et administration de la preuve"
 version: 1.0.0
 date-released: 2026-12-29
+doi: 10.5281/zenodo.25748724
 license: CC-BY-4.0
 type: software
 authors:

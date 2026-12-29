@@ -113,4 +113,8 @@ Une version ultérieure ajoutera des gestes herméneutiques pour les textes anci
 
 ## Licence et citation
 
-CC BY 4.0. Pour citer : voir `CITATION.cff`.
+CC BY 4.0. Pour citer la version 1.0.0 :
+
+> Philippe Rygiel, *Lectures historiennes et critique computationnelle : argumentation et administration de la preuve*, version 1.0.0, Zenodo, 29 décembre 2026, <https://doi.org/10.5281/zenodo.25748724>.
+
+Voir aussi `CITATION.cff`.
